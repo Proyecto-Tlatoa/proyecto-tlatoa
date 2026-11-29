@@ -21,11 +21,14 @@ targets:
         SWIFT_VERSION: "5.9"
         TARGETED_DEVICE_FAMILY: "1,2"
         ENABLE_BITCODE: NO
+        FRAMEWORK_SEARCH_PATHS:
+          - $(inherited)
+          - $(PROJECT_DIR)/Frameworks
     dependencies:
       - framework: Frameworks/TlatoaCore.xcframework
         embed: false
       - framework: Frameworks/TlatoaShared.framework
-        embed: false
+        embed: true
       - sdk: libc++.tbd
       - sdk: libz.tbd
       - sdk: Metal.framework

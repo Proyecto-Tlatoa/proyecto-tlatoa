@@ -69,23 +69,47 @@ jobs:
           brew install xcodegen
           cd iosApp
           xcodegen generate
+          SIM_NAME=$(xcrun simctl list devices available | grep -m 1 "iPhone" | sed -E 's/^[[:space:]]+//' | sed -E 's/ \([A-F0-9-]+\).*//')
+          if [ -z "$SIM_NAME" ]; then
+            SIM_NAME="iPhone 16"
+          fi
+          echo "Using Simulator: $SIM_NAME"
           xcodebuild \
             -project Tlatoa.xcodeproj \
             -scheme Tlatoa \
             -configuration Debug \
             -sdk iphonesimulator \
-            -destination 'generic/platform=iOS Simulator' \
+            -destination "platform=iOS Simulator,name=$SIM_NAME" \
             -derivedDataPath build \
+            ARCHS=arm64 \
+            ONLY_ACTIVE_ARCH=YES \
             CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
             build
           mkdir -p ../dist/ios
           cp -R ../iosApp/Frameworks/TlatoaCore.xcframework ../dist/ios/
-          cp -R build/Build/Products/Debug-iphonesimulator/Tlatoa.app ../dist/ios/
+          cp -R ../iosApp/Frameworks/TlatoaShared.framework ../dist/ios/
+          APP_PATH=$(find build -name "Tlatoa.app" | head -n 1)
+          if [ -n "$APP_PATH" ]; then
+            cp -R "$APP_PATH" ../dist/ios/
+            python3 -c "import shutil; shutil.make_archive('../dist/ios/tlatoa-ios-simulator-alpha', 'zip', '$APP_PATH')"
+          fi
           cp ../storage/tlatoa.db ../dist/ios/tlatoa.db
 
       - name: Subir Artefactos iOS
         uses: actions/upload-artifact@v4
         with:
           name: tlatoa-ios-simulator-alpha
-          path: dist/ios
+          path: dist/ios/*
           if-no-files-found: error
+
+      - name: Publicar iOS Alpha en GitHub Releases
+        uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          files: dist/ios/*
+          draft: false
+          prerelease: true
+          generate_release_notes: true
+          name: "Proyecto Tlatoa ${{ github.ref_name }}"
