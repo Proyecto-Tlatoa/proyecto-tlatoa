@@ -8,7 +8,7 @@
 
     function getPreferredTheme() {
         try {
-            const saved = localStorage.getItem(STORAGE_KEY);
+            const saved = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('tlatoa_theme');
             if (saved === 'dark' || saved === 'light') return saved;
         } catch (_err) {
             // Ignorar si storage está bloqueado
@@ -22,6 +22,8 @@
         const resolved = theme === 'dark' ? 'dark' : 'light';
         document.documentElement.setAttribute('data-theme', resolved);
         document.documentElement.setAttribute('data-bs-theme', resolved);
+        const metaTheme = document.querySelector('meta[name="theme-color"]');
+        if (metaTheme) metaTheme.setAttribute('content', resolved === 'dark' ? '#0B1220' : '#005FCC');
         const btn = document.getElementById('btnToggleTheme');
         if (btn) {
             btn.setAttribute('aria-pressed', resolved === 'dark' ? 'true' : 'false');

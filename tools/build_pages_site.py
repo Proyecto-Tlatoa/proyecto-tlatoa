@@ -174,9 +174,32 @@ def build() -> None:
 
     serialized = json.dumps(items, ensure_ascii=False, separators=(",", ":"))
     output_path.write_text(serialized, encoding="utf-8")
-    build_hash = hashlib.sha256(serialized.encode("utf-8")).hexdigest()[:10]
-    _update_sw_version(build_hash)
+
+    # Sincronizar geometría SVG de las 32 entidades para el mapa interactivo
+    mexico_paths_src = ROOT_DIR / "storage" / "data" / "mexico_paths.json"
+    mexico_paths_dest = DATA_DIR / "mexico_paths.json"
+    if mexico_paths_src.exists():
+        shutil.copy2(mexico_paths_src, mexico_paths_dest)
+
     create_404()
+
+    hasher = hashlib.sha256(serialized.encode("utf-8"))
+    for ui_file in (
+        mexico_paths_dest,
+        PAGES_DIR / "index.html",
+        PAGES_DIR / "404.html",
+        ASSETS_DIR / "css" / "app.css",
+        ASSETS_DIR / "js" / "app.js",
+        ASSETS_DIR / "js" / "map.js",
+        ASSETS_DIR / "js" / "photos.js",
+        ASSETS_DIR / "js" / "export.js",
+        ASSETS_DIR / "js" / "redirect404.js",
+    ):
+        if ui_file.exists():
+            hasher.update(ui_file.read_bytes())
+
+    build_hash = hasher.hexdigest()[:10]
+    _update_sw_version(build_hash)
 
     size_mb = output_path.stat().st_size / (1024 * 1024)
     print(f"✅ Catálogo Pages compilado: {len(items):,} registros ({size_mb:.2f} MB) | SW hash: {build_hash}")
@@ -188,62 +211,33 @@ def create_404() -> None:
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Página no encontrada — Proyecto Tlatoa</title>
+    <meta name="theme-color" content="#005FCC">
     <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            background: #F4F5F8;
-            color: #1A1A1E;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            margin: 0;
-            text-align: center;
-            padding: 20px;
-        }
-        .box {
-            background: #FFFFFF;
-            padding: 40px 32px;
-            border-radius: 16px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-            max-width: 440px;
-        }
-        .btn {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 12px 24px;
-            background: #005FCC;
-            color: #FFF;
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: 600;
-        }
-    </style>
+    <link rel="stylesheet" href="./assets/vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./assets/css/tlatoa.css">
+    <link rel="stylesheet" href="./assets/css/app.css">
 </head>
-<body>
-    <main class="box">
-        <div style="font-size:3.5rem;margin-bottom:8px;" aria-hidden="true">🦉</div>
-        <h1 style="margin:0 0 8px;font-size:1.5rem;">Página no encontrada</h1>
-        <p style="color:#4B5563;font-size:0.95rem;margin:0 0 16px;">
-            La ruta solicitada no existe o fue movida.
+<body class="tl-404-body">
+    <main class="tl-404-card shadow-sm" role="main">
+        <img src="./assets/img/tecolote.svg" alt="Tecolote de la Transparencia" width="64" height="64" class="mb-3 tl-404-logo">
+        <span class="badge rounded-pill bg-primary-subtle text-primary border border-primary-subtle mb-2">Error 404</span>
+        <h1 class="h3 fw-bold mb-2">Página no encontrada</h1>
+        <p class="text-secondary small mb-4">
+            La ruta solicitada no existe o fue movida dentro del Observatorio Ciudadano. Si buscabas un perfil específico, redirigiremos tu consulta al catálogo.
         </p>
-        <a id="btnHome" href="./" class="btn">Volver al Observatorio</a>
+        <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+            <a id="btnHome" href="./" class="btn btn-primary rounded-pill px-4 btn-touch">
+                <i class="bi bi-house-door me-2" aria-hidden="true"></i>Volver al Observatorio
+            </a>
+            <a href="./#catalogo" class="btn btn-outline-secondary rounded-pill px-4 btn-touch">
+                <i class="bi bi-search me-2" aria-hidden="true"></i>Ir al catálogo
+            </a>
+        </div>
     </main>
-    <script>
-        (function () {
-            var segs = window.location.pathname.split('/').filter(Boolean);
-            var last = segs.length ? segs[segs.length - 1] : '';
-            var base = window.location.pathname.indexOf('/proyecto-tlatoa/') !== -1 ? '/proyecto-tlatoa/' : '/';
-            var btn = document.getElementById('btnHome');
-            if (btn) btn.href = base;
-            if (last && last !== '404' && last !== '404.html') {
-                window.location.replace(base + '#q=' + encodeURIComponent(last));
-            }
-        })();
-    </script>
+    <script src="./assets/js/redirect404.js"></script>
 </body>
 </html>
 """

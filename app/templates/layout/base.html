@@ -2,7 +2,8 @@
 <html lang="es" data-theme="light">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#005FCC">
     <title>{% if seo and seo.title %}{{ seo.title }}{% else %}{{ app_name or 'Proyecto Tlatoa' }} — Gobernadores, Alcaldes y Congreso de México{% endif %}</title>
     <meta name="description" content="{% if seo and seo.description %}{{ seo.description }}{% else %}Observatorio comunitario e independiente de datos abiertos sobre el poder público en México con fuentes oficiales.{% endif %}">
     <link rel="canonical" href="{% if seo and seo.canonical %}{{ seo.canonical }}{% else %}/{% endif %}">
@@ -32,7 +33,7 @@
 {% include "partials/modal_spotlight.html" %}
 
 <main id="main-content" class="flex-grow-1 py-4">
-    <div class="container">
+    <div class="container-xxl px-3 px-xl-4">
         {% block content %}{% endblock %}
     </div>
 </main>

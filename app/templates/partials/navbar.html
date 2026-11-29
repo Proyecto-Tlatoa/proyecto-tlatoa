@@ -1,12 +1,13 @@
-<nav class="navbar navbar-expand-lg navbar-ios py-2" aria-label="Navegación principal">
-    <div class="container-fluid px-3 px-xl-4">
-        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold text-dark me-2" href="/" aria-label="Inicio {{ app_name }}">
-            <img src="/assets/img/tecolote.svg" alt="Tecolote de la Transparencia" width="36" height="36" style="width: 36px; height: 36px; object-fit: contain;" data-fallback-src="/assets/img/tecolote.png">
+<header class="tl-header sticky-top">
+<nav class="navbar navbar-expand-lg tl-navbar py-2" aria-label="Navegación principal">
+    <div class="container-fluid container-xxl px-3 px-xl-4">
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold tl-brand me-2" href="/" aria-label="Inicio {{ app_name }}">
+            <img src="/assets/img/tecolote.svg" alt="Tecolote de la Transparencia" width="36" height="36" class="tl-brand-logo" style="width: 36px; height: 36px;" data-fallback-src="/assets/img/tecolote.png">
             <span>{{ app_name }}</span>
-            <span class="badge bg-dark text-warning border ms-1 d-none d-sm-inline-block" style="font-size:0.68rem;">Abierto</span>
+            <span class="badge tl-brand-tag d-none d-sm-inline-block">Datos Abiertos</span>
         </a>
 
-        <button class="navbar-toggler border-0 px-2 py-2 btn-touch" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Abrir menú de navegación">
+        <button class="navbar-toggler tl-toggler px-2 py-2 btn-touch ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Abrir menú de navegación">
             <i class="bi bi-list fs-4" aria-hidden="true"></i>
         </button>
 
@@ -149,21 +150,21 @@
                     </ul>
                 </div>
 
-                <button class="btn btn-sm btn-light border rounded-pill px-3 d-inline-flex align-items-center gap-2 text-secondary btn-touch" id="btnOpenSpotlight" type="button" aria-label="Abrir búsqueda rápida universal (Ctrl+K)">
-                    <i class="bi bi-search text-dark" aria-hidden="true"></i>
+                <button class="btn btn-sm tl-btn-secondary rounded-pill px-3 d-inline-flex align-items-center gap-2 btn-touch" id="btnOpenSpotlight" type="button" aria-label="Abrir búsqueda rápida universal (Ctrl+K)">
+                    <i class="bi bi-search" aria-hidden="true"></i>
                     <span class="d-none d-xl-inline small">Buscar...</span>
-                    <kbd class="bg-white border text-muted px-1" style="font-size: 0.68rem;">Ctrl+K</kbd>
+                    <kbd class="bg-light border text-muted px-1" style="font-size: 0.68rem;">Ctrl+K</kbd>
                 </button>
 
-                <button class="btn btn-sm btn-light border rounded-circle btn-touch" id="btnToggleTheme" type="button" aria-pressed="false" aria-label="Cambiar a modo oscuro" title="Alternar tema claro/oscuro">
+                <button class="btn btn-sm tl-icon-btn rounded-circle btn-touch" id="btnToggleTheme" type="button" aria-pressed="false" aria-label="Cambiar a modo oscuro" title="Alternar tema claro/oscuro">
                     <i class="bi bi-moon-stars-fill" aria-hidden="true"></i>
                 </button>
 
                 <div class="dropdown flex-shrink-0">
-                    <button class="btn btn-sm btn-dark text-white rounded-pill px-3 d-inline-flex align-items-center gap-2 btn-touch" type="button" id="dropdownGithub" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Repositorios de código abierto">
+                    <button class="btn btn-sm tl-github-btn rounded-pill px-3 d-inline-flex align-items-center gap-2 btn-touch" type="button" id="dropdownGithub" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Repositorios de código abierto">
                         <i class="bi bi-github fs-6" aria-hidden="true"></i>
                         <span class="d-none d-md-inline small fw-medium">GitHub</span>
-                        <i class="bi bi-chevron-down text-white-50" style="font-size: 0.65rem;" aria-hidden="true"></i>
+                        <i class="bi bi-chevron-down opacity-75" style="font-size: 0.65rem;" aria-hidden="true"></i>
                     </button>
                     <ul class="dropdown-menu dropdown-menu-end shadow-lg border-0 rounded-4 p-2 mt-2" aria-labelledby="dropdownGithub" style="min-width: 260px; max-width: calc(100vw - 24px); z-index: 1060;">
                         <li class="px-2 py-1 mb-1 border-bottom">
@@ -199,3 +200,4 @@
         </div>
     </div>
 </nav>
+</header>

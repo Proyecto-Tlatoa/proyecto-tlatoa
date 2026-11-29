@@ -3,16 +3,20 @@
  * Versionado automáticamente en cada compilación por tools/build_pages_site.py.
  */
 
-const CACHE_NAME = 'tlatoa-pages-1ff6a8c276';
+const CACHE_NAME = 'tlatoa-pages-9721e789fd';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
+    './404.html',
     './site.webmanifest',
     './assets/css/tlatoa.css',
     './assets/css/app.css',
     './assets/js/photos.js',
     './assets/js/export.js',
+    './assets/js/map.js',
     './assets/js/app.js',
+    './assets/js/redirect404.js',
+    './assets/banner.png',
     './assets/favicon.svg',
     './assets/favicon.ico',
     './assets/icons/icon-192.png',
@@ -23,7 +27,8 @@ const ASSETS_TO_CACHE = [
     './assets/vendor/bootstrap/js/bootstrap.bundle.min.js',
     './assets/vendor/bootstrap-icons/bootstrap-icons.min.css',
     './assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2',
-    './data/search_index.json'
+    './data/search_index.json',
+    './data/mexico_paths.json'
 ];
 
 self.addEventListener('install', (event) => {

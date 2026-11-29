@@ -77,6 +77,79 @@ class PagesAndQualityTest(unittest.TestCase):
         shortcut_urls = [s.get("url") for s in root_mf.get("shortcuts", [])]
         self.assertNotIn("/alcaldes", shortcut_urls)
 
+        for cached_asset in ("./assets/js/map.js", "./assets/js/redirect404.js", "./data/mexico_paths.json"):
+            self.assertIn(cached_asset, sw_txt, f"Falta {cached_asset} en pages/sw.js")
+
+    def test_pages_mexico_paths_and_csp_accessibility(self):
+        paths_json = ROOT_DIR / "pages" / "data" / "mexico_paths.json"
+        self.assertTrue(paths_json.exists(), "Falta pages/data/mexico_paths.json")
+        paths_data = json.loads(paths_json.read_text(encoding="utf-8"))
+        self.assertEqual(len(paths_data), 32)
+        for item in paths_data:
+            for key in ("slug", "name", "d"):
+                self.assertIn(key, item)
+                self.assertTrue(item[key])
+
+        html_targets = [ROOT_DIR / "pages" / "index.html", ROOT_DIR / "pages" / "404.html"]
+        for html_path in html_targets:
+            html_txt = html_path.read_text(encoding="utf-8")
+            # Prohibido <script> sin atributo src (CSP script-src 'self')
+            inline_scripts = re.findall(r"<script(?![^>]*\bsrc=)[^>]*>", html_txt, re.IGNORECASE)
+            self.assertEqual(inline_scripts, [], f"{html_path.name} contiene <script> inline")
+            inline_handlers = re.findall(r"\bon(?:click|error|load|change|submit)\s*=", html_txt, re.IGNORECASE)
+            self.assertEqual(inline_handlers, [], f"{html_path.name} contiene manejadores inline")
+
+        for js_path in (ROOT_DIR / "pages" / "assets" / "js").glob("*.js"):
+            js_txt = js_path.read_text(encoding="utf-8")
+            js_handlers = re.findall(r"\bon(?:click|error|load|change|submit)\s*=", js_txt, re.IGNORECASE)
+            self.assertEqual(js_handlers, [], f"{js_path.name} contiene manejadores inline")
+
+        index_txt = (ROOT_DIR / "pages" / "index.html").read_text(encoding="utf-8")
+        for required_token in (
+            "skip-link",
+            'aria-live="polite"',
+            'aria-pressed=',
+            'role="contentinfo"',
+            "viewport-fit=cover",
+            'id="methodologyModal"',
+            'id="mexicoSvgMap"',
+            'id="btnViewCards"',
+            'id="btnViewList"',
+        ):
+            self.assertIn(required_token, index_txt, f"Falta {required_token} en pages/index.html")
+
+        # Verificar que todos los recursos locales referenciados en index.html y 404.html existan
+        for html_path in html_targets:
+            html_txt = html_path.read_text(encoding="utf-8")
+            refs = re.findall(r'(?:src|href)="(\./(?:assets|data)/[^"]+)"', html_txt)
+            for ref in refs:
+                target_file = (ROOT_DIR / "pages" / ref.lstrip("./")).resolve()
+                self.assertTrue(target_file.exists(), f"Recurso faltante {ref} en {html_path.name}")
+
+    def test_cross_environment_design_parity(self):
+        root_css = (ROOT_DIR / "assets" / "css" / "tlatoa.css").read_text(encoding="utf-8")
+        pages_css = (ROOT_DIR / "pages" / "assets" / "css" / "tlatoa.css").read_text(encoding="utf-8")
+        self.assertEqual(root_css, pages_css, "pages/assets/css/tlatoa.css debe coincidir con assets/css/tlatoa.css")
+
+        for token in (
+            "aspect-ratio: 2400 / 1235",
+            "object-fit: contain",
+            ".tl-grid-full",
+            ".btn-outline-dark",
+            ".hero-observatory",
+            ".kpi-tile",
+            ".tl-footer",
+        ):
+            self.assertIn(token, root_css, f"Falta {token} en assets/css/tlatoa.css")
+
+        for js_rel in (
+            "assets/js/theme.js",
+            "pages/assets/js/app.js",
+            "pages/assets/js/redirect404.js",
+        ):
+            js_txt = (ROOT_DIR / js_rel).read_text(encoding="utf-8")
+            self.assertIn("tlatoa-theme", js_txt, f"Falta clave unificada tlatoa-theme en {js_rel}")
+
 
 if __name__ == "__main__":
     unittest.main()

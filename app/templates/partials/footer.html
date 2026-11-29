@@ -1,90 +1,90 @@
-<footer class="bg-white border-top pt-5 pb-4 mt-auto" role="contentinfo">
-    <div class="container">
+<footer class="tl-footer border-top pt-5 pb-4 mt-auto" role="contentinfo">
+    <div class="container-xxl px-3 px-xl-4">
         <div class="row g-4 mb-4 text-start">
             <div class="col-12 col-md-4">
-                <a class="d-flex align-items-center gap-2 fw-bold text-dark text-decoration-none mb-2" href="/" aria-label="Inicio {{ app_name }}">
-                    <img src="/assets/img/tecolote.svg" alt="Tecolote de la Transparencia" width="30" height="30" style="width: 30px; height: 30px; object-fit: contain;" data-fallback-src="/assets/img/tecolote.png">
+                <a class="d-flex align-items-center gap-2 fw-bold tl-brand text-decoration-none mb-2" href="/" aria-label="Inicio {{ app_name }}">
+                    <img src="/assets/img/tecolote.svg" alt="Tecolote de la Transparencia" width="30" height="30" class="tl-brand-logo" style="width: 30px; height: 30px;" data-fallback-src="/assets/img/tecolote.png">
                     <span>{{ app_name }}</span>
                 </a>
                 <div class="mb-2">
-                    <span class="badge bg-light text-secondary border rounded-pill" style="font-size: 0.72rem;">Observatorio Cívico Abierto • Tecolote de la Transparencia</span>
+                    <span class="badge tl-section-badge rounded-pill">Observatorio Cívico Abierto • Tecolote de la Transparencia</span>
                 </div>
-                <p class="text-secondary small mb-2" style="line-height: 1.6;">
+                <p class="text-secondary small mb-2 lh-base">
                     Observatorio ciudadano independiente de datos abiertos sobre el poder público en México. Monitoreo, trazabilidad y rendición de cuentas con fuentes oficiales.
                 </p>
-                <div class="text-muted small" style="font-size: 0.75rem;">
+                <div class="text-secondary small">
                     Sin financiamiento gubernamental ni fines partidistas.
                 </div>
             </div>
 
             <div class="col-6 col-md-3">
-                <h2 class="fw-bold text-dark text-uppercase small mb-3" style="font-size: 0.75rem; letter-spacing: 0.05em;">
+                <h2 class="fw-bold text-uppercase small mb-3 tl-footer-heading">
                     Exploración Cívica
                 </h2>
                 <ul class="list-unstyled small d-flex flex-column gap-2 mb-0">
-                    <li><a href="/politicos" class="text-secondary text-decoration-none">Directorio de Políticos</a></li>
-                    <li><a href="/politicos?cargo=gobernador" class="text-secondary text-decoration-none">Gobernadores y Jefatura de Gobierno</a></li>
-                    <li><a href="/politicos?cargo=alcalde" class="text-secondary text-decoration-none">Alcaldes y Cabildos</a></li>
-                    <li><a href="/legislaturas/{{ legislatura if legislatura else 66 }}" class="text-secondary text-decoration-none">Congreso de la Unión</a></li>
-                    <li><a href="/comisiones" class="text-secondary text-decoration-none">Comisiones Ordinarias</a></li>
-                    <li><a href="/estudios" class="text-secondary text-decoration-none">Nivel de Escolaridad</a></li>
+                    <li><a href="/politicos" class="tl-footer-link">Directorio de Políticos</a></li>
+                    <li><a href="/politicos?cargo=gobernador" class="tl-footer-link">Gobernadores y Jefatura de Gobierno</a></li>
+                    <li><a href="/politicos?cargo=alcalde" class="tl-footer-link">Alcaldes y Cabildos</a></li>
+                    <li><a href="/legislaturas/{{ legislatura if legislatura else 66 }}" class="tl-footer-link">Congreso de la Unión</a></li>
+                    <li><a href="/comisiones" class="tl-footer-link">Comisiones Ordinarias</a></li>
+                    <li><a href="/estudios" class="tl-footer-link">Nivel de Escolaridad</a></li>
                 </ul>
             </div>
 
             <div class="col-6 col-md-2">
-                <h2 class="fw-bold text-dark text-uppercase small mb-3" style="font-size: 0.75rem; letter-spacing: 0.05em;">
+                <h2 class="fw-bold text-uppercase small mb-3 tl-footer-heading">
                     Transparencia
                 </h2>
                 <ul class="list-unstyled small d-flex flex-column gap-2 mb-0">
                     <li>
-                        <a href="/metodologia" class="text-secondary text-decoration-none">
+                        <a href="/metodologia" class="tl-footer-link">
                             <i class="bi bi-shield-check text-primary me-1" aria-hidden="true"></i>Metodología y Fuentes
                         </a>
                     </li>
                     <li>
-                        <button type="button" class="btn btn-link p-0 text-secondary text-decoration-none small text-start btn-reportar-anomalia" data-origen-tipo="general" data-origen-id="sitio-web" data-origen-nombre="{{ app_name }}">
+                        <button type="button" class="btn btn-link p-0 tl-footer-link small text-start btn-reportar-anomalia" data-origen-tipo="general" data-origen-id="sitio-web" data-origen-nombre="{{ app_name }}">
                             <i class="bi bi-flag text-danger me-1" aria-hidden="true"></i>Reportar corrección
                         </button>
                     </li>
-                    <li><a href="https://sil.gobernacion.gob.mx" target="_blank" rel="noopener noreferrer" class="text-secondary text-decoration-none">SEGOB &bull; SIL ↗</a></li>
-                    <li><a href="https://www.diputados.gob.mx" target="_blank" rel="noopener noreferrer" class="text-secondary text-decoration-none">Cámara de Diputados ↗</a></li>
-                    <li><a href="https://www.senado.gob.mx" target="_blank" rel="noopener noreferrer" class="text-secondary text-decoration-none">Senado de la República ↗</a></li>
-                    <li><a href="https://www.ine.mx" target="_blank" rel="noopener noreferrer" class="text-secondary text-decoration-none">INE Oficial ↗</a></li>
+                    <li><a href="https://sil.gobernacion.gob.mx" target="_blank" rel="noopener noreferrer" class="tl-footer-link">SEGOB &bull; SIL ↗</a></li>
+                    <li><a href="https://www.diputados.gob.mx" target="_blank" rel="noopener noreferrer" class="tl-footer-link">Cámara de Diputados ↗</a></li>
+                    <li><a href="https://www.senado.gob.mx" target="_blank" rel="noopener noreferrer" class="tl-footer-link">Senado de la República ↗</a></li>
+                    <li><a href="https://www.ine.mx" target="_blank" rel="noopener noreferrer" class="tl-footer-link">INE Oficial ↗</a></li>
                 </ul>
             </div>
 
             <div class="col-12 col-md-3">
-                <h2 class="fw-bold text-dark text-uppercase small mb-3" style="font-size: 0.75rem; letter-spacing: 0.05em;">
+                <h2 class="fw-bold text-uppercase small mb-3 tl-footer-heading">
                     Datos Abiertos
                 </h2>
                 <ul class="list-unstyled small d-flex flex-column gap-2 mb-3">
-                    <li><a href="/explorador" class="text-secondary text-decoration-none"><i class="bi bi-table me-1" aria-hidden="true"></i>Explorador de Datos</a></li>
-                    <li><a href="/legislaturas" class="text-secondary text-decoration-none"><i class="bi bi-clock-history me-1" aria-hidden="true"></i>Archivo Histórico (1997–2027)</a></li>
-                    <li><a href="/electoral" class="text-secondary text-decoration-none"><i class="bi bi-camera me-1" aria-hidden="true"></i>Auditoría de Actas</a></li>
-                    <li><a href="/desarrolladores" class="text-secondary text-decoration-none"><i class="bi bi-terminal me-1" aria-hidden="true"></i>Desarrolladores y API</a></li>
-                    <li><a href="https://github.com/Proyecto-Tlatoa/proyecto-tlatoa" target="_blank" rel="noopener noreferrer" class="text-secondary text-decoration-none"><i class="bi bi-github me-1" aria-hidden="true"></i>Repositorio del código</a></li>
+                    <li><a href="/explorador" class="tl-footer-link"><i class="bi bi-table me-1" aria-hidden="true"></i>Explorador de Datos</a></li>
+                    <li><a href="/legislaturas" class="tl-footer-link"><i class="bi bi-clock-history me-1" aria-hidden="true"></i>Archivo Histórico (1997–2027)</a></li>
+                    <li><a href="/electoral" class="tl-footer-link"><i class="bi bi-camera me-1" aria-hidden="true"></i>Auditoría de Actas</a></li>
+                    <li><a href="/desarrolladores" class="tl-footer-link"><i class="bi bi-terminal me-1" aria-hidden="true"></i>Desarrolladores y API</a></li>
+                    <li><a href="https://github.com/Proyecto-Tlatoa/proyecto-tlatoa" target="_blank" rel="noopener noreferrer" class="tl-footer-link"><i class="bi bi-github me-1" aria-hidden="true"></i>Repositorio del código</a></li>
                 </ul>
-                <div class="p-2 bg-light rounded-3 border">
-                    <span class="d-block text-dark fw-semibold" style="font-size: 0.75rem;">
+                <div class="p-2 tl-surface-alt rounded-3">
+                    <span class="d-block fw-semibold" style="font-size: 0.75rem;">
                         <i class="bi bi-patch-check-fill text-success me-1" aria-hidden="true"></i> Datos Comprobables
                     </span>
-                    <span class="text-muted" style="font-size: 0.72rem; line-height: 1.4; display: block;">
+                    <span class="text-secondary" style="font-size: 0.72rem; line-height: 1.4; display: block;">
                         Información con trazabilidad a fuentes oficiales del Estado Mexicano.
                     </span>
                 </div>
             </div>
         </div>
 
-        <div class="border-top pt-3 d-flex flex-column flex-md-row align-items-center justify-content-between gap-2 text-muted" style="font-size: 0.75rem;">
+        <div class="border-top tl-border pt-3 d-flex flex-column flex-md-row align-items-center justify-content-between gap-2 text-secondary" style="font-size: 0.75rem;">
             <div>
                 &copy; 2026 <strong>{{ app_name }}</strong> &bull; Datos públicos bajo el Artículo 6° Constitucional Mexicano.
             </div>
             <div class="d-flex align-items-center gap-3 flex-wrap">
-                <a href="/" class="text-muted text-decoration-none">Inicio</a>
-                <a href="/#seccion-mapa" class="text-muted text-decoration-none">Mapa</a>
-                <a href="/politicos" class="text-muted text-decoration-none">Políticos</a>
-                <a href="/explorador" class="text-muted text-decoration-none">Explorador</a>
-                <a href="https://github.com/Proyecto-Tlatoa/proyecto-tlatoa" target="_blank" rel="noopener noreferrer" class="text-muted text-decoration-none"><i class="bi bi-diagram-3 me-1" aria-hidden="true"></i>Código Abierto</a>
+                <a href="/" class="tl-footer-link">Inicio</a>
+                <a href="/#seccion-mapa" class="tl-footer-link">Mapa</a>
+                <a href="/politicos" class="tl-footer-link">Políticos</a>
+                <a href="/explorador" class="tl-footer-link">Explorador</a>
+                <a href="https://github.com/Proyecto-Tlatoa/proyecto-tlatoa" target="_blank" rel="noopener noreferrer" class="tl-footer-link"><i class="bi bi-diagram-3 me-1" aria-hidden="true"></i>Código Abierto</a>
             </div>
         </div>
     </div>

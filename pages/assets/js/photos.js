@@ -55,12 +55,21 @@
         div.style.height = `${px}px`;
         div.style.minWidth = `${px}px`;
         div.style.fontSize = `${Math.round(px * 0.36)}px`;
-        div.style.backgroundColor = `${safeColor}1A`;
-        div.style.color = safeColor;
-        div.style.borderColor = `${safeColor}44`;
+        div.style.borderColor = safeColor;
         div.setAttribute('aria-hidden', 'true');
         div.textContent = getInitials(name);
         return div;
+    }
+
+    function renderPartyBadgeHtml(party, color) {
+        const safeColor = safeHexColor(color, '#59616B');
+        const label = escapeHtml(party || 'Sin datos');
+        return (
+            `<span class="party-pill-badge" title="${label}">` +
+            `  <span class="party-dot" style="background-color:${safeColor};" aria-hidden="true"></span>` +
+            `  <span class="text-truncate">${label}</span>` +
+            `</span>`
+        );
     }
 
     function renderAvatarHtml(name, rawPhotoUrl, color, size, extraClass) {
@@ -73,14 +82,14 @@
                 `alt="Fotografía oficial de ${escapeHtml(name)}" ` +
                 `width="${px}" height="${px}" loading="lazy" referrerpolicy="no-referrer" ` +
                 `class="tlatoa-avatar-img ${escapeHtml(extraClass || '')}" ` +
-                `style="width:${px}px;height:${px}px;border-color:${safeColor}35;" ` +
+                `style="width:${px}px;height:${px}px;border-color:${safeColor}55;" ` +
                 `data-name="${escapeHtml(name)}" data-color="${escapeHtml(safeColor)}" data-size="${px}" data-class="${escapeHtml(extraClass || '')}">`
             );
         }
         const initials = getInitials(name);
         return (
             `<div class="avatar-fallback-circle ${escapeHtml(extraClass || '')}" ` +
-            `style="width:${px}px;height:${px}px;min-width:${px}px;font-size:${Math.round(px * 0.36)}px;background-color:${safeColor}1A;color:${safeColor};border-color:${safeColor}44;" ` +
+            `style="width:${px}px;height:${px}px;min-width:${px}px;font-size:${Math.round(px * 0.36)}px;border-color:${safeColor};" ` +
             `aria-hidden="true">${escapeHtml(initials)}</div>`
         );
     }
@@ -109,6 +118,7 @@
         resolvePhotoUrl,
         getInitials,
         renderAvatarHtml,
+        renderPartyBadgeHtml,
     };
     global.escapeHtml = escapeHtml;
 })(window);
