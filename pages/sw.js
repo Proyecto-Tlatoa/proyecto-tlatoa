@@ -3,7 +3,7 @@
  * Versionado automáticamente en cada compilación por tools/build_pages_site.py.
  */
 
-const CACHE_NAME = 'tlatoa-pages-9721e789fd';
+const CACHE_NAME = 'tlatoa-pages-62f3b4b335';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',

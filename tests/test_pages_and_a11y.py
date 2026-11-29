@@ -150,6 +150,11 @@ class PagesAndQualityTest(unittest.TestCase):
             js_txt = (ROOT_DIR / js_rel).read_text(encoding="utf-8")
             self.assertIn("tlatoa-theme", js_txt, f"Falta clave unificada tlatoa-theme en {js_rel}")
 
+        pages_index = (ROOT_DIR / "pages" / "index.html").read_text(encoding="utf-8")
+        nav_container_match = re.search(r'<nav[^>]*class="[^"]*tl-navbar[^"]*"[^>]*>\s*<div class="([^"]+)"', pages_index)
+        self.assertIsNotNone(nav_container_match)
+        self.assertNotIn("flex-nowrap", nav_container_match.group(1), "El contenedor del navbar no debe usar flex-nowrap")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -894,6 +894,18 @@
         });
     }
 
+    const mainNavCollapse = document.getElementById('mainNavCollapse');
+    if (mainNavCollapse) {
+        mainNavCollapse.querySelectorAll('.tl-nav-link').forEach((navItem) => {
+            navItem.addEventListener('click', () => {
+                if (typeof bootstrap !== 'undefined' && window.innerWidth < 992) {
+                    const inst = bootstrap.Collapse.getInstance(mainNavCollapse);
+                    if (inst) inst.hide();
+                }
+            });
+        });
+    }
+
     // Global keyboard shortcut `/` or Ctrl/Cmd+K to focus search
     document.addEventListener('keydown', (e) => {
         if (!searchInput) return;

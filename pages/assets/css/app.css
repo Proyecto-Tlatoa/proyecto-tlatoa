@@ -4,6 +4,17 @@
  */
 
 /* Ajustes del navbar móvil desde 320px */
+@media (max-width: 991.98px) {
+    .tl-navbar .tl-brand {
+        min-width: 0;
+        max-width: calc(100% - 148px);
+    }
+    .tl-navbar .navbar-collapse {
+        flex-basis: 100%;
+        width: 100%;
+    }
+}
+
 @media (max-width: 420px) {
     .tl-brand {
         font-size: 0.94rem;
