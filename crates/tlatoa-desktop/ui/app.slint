@@ -1,0 +1,428 @@
+import { Button, HorizontalBox, LineEdit, ListView, ScrollView, VerticalBox } from "std-widgets.slint";
+
+export struct PoliticoItem {
+    slug: string,
+    nombre: string,
+    partido: string,
+    partido-color: color,
+    cargo: string,
+    camara: string,
+    entidad: string,
+}
+
+export struct PoliticoDetailData {
+    has-selection: bool,
+    slug: string,
+    nombre: string,
+    partido: string,
+    partido-color: color,
+    cargo: string,
+    camara: string,
+    entidad: string,
+    principio: string,
+    periodo: string,
+    suplente: string,
+    escolaridad: string,
+    fuente-url: string,
+    has-valid-url: bool,
+}
+
+export component AppWindow inherits Window {
+    title: "Proyecto Tlatoa — Directorio Cívico Offline";
+    min-width: 840px;
+    min-height: 560px;
+    preferred-width: 1080px;
+    preferred-height: 700px;
+
+    in-out property <bool> dark-mode: false;
+    in-out property <string> search-query: "";
+    in property <string> status-text: "0 registros cargados";
+    in property <bool> is-fallback: false;
+    in property <[PoliticoItem]> results: [];
+    in property <string> selected-slug: "";
+    in property <PoliticoDetailData> detail: {
+        has-selection: false,
+        slug: "",
+        nombre: "",
+        partido: "",
+        partido-color: #59616B,
+        cargo: "",
+        camara: "",
+        entidad: "",
+        principio: "Sin datos",
+        periodo: "Sin datos",
+        suplente: "Sin datos",
+        escolaridad: "Sin datos",
+        fuente-url: "",
+        has-valid-url: false,
+    };
+
+    callback search-changed(string);
+    callback select-politico(string);
+    callback open-source-url(string);
+
+    property <color> bg-color: root.dark-mode ? #0F172A : #F3F5F8;
+    property <color> surface-color: root.dark-mode ? #1E293B : #FFFFFF;
+    property <color> surface-alt: root.dark-mode ? #273449 : #F8FAFC;
+    property <color> border-col: root.dark-mode ? #334155 : #CBD5E1;
+    property <color> text-primary: root.dark-mode ? #F8FAFC : #0F172A;
+    property <color> text-muted: root.dark-mode ? #CBD5E1 : #475569;
+    property <color> accent-color: root.dark-mode ? #60A5FA : #0B57D0;
+    property <color> badge-bg: root.dark-mode ? #14532D : #DCFCE7;
+    property <color> badge-fg: root.dark-mode ? #DCFCE7 : #14532D;
+    property <color> warn-bg: root.dark-mode ? #78350F : #FEF3C7;
+    property <color> warn-fg: root.dark-mode ? #FEF3C7 : #78350F;
+
+    background: root.bg-color;
+
+    VerticalBox {
+        padding: 16px;
+        spacing: 12px;
+
+        Rectangle {
+            background: root.surface-color;
+            border-radius: 12px;
+            border-width: 1px;
+            border-color: root.border-col;
+            accessible-role: AccessibleRole.banner;
+            accessible-label: "Encabezado de Proyecto Tlatoa";
+
+            HorizontalBox {
+                padding: 14px;
+                spacing: 12px;
+                alignment: space-between;
+
+                HorizontalBox {
+                    spacing: 10px;
+                    padding: 0px;
+
+                    Rectangle {
+                        width: 34px;
+                        height: 34px;
+                        border-radius: 17px;
+                        background: root.accent-color;
+
+                        Text {
+                            text: "T";
+                            color: #FFFFFF;
+                            font-size: 16px;
+                            font-weight: 700;
+                            horizontal-alignment: center;
+                            vertical-alignment: center;
+                        }
+                    }
+
+                    VerticalLayout {
+                        spacing: 2px;
+                        Text {
+                            text: "Proyecto Tlatoa";
+                            color: root.text-primary;
+                            font-size: 18px;
+                            font-weight: 700;
+                        }
+                        Text {
+                            text: root.status-text;
+                            color: root.text-muted;
+                            font-size: 12px;
+                        }
+                    }
+                }
+
+                HorizontalBox {
+                    spacing: 8px;
+                    padding: 0px;
+
+                    Rectangle {
+                        border-radius: 8px;
+                        background: root.is-fallback ? root.warn-bg : root.badge-bg;
+                        height: 30px;
+
+                        HorizontalLayout {
+                            padding-left: 10px;
+                            padding-right: 10px;
+                            Text {
+                                text: root.is-fallback ? "Modo diagnóstico (sin tlatoa.db)" : "100% Offline · SQLite FTS5";
+                                color: root.is-fallback ? root.warn-fg : root.badge-fg;
+                                font-size: 12px;
+                                font-weight: 600;
+                                vertical-alignment: center;
+                            }
+                        }
+                    }
+
+                    Button {
+                        text: root.dark-mode ? "Modo claro" : "Modo oscuro";
+                        accessible-label: root.dark-mode ? "Cambiar a modo claro" : "Cambiar a modo oscuro";
+                        clicked => {
+                            root.dark-mode = !root.dark-mode;
+                        }
+                    }
+                }
+            }
+        }
+
+        HorizontalBox {
+            padding: 0px;
+            spacing: 8px;
+
+            search-input := LineEdit {
+                text <=> root.search-query;
+                placeholder-text: "Buscar por nombre, partido, cargo o entidad federativa...";
+                accessible-role: AccessibleRole.text-input;
+                accessible-label: "Buscar funcionario por nombre, partido, cargo o entidad";
+                horizontal-stretch: 1;
+
+                edited(val) => {
+                    root.search-changed(val);
+                }
+
+                accepted(val) => {
+                    root.search-changed(val);
+                }
+            }
+
+            Button {
+                text: "Limpiar";
+                enabled: root.search-query != "";
+                accessible-label: "Limpiar búsqueda";
+                clicked => {
+                    root.search-query = "";
+                    root.search-changed("");
+                }
+            }
+        }
+
+        HorizontalBox {
+            padding: 0px;
+            spacing: 12px;
+            vertical-stretch: 1;
+
+            Rectangle {
+                horizontal-stretch: 1;
+                background: root.surface-color;
+                border-radius: 12px;
+                border-width: 1px;
+                border-color: root.border-col;
+
+                VerticalBox {
+                    padding: 12px;
+                    spacing: 8px;
+
+                    Text {
+                        text: "Resultados (" + root.results.length + ")";
+                        color: root.text-primary;
+                        font-size: 14px;
+                        font-weight: 700;
+                    }
+
+                    if root.results.length == 0 : Rectangle {
+                        vertical-stretch: 1;
+                        Text {
+                            text: root.is-fallback
+                                ? "Coloca tlatoa.db junto al ejecutable o ejecuta tools/build_mobile_db.py"
+                                : "No se encontraron registros para esa consulta.";
+                            color: root.text-muted;
+                            font-size: 13px;
+                            wrap: word-wrap;
+                            horizontal-alignment: center;
+                            vertical-alignment: center;
+                        }
+                    }
+
+                    if root.results.length > 0 : ListView {
+                        vertical-stretch: 1;
+                        accessible-role: AccessibleRole.list;
+                        accessible-label: "Resultados del catálogo";
+
+                        for item in root.results : Rectangle {
+                            height: 92px;
+                            border-radius: 10px;
+                            background: item.slug == root.selected-slug ? root.surface-alt : root.surface-color;
+                            border-width: item.slug == root.selected-slug ? 2px : 1px;
+                            border-color: item.slug == root.selected-slug ? root.accent-color : root.border-col;
+                            accessible-role: AccessibleRole.list-item;
+                            accessible-label: item.nombre + ", " + item.partido + ", " + item.cargo + ", " + item.entidad;
+                            accessible-action-default => {
+                                root.select-politico(item.slug);
+                            }
+
+                            TouchArea {
+                                clicked => {
+                                    root.select-politico(item.slug);
+                                }
+                            }
+
+                            VerticalLayout {
+                                padding: 10px;
+                                spacing: 4px;
+
+                                HorizontalLayout {
+                                    spacing: 8px;
+                                    alignment: space-between;
+
+                                    Rectangle {
+                                        border-radius: 6px;
+                                        background: item.partido-color;
+                                        height: 22px;
+
+                                        HorizontalLayout {
+                                            padding-left: 8px;
+                                            padding-right: 8px;
+                                            Text {
+                                                text: item.partido;
+                                                color: #FFFFFF;
+                                                font-size: 11px;
+                                                font-weight: 700;
+                                                vertical-alignment: center;
+                                            }
+                                        }
+                                    }
+
+                                    Text {
+                                        text: item.entidad;
+                                        color: root.text-muted;
+                                        font-size: 12px;
+                                        vertical-alignment: center;
+                                    }
+                                }
+
+                                Text {
+                                    text: item.nombre;
+                                    color: root.text-primary;
+                                    font-size: 14px;
+                                    font-weight: 700;
+                                    overflow: elide;
+                                }
+
+                                Text {
+                                    text: item.cargo;
+                                    color: root.text-muted;
+                                    font-size: 12px;
+                                    overflow: elide;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            Rectangle {
+                horizontal-stretch: 1;
+                background: root.surface-color;
+                border-radius: 12px;
+                border-width: 1px;
+                border-color: root.border-col;
+
+                ScrollView {
+                    accessible-role: AccessibleRole.region;
+                    accessible-label: "Ficha detallada del funcionario";
+
+                    VerticalBox {
+                        padding: 16px;
+                        spacing: 10px;
+
+                        if !root.detail.has-selection : Text {
+                            text: "Selecciona un registro de la lista para consultar su ficha cívica y fuente oficial verificable.";
+                            color: root.text-muted;
+                            font-size: 14px;
+                            wrap: word-wrap;
+                        }
+
+                        if root.detail.has-selection : VerticalLayout {
+                            spacing: 10px;
+
+                            Rectangle {
+                                border-radius: 6px;
+                                background: root.detail.partido-color;
+                                height: 24px;
+                                HorizontalLayout {
+                                    padding-left: 10px;
+                                    padding-right: 10px;
+                                    Text {
+                                        text: root.detail.partido;
+                                        color: #FFFFFF;
+                                        font-size: 12px;
+                                        font-weight: 700;
+                                        vertical-alignment: center;
+                                    }
+                                }
+                            }
+
+                            Text {
+                                text: root.detail.nombre;
+                                color: root.text-primary;
+                                font-size: 20px;
+                                font-weight: 700;
+                                wrap: word-wrap;
+                            }
+
+                            Text {
+                                text: "Cargo: " + root.detail.cargo;
+                                color: root.text-primary;
+                                font-size: 14px;
+                                wrap: word-wrap;
+                            }
+
+                            Text {
+                                text: "Cámara / Institución: " + root.detail.camara;
+                                color: root.text-muted;
+                                font-size: 13px;
+                                wrap: word-wrap;
+                            }
+
+                            Text {
+                                text: "Entidad: " + root.detail.entidad;
+                                color: root.text-muted;
+                                font-size: 13px;
+                                wrap: word-wrap;
+                            }
+
+                            Text {
+                                text: "Principio de elección: " + root.detail.principio;
+                                color: root.text-muted;
+                                font-size: 13px;
+                                wrap: word-wrap;
+                            }
+
+                            Text {
+                                text: "Periodo / Inicio: " + root.detail.periodo;
+                                color: root.text-muted;
+                                font-size: 13px;
+                                wrap: word-wrap;
+                            }
+
+                            Text {
+                                text: "Suplente: " + root.detail.suplente;
+                                color: root.text-muted;
+                                font-size: 13px;
+                                wrap: word-wrap;
+                            }
+
+                            Text {
+                                text: "Escolaridad: " + root.detail.escolaridad;
+                                color: root.text-muted;
+                                font-size: 13px;
+                                wrap: word-wrap;
+                            }
+
+                            Text {
+                                text: "Fuente oficial: " + (root.detail.has-valid-url ? root.detail.fuente-url : "Sin datos");
+                                color: root.text-muted;
+                                font-size: 12px;
+                                wrap: word-wrap;
+                            }
+
+                            if root.detail.has-valid-url : Button {
+                                text: "Abrir fuente oficial";
+                                accessible-label: "Abrir fuente oficial en el navegador";
+                                clicked => {
+                                    root.open-source-url(root.detail.fuente-url);
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

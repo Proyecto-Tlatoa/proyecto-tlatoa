@@ -1,0 +1,33 @@
+name: Tlatoa
+options:
+  bundleIdPrefix: org.tlatoa
+  deploymentTarget:
+    iOS: "14.0"
+targets:
+  Tlatoa:
+    type: application
+    platform: iOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: TlatoaApp.swift
+      - path: TlatoaBridge.swift
+    resources:
+      - path: tlatoa.db
+    info:
+      path: Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.tlatoa.ios
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ENABLE_BITCODE: NO
+    dependencies:
+      - framework: Frameworks/TlatoaCore.xcframework
+        embed: false
+      - framework: Frameworks/TlatoaShared.framework
+        embed: false
+      - sdk: libc++.tbd
+      - sdk: libz.tbd
+      - sdk: Metal.framework
+      - sdk: QuartzCore.framework
+      - sdk: UIKit.framework

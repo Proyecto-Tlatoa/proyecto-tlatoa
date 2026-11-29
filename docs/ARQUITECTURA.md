@@ -24,8 +24,8 @@ flowchart TD
 
     CACHE --> WEB["app/main.py\n(FastAPI + Jinja2 :8000)"]
     PJSON --> PWA["pages/\n(PWA Offline + Service Worker)"]
-    DB --> DESK["crates/tlatoa-desktop\n(Cliente Rust Alpha)"]
-    DB --> ANDR["android/\n(App Kotlin + JNI Alpha)"]
+    DB --> DESK["crates/tlatoa-desktop\n(Cliente Rust + Slint)"]
+    DB --> ANDR["android/ + iosApp/\n(Kotlin Compose Multiplatform + JNI/C-ABI)"]
 ```
 
 *Nota histórica:* El antiguo prototipo en PHP y MySQL fue retirado tras concluir la migración al stack Python + SQLite FTS5.
@@ -42,8 +42,8 @@ flowchart TD
 | `app/templates/` | Vistas Jinja2 modulares y parciales accesibles (`< 400` líneas cada archivo) | Activo |
 | `assets/` | CSS (`tlatoa.css`, `mapa.css`, `explorador.css`, `politico.css`), JS sin código inline y vendor Bootstrap local | Activo |
 | `pages/` | PWA estática offline-first (`index.html`, `sw.js`, `site.webmanifest`, `data/search_index.json`) | Activo |
-| `crates/` | Workspace Rust (`tlatoa-core` y `tlatoa-desktop`) con feature opcional `scraper` en sandbox Lua | **Alpha** |
-| `android/` | App móvil en Kotlin + Jetpack Compose enlazada a `tlatoa-core` vía JNI con fallback SQLite nativo | **Alpha** |
+| `crates/` | Workspace Rust (`tlatoa-core` con exports JNI + C-ABI `XCFramework`, y `tlatoa-desktop` nativo con **Slint** + `renderer-software` + AccessKit) | **Alpha** |
+| `android/` e `iosApp/` | App móvil compartida en **Kotlin + Compose Multiplatform** (`:shared` desde Android 5.0 `minSdk 21` + `:app` Android + shell SwiftUI `iosApp/`) enlazada a `tlatoa-core` | **Alpha** |
 | `tools/` | Utilidades CLI (`build_mobile_db.py`, `build_pages_site.py`, `safe_overwrite.py`, `audit_encoding.py`, `run.ps1`) | Activo |
 | `tests/` | Pruebas unitarias automatizadas (`unittest`) sobre seguridad, datos, compilación y accesibilidad | Activo |
 | `storage/` | `data/json/` (datasets), `raw/` (fotos), `cache/` (índice runtime), `auditoria/` y `tlatoa.db` | Datos |

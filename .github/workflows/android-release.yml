@@ -34,10 +34,10 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Configurar Gradle 8.7
+      - name: Configurar Gradle 8.11.1
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.7'
+          gradle-version: '8.11.1'
 
       - name: Configurar Toolchain de Rust y Targets Android
         uses: dtolnay/rust-toolchain@stable
@@ -66,9 +66,9 @@ jobs:
           mkdir -p ../../android/app/src/main/jniLibs/armeabi-v7a
           mkdir -p ../../android/app/src/main/jniLibs/x86_64
 
-          cargo ndk -t arm64-v8a --platform 24 -o ../../android/app/src/main/jniLibs build --release
-          cargo ndk -t armeabi-v7a --platform 24 -o ../../android/app/src/main/jniLibs build --release || true
-          cargo ndk -t x86_64 --platform 24 -o ../../android/app/src/main/jniLibs build --release
+          cargo ndk -t arm64-v8a --platform 21 -o ../../android/app/src/main/jniLibs build --release
+          cargo ndk -t armeabi-v7a --platform 21 -o ../../android/app/src/main/jniLibs build --release
+          cargo ndk -t x86_64 --platform 21 -o ../../android/app/src/main/jniLibs build --release
 
       - name: Compilar APK Alpha con Gradle
         working-directory: android
@@ -79,9 +79,9 @@ jobs:
           TLATOA_KEY_PASS: ${{ secrets.TLATOA_KEY_PASS }}
         run: |
           if [ -n "$TLATOA_KEYSTORE_PATH" ]; then
-            gradle assembleRelease --no-daemon --stacktrace
+            gradle :app:assembleRelease --no-daemon --stacktrace
           else
-            gradle assembleDebug --no-daemon --stacktrace
+            gradle :app:assembleDebug --no-daemon --stacktrace
           fi
           mkdir -p ../dist
           APK_FILE=$(find app/build/outputs/apk -name "*.apk" | sort | head -n 1)

@@ -8,7 +8,7 @@ license = "AGPL-3.0"
 
 [lib]
 name = "tlatoa_core"
-crate-type = ["cdylib", "rlib"]
+crate-type = ["cdylib", "staticlib", "rlib"]
 
 [[bin]]
 name = "tlatoa-cli"

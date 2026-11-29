@@ -1,0 +1,4 @@
+module TlatoaCore {
+    header "tlatoa_core.h"
+    export *
+}

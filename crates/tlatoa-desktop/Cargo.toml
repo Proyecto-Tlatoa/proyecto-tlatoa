@@ -3,12 +3,15 @@ name = "tlatoa-desktop"
 version = "1.0.0"
 edition = "2021"
 authors = ["Kineyo", "Proyecto Tlatoa"]
-description = "Aplicación de escritorio nativa 100% offline para Proyecto Tlatoa"
+description = "Aplicación de escritorio nativa 100% offline para Proyecto Tlatoa (Rust + Slint)"
 license = "AGPL-3.0"
+build = "build.rs"
 
 [dependencies]
 tlatoa-core = { path = "../tlatoa-core" }
-tiny_http = "0.12"
-serde = { version = "1.0", features = ["derive"] }
+slint = { version = "1.15", features = ["renderer-software", "accessibility"] }
 serde_json = "1.0"
 webbrowser = "1.0"
+
+[build-dependencies]
+slint-build = "1.15"

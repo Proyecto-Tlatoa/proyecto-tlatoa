@@ -116,6 +116,18 @@ impl TlatoaEngine {
             .unwrap_or(0) as usize
     }
 
+    pub fn list_initial(&self, limit: usize) -> Result<Vec<PoliticoSummary>, rusqlite::Error> {
+        let safe_limit = limit.clamp(1, 200);
+        let mut stmt = self.conn.prepare(
+            "SELECT slug, nombre_completo, partido, partido_color, cargo, camara, entidad, foto_url
+             FROM politicos
+             ORDER BY es_activo DESC, nombre_completo ASC
+             LIMIT ?1",
+        )?;
+        let rows = stmt.query_map(params![safe_limit as i64], Self::map_summary_row)?;
+        Ok(rows.filter_map(Result::ok).collect())
+    }
+
     pub fn search(&self, query: &str, limit: usize) -> Result<Vec<PoliticoSummary>, rusqlite::Error> {
         let clean_q = query.trim();
         if clean_q.is_empty() {
@@ -208,6 +220,22 @@ pub fn init_engine(db_path: &str) -> Result<(), String> {
     Ok(())
 }
 
+pub fn list_initial_json(limit: usize) -> Result<String, String> {
+    let lock = GLOBAL_ENGINE
+        .lock()
+        .unwrap_or_else(|poisoned| poisoned.into_inner());
+    let engine = lock.as_ref().ok_or("TlatoaEngine no ha sido inicializado")?;
+    let results = engine.list_initial(limit).map_err(|e| e.to_string())?;
+    serde_json::to_string(&results).map_err(|e| e.to_string())
+}
+
+pub fn total_records_global() -> usize {
+    let lock = GLOBAL_ENGINE
+        .lock()
+        .unwrap_or_else(|poisoned| poisoned.into_inner());
+    lock.as_ref().map(|e| e.total_records()).unwrap_or(0)
+}
+
 pub fn search_json(query: &str, limit: usize) -> Result<String, String> {
     let lock = GLOBAL_ENGINE
         .lock()
@@ -273,6 +301,28 @@ pub mod jni_exports {
     }
 
     #[no_mangle]
+    pub extern "C" fn Java_org_tlatoa_core_TlatoaEngine_nativeListInitial(
+        env: JNIEnv,
+        _class: JClass,
+        limit: jint,
+    ) -> jstring {
+        let limit_val = if limit <= 0 { 40 } else { limit as usize };
+        let json_result = list_initial_json(limit_val).unwrap_or_else(|_| "[]".to_string());
+        match env.new_string(json_result) {
+            Ok(js) => js.into_raw(),
+            Err(_) => std::ptr::null_mut(),
+        }
+    }
+
+    #[no_mangle]
+    pub extern "C" fn Java_org_tlatoa_core_TlatoaEngine_nativeTotalRecords(
+        _env: JNIEnv,
+        _class: JClass,
+    ) -> jint {
+        total_records_global() as jint
+    }
+
+    #[no_mangle]
     pub extern "C" fn Java_org_tlatoa_core_TlatoaEngine_nativeGetPolitico(
         mut env: JNIEnv,
         _class: JClass,
@@ -286,6 +336,177 @@ pub mod jni_exports {
         match env.new_string(json_result) {
             Ok(js) => js.into_raw(),
             Err(_) => std::ptr::null_mut(),
+        }
+    }
+}
+
+// -----------------------------------------------------------------------------
+// C-ABI Exports for iOS (XCFramework / Swift) & FFI consumers
+// -----------------------------------------------------------------------------
+pub mod c_api {
+    use super::*;
+    use std::ffi::{CStr, CString};
+    use std::os::raw::{c_char, c_int};
+
+    fn into_c_string_ptr(value: String) -> *mut c_char {
+        let sanitized = value.replace('\0', "");
+        match CString::new(sanitized) {
+            Ok(c_str) => c_str.into_raw(),
+            Err(_) => std::ptr::null_mut(),
+        }
+    }
+
+    unsafe fn read_c_str<'a>(ptr: *const c_char) -> Option<&'a str> {
+        if ptr.is_null() {
+            return None;
+        }
+        CStr::from_ptr(ptr).to_str().ok()
+    }
+
+    #[no_mangle]
+    pub unsafe extern "C" fn tlatoa_init(db_path: *const c_char) -> bool {
+        let Some(path) = read_c_str(db_path) else {
+            return false;
+        };
+        init_engine(path).is_ok()
+    }
+
+    #[no_mangle]
+    pub extern "C" fn tlatoa_total_records() -> c_int {
+        total_records_global() as c_int
+    }
+
+    #[no_mangle]
+    pub unsafe extern "C" fn tlatoa_search_json(query: *const c_char, limit: c_int) -> *mut c_char {
+        let query_str = read_c_str(query).unwrap_or("");
+        let limit_val = if limit <= 0 { 40 } else { limit as usize };
+        let payload = search_json(query_str, limit_val).unwrap_or_else(|_| "[]".to_string());
+        into_c_string_ptr(payload)
+    }
+
+    #[no_mangle]
+    pub extern "C" fn tlatoa_list_initial_json(limit: c_int) -> *mut c_char {
+        let limit_val = if limit <= 0 { 40 } else { limit as usize };
+        let payload = list_initial_json(limit_val).unwrap_or_else(|_| "[]".to_string());
+        into_c_string_ptr(payload)
+    }
+
+    #[no_mangle]
+    pub unsafe extern "C" fn tlatoa_get_politico_json(slug: *const c_char) -> *mut c_char {
+        let slug_str = read_c_str(slug).unwrap_or("");
+        let payload = get_politico_json(slug_str).unwrap_or_else(|_| "null".to_string());
+        into_c_string_ptr(payload)
+    }
+
+    #[no_mangle]
+    pub unsafe extern "C" fn tlatoa_free_string(ptr: *mut c_char) {
+        if !ptr.is_null() {
+            drop(CString::from_raw(ptr));
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::ffi::{CStr, CString};
+
+    fn seed_test_engine() -> TlatoaEngine {
+        let engine = TlatoaEngine::open_in_memory_fallback().expect("in-memory sqlite");
+        engine
+            .conn
+            .execute(
+                "INSERT INTO politicos (slug, nombre_completo, partido, partido_color, cargo, camara, entidad, es_activo, foto_url, datos_json)
+                 VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, 1, '', ?8)",
+                params![
+                    "ana-lopez-test",
+                    "Ana López Prueba",
+                    "IND",
+                    "#2563EB",
+                    "Diputada Federal",
+                    "Diputados",
+                    "Jalisco",
+                    r#"{"slug":"ana-lopez-test","nombre_completo":"Ana López Prueba","metadata":{"fuente_url":"https://www.gob.mx/ejemplo"}}"#
+                ],
+            )
+            .expect("insert row");
+        engine
+            .conn
+            .execute(
+                "INSERT INTO politicos_fts (slug, nombre, partido, cargo, entidad)
+                 VALUES (?1, ?2, ?3, ?4, ?5)",
+                params![
+                    "ana-lopez-test",
+                    "Ana López Prueba",
+                    "IND",
+                    "Diputada Federal",
+                    "Jalisco"
+                ],
+            )
+            .expect("insert fts");
+        engine
+    }
+
+    #[test]
+    fn test_build_fts5_query_sanitizes_operators() {
+        assert_eq!(
+            build_fts5_query("Ana OR López-Test!").as_deref(),
+            Some("\"Ana\"* \"LópezTest\"*")
+        );
+        assert_eq!(build_fts5_query("AND OR NOT NEAR"), None);
+        assert_eq!(build_fts5_query("   "), None);
+    }
+
+    #[test]
+    fn test_engine_search_list_and_detail() {
+        let engine = seed_test_engine();
+        assert_eq!(engine.total_records(), 1);
+
+        let initial = engine.list_initial(10).expect("list_initial");
+        assert_eq!(initial.len(), 1);
+        assert_eq!(initial[0].slug, "ana-lopez-test");
+
+        let hits = engine.search("Lopez Jalisco", 10).expect("search");
+        assert_eq!(hits.len(), 1);
+        assert_eq!(hits[0].nombre_completo, "Ana López Prueba");
+
+        let detail = engine.get_by_slug("ana-lopez-test").expect("get_by_slug");
+        assert!(detail.is_some());
+        assert!(detail.unwrap().contains("gob.mx"));
+    }
+
+    #[test]
+    fn test_c_api_null_safety_and_roundtrip() {
+        unsafe {
+            assert!(!c_api::tlatoa_init(std::ptr::null()));
+            let empty_ptr = c_api::tlatoa_search_json(std::ptr::null(), 10);
+            assert!(!empty_ptr.is_null());
+            let empty_str = CStr::from_ptr(empty_ptr).to_string_lossy().into_owned();
+            c_api::tlatoa_free_string(empty_ptr);
+            assert_eq!(empty_str, "[]");
+
+            let engine = seed_test_engine();
+            {
+                let mut lock = GLOBAL_ENGINE
+                    .lock()
+                    .unwrap_or_else(|poisoned| poisoned.into_inner());
+                *lock = Some(engine);
+            }
+
+            assert_eq!(c_api::tlatoa_total_records(), 1);
+            let q = CString::new("Ana").unwrap();
+            let res_ptr = c_api::tlatoa_search_json(q.as_ptr(), 5);
+            let res_str = CStr::from_ptr(res_ptr).to_string_lossy().into_owned();
+            c_api::tlatoa_free_string(res_ptr);
+            assert!(res_str.contains("ana-lopez-test"));
+
+            let slug = CString::new("ana-lopez-test").unwrap();
+            let det_ptr = c_api::tlatoa_get_politico_json(slug.as_ptr());
+            let det_str = CStr::from_ptr(det_ptr).to_string_lossy().into_owned();
+            c_api::tlatoa_free_string(det_ptr);
+            assert!(det_str.contains("Ana López Prueba"));
+
+            c_api::tlatoa_free_string(std::ptr::null_mut());
         }
     }
 }

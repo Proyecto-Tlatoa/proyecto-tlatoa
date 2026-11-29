@@ -27,8 +27,8 @@ jobs:
             bundle_stem: tlatoa-desktop-windows-x86_64-portable
             binary_path: target/release/tlatoa-desktop.exe
           - os: macos-latest
-            artifact_name: tlatoa-desktop-macos-x86_64
-            bundle_stem: tlatoa-desktop-macos-x86_64-portable
+            artifact_name: tlatoa-desktop-macos-arm64
+            bundle_stem: tlatoa-desktop-macos-arm64-portable
             binary_path: target/release/tlatoa-desktop
 
     runs-on: ${{ matrix.os }}
@@ -46,12 +46,33 @@ jobs:
         shell: bash
         run: python tools/build_mobile_db.py
 
+      - name: Instalar dependencias de sistema para Slint (Linux)
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            build-essential \
+            pkg-config \
+            libfontconfig1-dev \
+            libx11-xcb1 \
+            libx11-dev \
+            libxcb1-dev \
+            libxkbcommon-dev \
+            libinput-dev \
+            libgbm-dev \
+            libwayland-dev
+
       - name: Configurar Toolchain de Rust
         uses: dtolnay/rust-toolchain@stable
 
       - name: Compilar Binario de Escritorio Alpha (${{ matrix.os }})
         shell: bash
         run: cargo build --release -p tlatoa-desktop
+
+      - name: Smoke test del motor SQLite de Escritorio
+        shell: bash
+        run: ./${{ matrix.binary_path }} --headless-check --db storage/tlatoa.db
 
       - name: Empaquetar Distribución Portable (Binario + tlatoa.db)
         shell: bash

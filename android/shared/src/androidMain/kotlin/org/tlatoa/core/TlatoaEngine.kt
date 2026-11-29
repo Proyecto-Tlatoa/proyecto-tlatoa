@@ -7,8 +7,8 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import org.json.JSONArray
 import org.tlatoa.data.PoliticoSummary
+import org.tlatoa.data.parseSummaryListJson
 import java.io.File
 import java.io.FileOutputStream
 
@@ -35,7 +35,9 @@ object TlatoaEngine {
 
     private external fun nativeInit(dbPath: String): Boolean
     private external fun nativeSearch(query: String, limit: Int): String
+    private external fun nativeListInitial(limit: Int): String
     private external fun nativeGetPolitico(slug: String): String
+    private external fun nativeTotalRecords(): Int
 
     private fun getAppVersionStamp(context: Context): String {
         return try {
@@ -77,9 +79,8 @@ object TlatoaEngine {
                         tmpFile.delete()
                     }
                     metaFile.writeText(expectedMeta)
-                } catch (e: Exception) {
+                } catch (_: Exception) {
                     tmpFile.delete()
-                    e.printStackTrace()
                     return@withLock false
                 }
             }
@@ -111,24 +112,78 @@ object TlatoaEngine {
             )
             fallbackDb = db
             db
-        } catch (e: Exception) {
-            e.printStackTrace()
+        } catch (_: Exception) {
             null
         }
     }
 
     fun isUsingNativeRust(): Boolean = jniInitialized
 
-    fun search(query: String, limit: Int = 30): List<PoliticoSummary> {
+    fun totalRecords(): Int {
+        if (jniInitialized) {
+            try {
+                return nativeTotalRecords()
+            } catch (_: Throwable) {
+            }
+        }
+        val db = getOrOpenFallbackDb() ?: return 0
+        return try {
+            db.rawQuery("SELECT count(*) FROM politicos", null).use { c ->
+                if (c.moveToFirst()) c.getInt(0) else 0
+            }
+        } catch (_: Exception) {
+            0
+        }
+    }
+
+    fun listInitial(limit: Int = 40): List<PoliticoSummary> {
+        val safeLimit = limit.coerceIn(1, 200)
+        if (jniInitialized) {
+            try {
+                val jsonStr = nativeListInitial(safeLimit)
+                return parseSummaryListJson(jsonStr)
+            } catch (_: Throwable) {
+            }
+        }
+        val db = getOrOpenFallbackDb() ?: return emptyList()
+        val list = mutableListOf<PoliticoSummary>()
+        try {
+            db.rawQuery(
+                """SELECT slug, nombre_completo, partido, partido_color, cargo, camara, entidad, foto_url
+                   FROM politicos
+                   ORDER BY es_activo DESC, nombre_completo ASC
+                   LIMIT ?""",
+                arrayOf(safeLimit.toString())
+            ).use { c ->
+                while (c.moveToNext()) {
+                    list.add(
+                        PoliticoSummary(
+                            slug = c.getString(0) ?: "",
+                            nombreCompleto = c.getString(1) ?: "",
+                            partido = c.getString(2) ?: "",
+                            partidoColor = c.getString(3) ?: "#59616B",
+                            cargo = c.getString(4) ?: "",
+                            camara = c.getString(5) ?: "",
+                            entidad = c.getString(6) ?: "",
+                            fotoUrl = c.getString(7) ?: ""
+                        )
+                    )
+                }
+            }
+        } catch (_: Exception) {
+        }
+        return list
+    }
+
+    fun search(query: String, limit: Int = 40): List<PoliticoSummary> {
         val cleanQuery = query.trim()
         if (cleanQuery.isEmpty()) return emptyList()
 
         if (jniInitialized) {
             try {
                 val jsonStr = nativeSearch(cleanQuery, limit)
-                return parseSummaryJson(jsonStr)
+                return parseSummaryListJson(jsonStr)
             } catch (_: Throwable) {
-                // Continuar al fallback SQLite si ocurre error JNI
             }
         }
 
@@ -144,7 +199,6 @@ object TlatoaEngine {
                 val res = nativeGetPolitico(cleanSlug)
                 if (res.isNotEmpty() && res != "null") return res
             } catch (_: Throwable) {
-                // Continuar al fallback SQLite
             }
         }
 
@@ -161,34 +215,10 @@ object TlatoaEngine {
         }
     }
 
-    private fun parseSummaryJson(jsonStr: String): List<PoliticoSummary> {
-        val list = mutableListOf<PoliticoSummary>()
-        try {
-            val array = JSONArray(jsonStr)
-            for (i in 0 until array.length()) {
-                val obj = array.getJSONObject(i)
-                list.add(
-                    PoliticoSummary(
-                        slug = obj.optString("slug"),
-                        nombreCompleto = obj.optString("nombre_completo"),
-                        partido = obj.optString("partido"),
-                        partidoColor = obj.optString("partido_color", "#59616B"),
-                        cargo = obj.optString("cargo"),
-                        camara = obj.optString("camara"),
-                        entidad = obj.optString("entidad"),
-                        fotoUrl = obj.optString("foto_url")
-                    )
-                )
-            }
-        } catch (_: Exception) {
-        }
-        return list
-    }
-
     private fun searchFallbackSqlite(query: String, limit: Int): List<PoliticoSummary> {
         val db = getOrOpenFallbackDb() ?: return emptyList()
         val list = mutableListOf<PoliticoSummary>()
-        val safeLimit = limit.coerceIn(1, 100).toString()
+        val safeLimit = limit.coerceIn(1, 200).toString()
 
         val tokens = query.split(Regex("\\s+"))
             .map { it.replace(Regex("[^\\p{L}\\p{N}]"), "") }
@@ -258,4 +288,21 @@ object TlatoaEngine {
         }
         return list
     }
+}
+
+class AndroidTlatoaRepository(private val context: Context) : TlatoaRepository {
+    override suspend fun initialize(): Boolean = TlatoaEngine.initAsync(context)
+
+    override suspend fun search(query: String, limit: Int): List<PoliticoSummary> =
+        withContext(Dispatchers.IO) { TlatoaEngine.search(query, limit) }
+
+    override suspend fun listInitial(limit: Int): List<PoliticoSummary> =
+        withContext(Dispatchers.IO) { TlatoaEngine.listInitial(limit) }
+
+    override suspend fun getPoliticoDetailsJson(slug: String): String =
+        withContext(Dispatchers.IO) { TlatoaEngine.getPoliticoDetails(slug) }
+
+    override fun totalRecords(): Int = TlatoaEngine.totalRecords()
+
+    override fun isUsingNativeRust(): Boolean = TlatoaEngine.isUsingNativeRust()
 }

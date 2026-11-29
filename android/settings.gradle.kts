@@ -14,4 +14,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "ProyectoTlatoa"
-include(":app")
+include(":shared", ":app")

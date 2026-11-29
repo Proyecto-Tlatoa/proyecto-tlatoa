@@ -45,11 +45,28 @@ jobs:
           python3 tools/build_mobile_db.py
           python3 tools/build_pages_site.py
 
+      - name: Instalar dependencias de sistema para Slint (Linux)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            build-essential \
+            pkg-config \
+            libfontconfig1-dev \
+            libx11-xcb1 \
+            libx11-dev \
+            libxcb1-dev \
+            libxkbcommon-dev \
+            libinput-dev \
+            libgbm-dev \
+            libwayland-dev
+
       - name: Configurar Toolchain de Rust (Alpha)
         uses: dtolnay/rust-toolchain@stable
 
-      - name: Validar Workspace Rust
-        run: cargo check --workspace
+      - name: Validar Workspace Rust y Pruebas Core
+        run: |
+          cargo check --workspace
+          cargo test -p tlatoa-core
 
       - name: Auditar Sin Secretos ni Archivos Prohibidos
         run: |

@@ -1,0 +1,91 @@
+name: "Build & Release iOS (Compose Multiplatform + Rust)"
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-ios:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout Código
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Compilar Base de Datos SQLite (tlatoa.db)
+        run: |
+          python3 tools/build_mobile_db.py
+          cp storage/tlatoa.db iosApp/tlatoa.db
+
+      - name: Configurar Toolchain de Rust y Targets iOS
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios, aarch64-apple-ios-sim
+
+      - name: Compilar TlatoaCore.xcframework (C-ABI Estático)
+        run: |
+          cargo build --release -p tlatoa-core --target aarch64-apple-ios
+          cargo build --release -p tlatoa-core --target aarch64-apple-ios-sim
+          mkdir -p iosApp/Frameworks
+          rm -rf iosApp/Frameworks/TlatoaCore.xcframework
+          xcodebuild -create-xcframework \
+            -library target/aarch64-apple-ios/release/libtlatoa_core.a \
+            -headers crates/tlatoa-core/include \
+            -library target/aarch64-apple-ios-sim/release/libtlatoa_core.a \
+            -headers crates/tlatoa-core/include \
+            -output iosApp/Frameworks/TlatoaCore.xcframework
+
+      - name: Configurar JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Configurar Gradle 8.11.1
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+
+      - name: Compilar TlatoaShared.framework (Compose Multiplatform)
+        working-directory: android
+        run: |
+          gradle :shared:linkReleaseFrameworkIosArm64 :shared:linkDebugFrameworkIosSimulatorArm64 --no-daemon --stacktrace
+          mkdir -p ../iosApp/Frameworks
+          rm -rf ../iosApp/Frameworks/TlatoaShared.framework
+          cp -R shared/build/bin/iosSimulatorArm64/debugFramework/TlatoaShared.framework ../iosApp/Frameworks/TlatoaShared.framework
+
+      - name: Instalar XcodeGen y Compilar App iOS (Simulador sin firma)
+        run: |
+          brew install xcodegen
+          cd iosApp
+          xcodegen generate
+          xcodebuild \
+            -project Tlatoa.xcodeproj \
+            -scheme Tlatoa \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+          mkdir -p ../dist/ios
+          cp -R ../iosApp/Frameworks/TlatoaCore.xcframework ../dist/ios/
+          cp -R build/Build/Products/Debug-iphonesimulator/Tlatoa.app ../dist/ios/
+          cp ../storage/tlatoa.db ../dist/ios/tlatoa.db
+
+      - name: Subir Artefactos iOS
+        uses: actions/upload-artifact@v4
+        with:
+          name: tlatoa-ios-simulator-alpha
+          path: dist/ios
+          if-no-files-found: error

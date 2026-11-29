@@ -1,7 +1,12 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Proyecto Tlatoa — Observatorio Ciudadano de Datos Abiertos" width="88%">
 
-  <h1>Proyecto Tlatoa</h1>
+<h1>Proyecto Tlatoa</h1>
+
+</div>
+
+<div align="center">
+
+<img src="assets/banner.png" alt="Proyecto Tlatoa — Observatorio Ciudadano de Datos Abiertos" width="90%" style="border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.5);">
 
   <p>
     <strong>Observatorio ciudadano abierto y neutral para consultar información oficial de representantes públicos en México.</strong>

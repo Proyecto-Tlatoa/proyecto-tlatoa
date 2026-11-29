@@ -1,63 +1,13 @@
-use std::path::{Component, Path, PathBuf};
+use serde_json::Value;
+use slint::{Color, ModelRc, SharedString, VecModel};
+use std::path::PathBuf;
+use std::rc::Rc;
 use std::sync::Arc;
-use std::thread;
-use std::time::Duration;
-use tiny_http::{Header, Response, Server, StatusCode};
-use tlatoa_core::TlatoaEngine;
+use tlatoa_core::{PoliticoSummary, TlatoaEngine};
 
-const UI_HTML: &str = include_str!("ui.html");
-
-fn collect_static_dirs(rel_dir: &str) -> Vec<PathBuf> {
-    let mut dirs = Vec::new();
-    if let Ok(exe_path) = std::env::current_exe() {
-        if let Some(exe_dir) = exe_path.parent() {
-            dirs.push(exe_dir.join(rel_dir));
-            dirs.push(exe_dir.join("..").join(rel_dir));
-            dirs.push(exe_dir.join("../..").join(rel_dir));
-        }
-    }
-    dirs.push(PathBuf::from(rel_dir));
-    dirs
-}
-
-fn resolve_safe_static_file(base_dirs: &[PathBuf], raw_sub: &str) -> Option<PathBuf> {
-    let clean_sub = raw_sub.split('?').next().unwrap_or("");
-    if clean_sub.is_empty()
-        || clean_sub.starts_with('/')
-        || clean_sub.starts_with('\\')
-        || clean_sub.contains("..")
-        || clean_sub.contains('\\')
-    {
-        return None;
-    }
-
-    let rel_path = Path::new(clean_sub);
-    if rel_path.is_absolute() {
-        return None;
-    }
-    for comp in rel_path.components() {
-        if !matches!(comp, Component::Normal(_)) {
-            return None;
-        }
-    }
-
-    for base in base_dirs {
-        let Ok(canon_base) = std::fs::canonicalize(base) else {
-            continue;
-        };
-        let candidate = canon_base.join(rel_path);
-        let Ok(canon_file) = std::fs::canonicalize(&candidate) else {
-            continue;
-        };
-        if canon_file.starts_with(&canon_base) && canon_file.is_file() {
-            return Some(canon_file);
-        }
-    }
-    None
-}
+slint::include_modules!();
 
 fn find_database_path() -> PathBuf {
-    // 1. Argumento CLI --db <ruta>
     let args: Vec<String> = std::env::args().collect();
     for i in 0..args.len() {
         if args[i] == "--db" && i + 1 < args.len() {
@@ -68,7 +18,6 @@ fn find_database_path() -> PathBuf {
         }
     }
 
-    // 2. Variable de entorno TLATOA_DB_PATH
     if let Ok(env_db) = std::env::var("TLATOA_DB_PATH") {
         let p = PathBuf::from(env_db);
         if p.exists() {
@@ -76,7 +25,6 @@ fn find_database_path() -> PathBuf {
         }
     }
 
-    // 3. Junto al ejecutable o en sus carpetas padre (distribución portable)
     if let Ok(exe_path) = std::env::current_exe() {
         if let Some(exe_dir) = exe_path.parent() {
             let exe_candidates = [
@@ -95,7 +43,6 @@ fn find_database_path() -> PathBuf {
         }
     }
 
-    // 4. Rutas relativas al directorio actual de trabajo
     let cwd_candidates = [
         PathBuf::from("storage/tlatoa.db"),
         PathBuf::from("tlatoa.db"),
@@ -108,7 +55,6 @@ fn find_database_path() -> PathBuf {
         }
     }
 
-    // 5. Directorio de datos del usuario (Linux/macOS HOME o Windows APPDATA)
     if let Ok(home) = std::env::var("HOME") {
         let user_db = PathBuf::from(home).join(".local/share/tlatoa/tlatoa.db");
         if user_db.exists() {
@@ -125,227 +71,192 @@ fn find_database_path() -> PathBuf {
     PathBuf::from("storage/tlatoa.db")
 }
 
-fn parse_query_param(url: &str, param: &str) -> Option<String> {
-    let query_start = url.find('?')?;
-    let query_str = &url[query_start + 1..];
-    for pair in query_str.split('&') {
-        let mut parts = pair.splitn(2, '=');
-        if let (Some(k), Some(v)) = (parts.next(), parts.next()) {
-            if k == param {
-                return Some(urlencoding_decode(v));
-            }
+fn parse_hex_color(raw: &str) -> Color {
+    let trimmed = raw.trim().trim_start_matches('#');
+    if trimmed.len() == 6 {
+        if let (Ok(r), Ok(g), Ok(b)) = (
+            u8::from_str_radix(&trimmed[0..2], 16),
+            u8::from_str_radix(&trimmed[2..4], 16),
+            u8::from_str_radix(&trimmed[4..6], 16),
+        ) {
+            return Color::from_rgb_u8(r, g, b);
         }
     }
-    None
+    Color::from_rgb_u8(0x59, 0x61, 0x6B)
 }
 
-/// Decodificador URL seguro para secuencias UTF-8 multibyte (ñ, á, é, í, ó, ú, ü).
-fn urlencoding_decode(s: &str) -> String {
-    let mut raw_bytes = Vec::with_capacity(s.len());
-    let mut bytes = s.bytes();
-    while let Some(b) = bytes.next() {
-        if b == b'%' {
-            let h1 = bytes.next();
-            let h2 = bytes.next();
-            if let (Some(c1), Some(c2)) = (h1, h2) {
-                let hex = [c1, c2];
-                if let Ok(hex_str) = std::str::from_utf8(&hex) {
-                    if let Ok(byte_val) = u8::from_str_radix(hex_str, 16) {
-                        raw_bytes.push(byte_val);
-                        continue;
-                    }
-                }
-            }
-            raw_bytes.push(b'%');
-        } else if b == b'+' {
-            raw_bytes.push(b' ');
-        } else {
-            raw_bytes.push(b);
-        }
+fn clean_text(raw: &str) -> String {
+    let t = raw.trim();
+    if t.is_empty() || t.eq_ignore_ascii_case("null") {
+        "Sin datos".to_string()
+    } else {
+        t.to_string()
     }
-    String::from_utf8_lossy(&raw_bytes).into_owned()
 }
 
-fn bind_server_with_fallback() -> Server {
-    if let Ok(port_str) = std::env::var("TLATOA_PORT") {
-        let addr = format!("127.0.0.1:{}", port_str.trim());
-        if let Ok(srv) = Server::http(&addr) {
-            return srv;
-        }
-        eprintln!(
-            "⚠️ El puerto solicitado ({}) está ocupado o no es válido. Activando puerto dinámico automático...",
-            addr
-        );
-    }
+fn json_str(obj: &Value, key: &str) -> Option<String> {
+    obj.get(key)
+        .and_then(|v| v.as_str())
+        .map(str::trim)
+        .filter(|s| !s.is_empty() && !s.eq_ignore_ascii_case("null"))
+        .map(ToOwned::to_owned)
+}
 
-    // Probar primero el puerto estándar 8080 y luego rango 8081..8095
-    for port in 8080..=8095 {
-        let addr = format!("127.0.0.1:{}", port);
-        if let Ok(srv) = Server::http(&addr) {
-            return srv;
-        }
+fn to_slint_item(p: &PoliticoSummary) -> PoliticoItem {
+    PoliticoItem {
+        slug: SharedString::from(p.slug.as_str()),
+        nombre: SharedString::from(clean_text(&p.nombre_completo)),
+        partido: SharedString::from(clean_text(&p.partido)),
+        partido_color: parse_hex_color(&p.partido_color),
+        cargo: SharedString::from(clean_text(&p.cargo)),
+        camara: SharedString::from(clean_text(&p.camara)),
+        entidad: SharedString::from(clean_text(&p.entidad)),
     }
+}
 
-    // Último recurso: puerto dinámico del sistema operativo
-    if let Ok(srv) = Server::http("127.0.0.1:0") {
-        return srv;
+fn build_detail_data(summary: &PoliticoSummary, raw_json: Option<&str>) -> PoliticoDetailData {
+    let parsed = raw_json.and_then(|s| serde_json::from_str::<Value>(s).ok());
+    let principio = parsed
+        .as_ref()
+        .and_then(|v| json_str(v, "principio_eleccion"))
+        .unwrap_or_else(|| "Sin datos".to_string());
+    let periodo = parsed
+        .as_ref()
+        .and_then(|v| {
+            json_str(v, "periodo")
+                .or_else(|| json_str(v, "fecha_toma_protesta"))
+                .or_else(|| json_str(v, "fecha_inicio"))
+        })
+        .unwrap_or_else(|| "Sin datos".to_string());
+    let suplente = parsed
+        .as_ref()
+        .and_then(|v| json_str(v, "suplente_nombre"))
+        .unwrap_or_else(|| "Sin datos".to_string());
+    let escolaridad = parsed
+        .as_ref()
+        .and_then(|v| {
+            json_str(v, "ultimo_grado_estudios")
+                .or_else(|| json_str(v, "preparacion_academica"))
+        })
+        .unwrap_or_else(|| "Sin datos".to_string());
+    let fuente_url = parsed
+        .as_ref()
+        .and_then(|v| {
+            v.get("metadata")
+                .and_then(|m| json_str(m, "fuente_url"))
+                .or_else(|| json_str(v, "fuente_url"))
+        })
+        .unwrap_or_default();
+    let has_valid_url = fuente_url.starts_with("https://") || fuente_url.starts_with("http://");
+
+    PoliticoDetailData {
+        has_selection: true,
+        slug: SharedString::from(summary.slug.as_str()),
+        nombre: SharedString::from(clean_text(&summary.nombre_completo)),
+        partido: SharedString::from(clean_text(&summary.partido)),
+        partido_color: parse_hex_color(&summary.partido_color),
+        cargo: SharedString::from(clean_text(&summary.cargo)),
+        camara: SharedString::from(clean_text(&summary.camara)),
+        entidad: SharedString::from(clean_text(&summary.entidad)),
+        principio: SharedString::from(principio),
+        periodo: SharedString::from(periodo),
+        suplente: SharedString::from(suplente),
+        escolaridad: SharedString::from(escolaridad),
+        fuente_url: SharedString::from(fuente_url),
+        has_valid_url,
     }
+}
 
-    panic!("No fue posible abrir un socket local en 127.0.0.1. Verifica tu firewall local.");
+fn load_items(engine: &TlatoaEngine, query: &str) -> Vec<PoliticoSummary> {
+    let trimmed = query.trim();
+    if trimmed.is_empty() {
+        engine.list_initial(60).unwrap_or_default()
+    } else {
+        engine.search(trimmed, 60).unwrap_or_default()
+    }
 }
 
 fn main() {
-    let db_path = find_database_path();
-    println!(">>> Inicializando Proyecto Tlatoa (Escritorio Offline)...");
+    let args: Vec<String> = std::env::args().collect();
+    if args.iter().any(|a| a == "--software") {
+        std::env::set_var("SLINT_BACKEND", "winit-software");
+    }
 
-    let engine = match TlatoaEngine::open_or_fallback(db_path.to_str().unwrap_or("storage/tlatoa.db")) {
-        Ok(e) => {
-            if e.is_fallback() {
-                eprintln!(
-                    "⚠️ Aviso: No se encontró '{}' en disco. Iniciando en modo diagnóstico de respaldo.",
-                    db_path.display()
-                );
-                eprintln!("   Para cargar todos los datos coloca 'tlatoa.db' junto al ejecutable o ejecuta:");
-                eprintln!("   python3 tools/build_mobile_db.py");
-            }
-            Arc::new(e)
-        }
+    let db_path = find_database_path();
+    let engine = match TlatoaEngine::open_or_fallback(db_path.to_str().unwrap_or("storage/tlatoa.db"))
+    {
+        Ok(e) => Arc::new(e),
         Err(err) => {
-            eprintln!("❌ Error crítico al inicializar motor SQLite: {}", err);
+            eprintln!("Error crítico al inicializar SQLite: {}", err);
             std::process::exit(1);
         }
     };
 
-    let server = bind_server_with_fallback();
-    let port = server.server_addr().to_ip().map(|ip| ip.port()).unwrap_or(8080);
-    let app_url = format!("http://127.0.0.1:{}", port);
+    if args.iter().any(|a| a == "--headless-check") {
+        println!(
+            "tlatoa-desktop OK | db={} | fallback={} | records={}",
+            db_path.display(),
+            engine.is_fallback(),
+            engine.total_records()
+        );
+        return;
+    }
 
-    println!("========================================================");
-    println!(" 🇲🇽 PROYECTO TLATOA — APLICACIÓN DE ESCRITORIO OFFLINE");
-    println!("========================================================");
-    println!(" ⚡ Motor: Rust Core Engine + SQLite FTS5 (< 1ms latencia)");
-    println!(" 📊 Registros cargados: {}", engine.total_records());
-    println!(" 🌐 Servidor Nativo: {}", app_url);
-    println!(" 🔒 100% Desconectado: Cero dependencias externas");
-    println!("========================================================");
-    println!(" Presiona Ctrl+C en cualquier momento para salir.");
+    let app = AppWindow::new().expect("No se pudo inicializar la ventana Slint");
+    let total = engine.total_records();
+    app.set_is_fallback(engine.is_fallback());
+    app.set_status_text(SharedString::from(format!(
+        "{} registros indexados",
+        total
+    )));
 
-    let no_browser = std::env::var("TLATOA_NO_BROWSER").unwrap_or_default() == "1"
-        || std::env::args().any(|a| a == "--no-browser");
-    if !no_browser {
-        let open_url = app_url.clone();
-        thread::spawn(move || {
-            thread::sleep(Duration::from_millis(250));
-            if webbrowser::open(&open_url).is_err() {
-                eprintln!(
-                    "ℹ️ Abre manualmente en tu navegador la dirección: {}",
-                    open_url
-                );
+    let current_items = Rc::new(std::cell::RefCell::new(load_items(&engine, "")));
+    let initial_ui_items: Vec<PoliticoItem> =
+        current_items.borrow().iter().map(to_slint_item).collect();
+    app.set_results(ModelRc::new(VecModel::from(initial_ui_items)));
+
+    {
+        let app_weak = app.as_weak();
+        let engine_ref = Arc::clone(&engine);
+        let items_ref = Rc::clone(&current_items);
+        app.on_search_changed(move |query| {
+            let Some(ui) = app_weak.upgrade() else {
+                return;
+            };
+            let found = load_items(&engine_ref, query.as_str());
+            let ui_items: Vec<PoliticoItem> = found.iter().map(to_slint_item).collect();
+            *items_ref.borrow_mut() = found;
+            ui.set_results(ModelRc::new(VecModel::from(ui_items)));
+        });
+    }
+
+    {
+        let app_weak = app.as_weak();
+        let engine_ref = Arc::clone(&engine);
+        let items_ref = Rc::clone(&current_items);
+        app.on_select_politico(move |slug| {
+            let Some(ui) = app_weak.upgrade() else {
+                return;
+            };
+            let target = slug.as_str();
+            let list = items_ref.borrow();
+            if let Some(summary) = list.iter().find(|p| p.slug == target) {
+                let raw = engine_ref.get_by_slug(target).ok().flatten();
+                ui.set_selected_slug(SharedString::from(target));
+                ui.set_detail(build_detail_data(summary, raw.as_deref()));
             }
         });
     }
 
-    let header_html =
-        Header::from_bytes(&b"Content-Type"[..], &b"text/html; charset=utf-8"[..]).unwrap();
-    let header_json =
-        Header::from_bytes(&b"Content-Type"[..], &b"application/json; charset=utf-8"[..]).unwrap();
-
-    for request in server.incoming_requests() {
-        let url = request.url().to_string();
-
-        if url == "/" || url.starts_with("/index") {
-            let response = Response::from_string(UI_HTML).with_header(header_html.clone());
-            let _ = request.respond(response);
-            continue;
+    app.on_open_source_url(move |url| {
+        let u = url.as_str().trim();
+        if u.starts_with("https://") || u.starts_with("http://") {
+            let _ = webbrowser::open(u);
         }
+    });
 
-        if url.starts_with("/api/status") {
-            let status_body = serde_json::json!({
-                "ok": !engine.is_fallback(),
-                "fallback_mode": engine.is_fallback(),
-                "total_records": engine.total_records(),
-                "version": "1.0.0-alpha"
-            });
-            let response =
-                Response::from_string(status_body.to_string()).with_header(header_json.clone());
-            let _ = request.respond(response);
-            continue;
-        }
-
-        if url.starts_with("/api/buscar") {
-            let query = parse_query_param(&url, "q").unwrap_or_default();
-            let limit = parse_query_param(&url, "limit")
-                .and_then(|l| l.parse::<usize>().ok())
-                .unwrap_or(40)
-                .clamp(1, 100);
-
-            let results = engine.search(&query, limit).unwrap_or_default();
-            let json_body = serde_json::json!({
-                "query": query,
-                "total": results.len(),
-                "fallback_mode": engine.is_fallback(),
-                "resultados": results
-            });
-            let response =
-                Response::from_string(json_body.to_string()).with_header(header_json.clone());
-            let _ = request.respond(response);
-            continue;
-        }
-
-        if url.starts_with("/api/politico") {
-            let slug = parse_query_param(&url, "slug").unwrap_or_default();
-            let detail = engine.get_by_slug(&slug).unwrap_or(None);
-            let response_str = detail.unwrap_or_else(|| "null".to_string());
-            let response = Response::from_string(response_str).with_header(header_json.clone());
-            let _ = request.respond(response);
-            continue;
-        }
-
-        if url.starts_with("/photos/") || url.starts_with("/storage/raw/photos/") {
-            let sub = url
-                .strip_prefix("/photos/")
-                .or_else(|| url.strip_prefix("/storage/raw/photos/"))
-                .unwrap_or("");
-            let photo_dirs = collect_static_dirs("storage/raw/photos");
-            if let Some(photo_path) = resolve_safe_static_file(&photo_dirs, sub) {
-                if let Ok(bytes) = std::fs::read(&photo_path) {
-                    let mime = match photo_path.extension().and_then(|e| e.to_str()) {
-                        Some("png") => "image/png",
-                        Some("svg") => "image/svg+xml",
-                        Some("webp") => "image/webp",
-                        _ => "image/jpeg",
-                    };
-                    if let Ok(header_img) = Header::from_bytes(&b"Content-Type"[..], mime.as_bytes()) {
-                        let response = Response::from_data(bytes).with_header(header_img);
-                        let _ = request.respond(response);
-                        continue;
-                    }
-                }
-            }
-        }
-
-        if url.starts_with("/assets/") {
-            let sub = url.strip_prefix("/assets/").unwrap_or("");
-            let asset_dirs = collect_static_dirs("assets");
-            if let Some(asset_path) = resolve_safe_static_file(&asset_dirs, sub) {
-                if let Ok(bytes) = std::fs::read(&asset_path) {
-                    let mime = match asset_path.extension().and_then(|e| e.to_str()) {
-                        Some("png") => "image/png",
-                        Some("svg") => "image/svg+xml",
-                        Some("css") => "text/css; charset=utf-8",
-                        Some("js") => "application/javascript; charset=utf-8",
-                        _ => "application/octet-stream",
-                    };
-                    if let Ok(header_asset) = Header::from_bytes(&b"Content-Type"[..], mime.as_bytes()) {
-                        let response = Response::from_data(bytes).with_header(header_asset);
-                        let _ = request.respond(response);
-                        continue;
-                    }
-                }
-            }
-        }
-
-        let response = Response::from_string("404 Not Found").with_status_code(StatusCode(404));
-        let _ = request.respond(response);
+    if let Err(err) = app.run() {
+        eprintln!("Error al ejecutar interfaz Slint: {}", err);
+        std::process::exit(1);
     }
 }
