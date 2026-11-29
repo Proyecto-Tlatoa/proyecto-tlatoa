@@ -1,9 +1,7 @@
-name: "Build & Release Desktop Native (Rust Offline)"
+name: "Build & Release Desktop Native (Alpha)"
 
 on:
   push:
-    branches:
-      - main
     tags:
       - 'v*'
   workflow_dispatch:
@@ -23,27 +21,24 @@ jobs:
           - os: ubuntu-latest
             artifact_name: tlatoa-desktop-linux-x86_64
             bundle_stem: tlatoa-desktop-linux-x86_64-portable
-            target: x86_64-unknown-linux-gnu
-            binary_path: crates/tlatoa-desktop/target/release/tlatoa-desktop
+            binary_path: target/release/tlatoa-desktop
           - os: windows-latest
             artifact_name: tlatoa-desktop-windows-x86_64.exe
             bundle_stem: tlatoa-desktop-windows-x86_64-portable
-            target: x86_64-pc-windows-msvc
-            binary_path: crates/tlatoa-desktop/target/release/tlatoa-desktop.exe
+            binary_path: target/release/tlatoa-desktop.exe
           - os: macos-latest
             artifact_name: tlatoa-desktop-macos-x86_64
             bundle_stem: tlatoa-desktop-macos-x86_64-portable
-            target: x86_64-apple-darwin
-            binary_path: crates/tlatoa-desktop/target/release/tlatoa-desktop
+            binary_path: target/release/tlatoa-desktop
 
     runs-on: ${{ matrix.os }}
 
     steps:
       - name: Checkout Código
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 
       - name: Configurar Python 3.11
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
@@ -54,11 +49,9 @@ jobs:
       - name: Configurar Toolchain de Rust
         uses: dtolnay/rust-toolchain@stable
 
-      - name: Compilar Binario de Escritorio (${{ matrix.os }})
-        working-directory: crates/tlatoa-desktop
+      - name: Compilar Binario de Escritorio Alpha (${{ matrix.os }})
         shell: bash
-        run: |
-          cargo build --release || (rm -f Cargo.lock ../tlatoa-core/Cargo.lock && cargo build --release)
+        run: cargo build --release -p tlatoa-desktop
 
       - name: Empaquetar Distribución Portable (Binario + tlatoa.db)
         shell: bash
@@ -77,11 +70,12 @@ jobs:
           path: dist/*
           if-no-files-found: error
 
-      - name: Publicar Binarios en GitHub Releases
-        uses: softprops/action-gh-release@v3
+      - name: Publicar Binarios Alpha en GitHub Releases
+        uses: softprops/action-gh-release@v2
         if: startsWith(github.ref, 'refs/tags/')
         with:
           files: dist/*
           draft: false
           prerelease: true
-          name: "Proyecto Tlatoa v1.0 [Beta]"
+          generate_release_notes: true
+          name: "Proyecto Tlatoa ${{ github.ref_name }}"

@@ -1,9 +1,7 @@
-name: "Build & Release Android APK (Offline Native)"
+name: "Build & Release Android APK (Alpha)"
 
 on:
   push:
-    branches:
-      - main
     tags:
       - 'v*'
   workflow_dispatch:
@@ -17,10 +15,10 @@ jobs:
 
     steps:
       - name: Checkout Código
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 
       - name: Configurar Python 3.11
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
@@ -31,13 +29,13 @@ jobs:
           cp storage/tlatoa.db android/app/src/main/assets/tlatoa.db
 
       - name: Configurar JDK 17
-        uses: actions/setup-java@v6
+        uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Configurar Gradle 8.7 (Compatible con AGP 8.3.2)
-        uses: gradle/actions/setup-gradle@v5
+      - name: Configurar Gradle 8.7
+        uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
 
@@ -46,20 +44,15 @@ jobs:
         with:
           targets: aarch64-linux-android, armv7-linux-androideabi, x86_64-linux-android
 
-      - name: Instalar cargo-ndk (Precompilado con Fallback)
+      - name: Instalar cargo-ndk
         uses: taiki-e/install-action@v2
         with:
           tool: cargo-ndk
 
-      - name: Verificar y Exportar ANDROID_NDK_HOME
+      - name: Exportar ANDROID_NDK_HOME
         run: |
-          if [ -d "${ANDROID_HOME}/ndk/27.3.13750724" ]; then
-            NDK_PATH="${ANDROID_HOME}/ndk/27.3.13750724"
-          elif [ -d "${ANDROID_HOME}/ndk/26.3.11579264" ]; then
-            NDK_PATH="${ANDROID_HOME}/ndk/26.3.11579264"
-          elif [ -d "${ANDROID_HOME}/ndk" ]; then
-            NDK_PATH=$(ls -d "${ANDROID_HOME}/ndk/"* | grep -v "30\." | sort -V | tail -n 1)
-          else
+          NDK_PATH=$(ls -d "${ANDROID_HOME}/ndk/"* 2>/dev/null | grep -v "30\." | sort -V | tail -n 1 || true)
+          if [ -z "$NDK_PATH" ]; then
             yes | "${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" --install "ndk;26.3.11579264"
             NDK_PATH="${ANDROID_HOME}/ndk/26.3.11579264"
           fi
@@ -73,42 +66,41 @@ jobs:
           mkdir -p ../../android/app/src/main/jniLibs/armeabi-v7a
           mkdir -p ../../android/app/src/main/jniLibs/x86_64
 
-          cargo ndk -t arm64-v8a --platform 24 -o ../../android/app/src/main/jniLibs build --release || (rm -f Cargo.lock && cargo ndk -t arm64-v8a --platform 24 -o ../../android/app/src/main/jniLibs build --release)
+          cargo ndk -t arm64-v8a --platform 24 -o ../../android/app/src/main/jniLibs build --release
           cargo ndk -t armeabi-v7a --platform 24 -o ../../android/app/src/main/jniLibs build --release || true
           cargo ndk -t x86_64 --platform 24 -o ../../android/app/src/main/jniLibs build --release
 
-      - name: Compilar APK Firmado con Gradle
+      - name: Compilar APK Alpha con Gradle
         working-directory: android
+        env:
+          TLATOA_KEYSTORE_PATH: ${{ secrets.TLATOA_KEYSTORE_PATH }}
+          TLATOA_KEYSTORE_PASS: ${{ secrets.TLATOA_KEYSTORE_PASS }}
+          TLATOA_KEY_ALIAS: ${{ secrets.TLATOA_KEY_ALIAS }}
+          TLATOA_KEY_PASS: ${{ secrets.TLATOA_KEY_PASS }}
         run: |
-          gradle assembleRelease --no-daemon --stacktrace || gradle assembleDebug --no-daemon --stacktrace
+          if [ -n "$TLATOA_KEYSTORE_PATH" ]; then
+            gradle assembleRelease --no-daemon --stacktrace
+          else
+            gradle assembleDebug --no-daemon --stacktrace
+          fi
           mkdir -p ../dist
           APK_FILE=$(find app/build/outputs/apk -name "*.apk" | sort | head -n 1)
-          cp "$APK_FILE" ../dist/tlatoa-android.apk
+          cp "$APK_FILE" ../dist/tlatoa-android-alpha.apk
           cp ../storage/tlatoa.db ../dist/tlatoa.db
 
-      - name: Subir Artefactos de Compilación (GitHub Actions)
+      - name: Subir Artefactos de Compilación
         uses: actions/upload-artifact@v4
         with:
-          name: tlatoa-android-package
+          name: tlatoa-android-alpha
           path: dist/*
           if-no-files-found: error
 
-      - name: Publicar APK en GitHub Releases
-        uses: softprops/action-gh-release@v3
+      - name: Publicar APK Alpha en GitHub Releases
+        uses: softprops/action-gh-release@v2
         if: startsWith(github.ref, 'refs/tags/')
         with:
           files: dist/*
           draft: false
           prerelease: true
-          name: "Proyecto Tlatoa v1.0 [Beta]"
-          body: |
-            ### 🇲🇽 Proyecto Tlatoa v1.0 [Beta] — Lanzamiento Oficial Multiplataforma (100% Offline)
-            
-            Plataforma ciudadana independiente, abierta y 100% desconectada para la fiscalización del poder público en México.
-            
-            #### 📱 Aplicación Móvil (Android)
-            - **Archivo descargable**: `tlatoa-android.apk`
-            - **Motor**: Rust Core Engine (`rusqlite` + SQLite FTS5) con fallback a SQLite nativo de Android.
-            - **Interfaz**: Kotlin con Jetpack Compose (Material Design 3).
-            - **Datos**: 16,100 actores políticos indexados (Federales, Gobernadores, Alcaldes y Congresos Locales).
-            - **Instalación**: Descarga directa sin Google Play ni suscripciones. Consulta `docs/SOLUCION_DE_PROBLEMAS.md` si tu teléfono pide permisos de fuentes desconocidas.
+          generate_release_notes: true
+          name: "Proyecto Tlatoa ${{ github.ref_name }}"

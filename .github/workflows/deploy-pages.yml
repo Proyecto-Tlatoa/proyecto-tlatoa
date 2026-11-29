@@ -5,9 +5,10 @@ on:
     branches:
       - main
     paths:
+      - 'app/services/**'
       - 'pages/**'
+      - 'assets/**'
       - 'tools/build_pages_site.py'
-      - 'storage/tlatoa.db'
       - '.github/workflows/deploy-pages.yml'
   workflow_dispatch:
 
@@ -35,7 +36,7 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Compilar base de datos SQLite y catálogo estático
+      - name: Compilar catálogo SQLite unificado y PWA estática
         run: |
           python3 tools/build_mobile_db.py
           python3 tools/build_pages_site.py

@@ -11,37 +11,45 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Código
-        uses: actions/checkout@v7
-
-      - name: Configurar PHP 8.2
-        uses: shivammathur/setup-php@v2
-        with:
-          php-version: '8.2'
-          extensions: curl, mbstring, json
-          coverage: none
-
-      - name: Validar Sintaxis PHP
-        run: |
-          find . -name "*.php" -not -path "./vendor/*" -print0 | xargs -0 -n1 php -l | grep -v "No syntax errors" || true
-          ! find . -name "*.php" -not -path "./vendor/*" -print0 | xargs -0 -n1 php -l 2>&1 | grep -q "Parse error"
+        uses: actions/checkout@v4
 
       - name: Configurar Python 3.11
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: Validar Sintaxis Python y Compilador SQLite
+      - name: Validar Sintaxis, Integridad y Pruebas Python
         run: |
-          python -m py_compile app/main.py app/core/*.py app/routers/*.py app/services/*.py tools/*.py
-          python tools/build_mobile_db.py
+          python3 -m py_compile app/main.py app/core/*.py app/routers/*.py app/services/*.py app/schemas/*.py tools/*.py
+          python3 tools/audit_encoding.py
+          python3 -m unittest discover -s tests -v
+          python3 tools/test_safe_overwrite.py
 
-      - name: Configurar Toolchain de Rust
+      - name: Verificar Regla de Tamaño (<400 líneas en app/)
+        run: |
+          python3 -c '
+          import pathlib, sys
+          bad = []
+          for p in pathlib.Path("app").rglob("*"):
+              if p.suffix in (".py", ".html"):
+                  lines = len(p.read_text(encoding="utf-8").splitlines())
+                  if lines >= 400:
+                      bad.append(f"{p}: {lines}")
+          if bad:
+              print("Exceden 400 líneas:", bad)
+              sys.exit(1)
+          '
+
+      - name: Compilar Índice SQLite y PWA Estática
+        run: |
+          python3 tools/build_mobile_db.py
+          python3 tools/build_pages_site.py
+
+      - name: Configurar Toolchain de Rust (Alpha)
         uses: dtolnay/rust-toolchain@stable
 
-      - name: Validar Compilación de Motor y App de Escritorio en Rust
-        run: |
-          cargo check --manifest-path crates/tlatoa-core/Cargo.toml || (rm -f crates/tlatoa-core/Cargo.lock && cargo check --manifest-path crates/tlatoa-core/Cargo.toml)
-          cargo check --manifest-path crates/tlatoa-desktop/Cargo.toml || (rm -f crates/tlatoa-desktop/Cargo.lock && cargo check --manifest-path crates/tlatoa-desktop/Cargo.toml)
+      - name: Validar Workspace Rust
+        run: cargo check --workspace
 
       - name: Auditar Sin Secretos ni Archivos Prohibidos
         run: |
