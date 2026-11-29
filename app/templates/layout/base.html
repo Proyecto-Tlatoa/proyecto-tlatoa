@@ -1,61 +1,50 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% if seo and seo.title %}{{ seo.title }}{% else %}{{ app_name or 'Proyecto Tlatoa' }} — Gobernadores, Alcaldes y Congreso de México{% endif %}</title>
-    <meta name="description" content="{% if seo and seo.description %}{{ seo.description }}{% else %}Observatorio comunitario e independiente de datos abiertos sobre el poder público en México. Información 100% oficial y comprobable sobre gobernadores, alcaldes, diputados y senadores.{% endif %}">
+    <meta name="description" content="{% if seo and seo.description %}{{ seo.description }}{% else %}Observatorio comunitario e independiente de datos abiertos sobre el poder público en México con fuentes oficiales.{% endif %}">
     <link rel="canonical" href="{% if seo and seo.canonical %}{{ seo.canonical }}{% else %}/{% endif %}">
 
-    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="{% if seo and seo.title %}{{ seo.title }}{% else %}{{ app_name or 'Proyecto Tlatoa' }} — Datos Abiertos de Servidores Públicos en México{% endif %}">
-    <meta property="og:description" content="{% if seo and seo.description %}{{ seo.description }}{% else %}Observatorio comunitario e independiente con información 100% oficial y comprobable sobre más de 4,300 gobernadores, alcaldes, diputados y senadores en México.{% endif %}">
+    <meta property="og:description" content="{% if seo and seo.description %}{{ seo.description }}{% else %}Observatorio cívico con información oficial verificable de gobernadores, alcaldes, diputados y senadores en México.{% endif %}">
     <meta property="og:url" content="{% if seo and seo.canonical %}{{ seo.canonical }}{% else %}/{% endif %}">
     <meta property="og:image" content="/assets/img/tecolote.png">
 
-    <!-- Favicon Oficial -->
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
     <link rel="alternate icon" type="image/x-icon" href="/assets/favicon.ico">
-    <link rel="apple-touch-icon" href="/assets/img/tecolote.png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon-180.png">
 
-    <!-- Bootstrap 5.3 CSS & Icons (100% Offline Local) -->
     <link rel="stylesheet" href="/assets/vendor/bootstrap/css/bootstrap.min.css">
     <link rel="stylesheet" href="/assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
-
-    <!-- Estilos de la Plataforma (Modular y Cacheable) -->
     <link rel="stylesheet" href="/assets/css/tlatoa.css">
+    <script src="/assets/js/theme.js"></script>
 
     {% block extra_head %}{% endblock %}
 </head>
 <body>
 
-<!-- Enlace de Accesibilidad: Saltar al contenido principal -->
 <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
 
-<!-- Barra de Navegación Principal -->
 {% include "partials/navbar.html" %}
-
-<!-- Buscador Rápido Spotlight (Ctrl+K) -->
 {% include "partials/modal_spotlight.html" %}
 
-<!-- Contenedor Principal Accesible -->
 <main id="main-content" class="flex-grow-1 py-4">
     <div class="container">
         {% block content %}{% endblock %}
     </div>
 </main>
 
-<!-- Pie de Página -->
 {% include "partials/footer.html" %}
-
-<!-- Modales Globales -->
 {% include "partials/modal_reporte.html" %}
 {% include "partials/modal_manifiesto.html" %}
 
-<!-- Scripts de Terceros y Componentes (100% Offline Local) -->
 <script src="/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/ui_utils.js"></script>
 <script src="/assets/js/spotlight.js"></script>
+<script src="/assets/js/modal_reporte.js"></script>
 
 {% block scripts %}{% endblock %}
 </body>

@@ -1,74 +1,114 @@
 /**
- * Proyecto Tlatoa — Módulo de Fotografías e Imágenes Oficiales
- * Soporta fotos locales, proxy seguro HTTPS (weserv) para portales gubernamentales
- * y descarga activa bajo demanda desde Wikipedia/Wikimedia con fallback a avatar.
+ * Proyecto Tlatoa — Módulo de Fotografías Seguras (Sin rastreadores ni proxies de terceros)
+ * Utiliza exclusivamente archivos locales empaquetados y fallback de iniciales CSS.
  */
+(function (global) {
+    'use strict';
 
-const WIKI_CACHE = {};
+    const HEX_RE = /^#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/;
 
-// Resolver URL de fotografía: Local vs CDN de alta velocidad para fotos .gob.mx
-function resolvePhotoUrl(rawUrl, size = 160) {
-    if (!rawUrl) return '';
-    if (rawUrl.startsWith('./assets/')) return rawUrl;
-    if (rawUrl.startsWith('http://') || rawUrl.startsWith('https://')) {
-        return `https://images.weserv.nl/?url=${encodeURIComponent(rawUrl)}&w=${size}&h=${size}&fit=cover&default=404`;
+    function escapeHtml(str) {
+        if (str === null || str === undefined) return '';
+        return String(str)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#039;');
     }
-    return '';
-}
 
-// Descarga activa bajo demanda desde Wikipedia para figuras sin foto SIL previa
-async function fetchWikipediaPhoto(name, imgElement, size = 160) {
-    if (!name || !imgElement || !navigator.onLine) return;
-    const cacheKey = name.trim().toLowerCase();
+    function safeHexColor(color, fallback) {
+        const fb = fallback || '#59616B';
+        const val = String(color || '').trim();
+        return HEX_RE.test(val) ? val : fb;
+    }
 
-    if (WIKI_CACHE[cacheKey]) {
-        if (WIKI_CACHE[cacheKey] !== 'NOT_FOUND') {
-            imgElement.src = WIKI_CACHE[cacheKey];
+    function safeUrl(rawUrl, fallback) {
+        const fb = fallback || '#';
+        const val = String(rawUrl || '').trim();
+        if (!val) return fb;
+        if (val.startsWith('./') || (val.startsWith('/') && !val.startsWith('//'))) return val;
+        if (/^https?:\/\//i.test(val)) return val;
+        return fb;
+    }
+
+    function resolvePhotoUrl(rawUrl) {
+        if (!rawUrl) return '';
+        const val = String(rawUrl).trim();
+        if (val.startsWith('./assets/photos/')) return val;
+        if (val.startsWith('/assets/photos/')) return '.' + val;
+        return '';
+    }
+
+    function getInitials(name) {
+        const words = String(name || 'TL').trim().split(/\s+/).filter(Boolean);
+        if (words.length >= 2) return (words[0][0] + words[1][0]).toUpperCase();
+        return (words[0] || 'TL').substring(0, 2).toUpperCase();
+    }
+
+    function createInitialsAvatarNode(name, color, size, extraClass) {
+        const safeColor = safeHexColor(color, '#005FCC');
+        const px = Number(size) || 46;
+        const div = document.createElement('div');
+        div.className = 'avatar-fallback-circle ' + (extraClass || '');
+        div.style.width = `${px}px`;
+        div.style.height = `${px}px`;
+        div.style.minWidth = `${px}px`;
+        div.style.fontSize = `${Math.round(px * 0.36)}px`;
+        div.style.backgroundColor = `${safeColor}1A`;
+        div.style.color = safeColor;
+        div.style.borderColor = `${safeColor}44`;
+        div.setAttribute('aria-hidden', 'true');
+        div.textContent = getInitials(name);
+        return div;
+    }
+
+    function renderAvatarHtml(name, rawPhotoUrl, color, size, extraClass) {
+        const safeColor = safeHexColor(color, '#005FCC');
+        const px = Number(size) || 46;
+        const localPhoto = resolvePhotoUrl(rawPhotoUrl);
+        if (localPhoto) {
+            return (
+                `<img src="${escapeHtml(localPhoto)}" ` +
+                `alt="Fotografía oficial de ${escapeHtml(name)}" ` +
+                `width="${px}" height="${px}" loading="lazy" referrerpolicy="no-referrer" ` +
+                `class="tlatoa-avatar-img ${escapeHtml(extraClass || '')}" ` +
+                `style="width:${px}px;height:${px}px;border-color:${safeColor}35;" ` +
+                `data-name="${escapeHtml(name)}" data-color="${escapeHtml(safeColor)}" data-size="${px}" data-class="${escapeHtml(extraClass || '')}">`
+            );
         }
-        return;
+        const initials = getInitials(name);
+        return (
+            `<div class="avatar-fallback-circle ${escapeHtml(extraClass || '')}" ` +
+            `style="width:${px}px;height:${px}px;min-width:${px}px;font-size:${Math.round(px * 0.36)}px;background-color:${safeColor}1A;color:${safeColor};border-color:${safeColor}44;" ` +
+            `aria-hidden="true">${escapeHtml(initials)}</div>`
+        );
     }
 
-    try {
-        const cleanTitle = name.trim().replace(/\s+/g, '_');
-        const url = `https://es.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(cleanTitle)}`;
-        const res = await fetch(url, { headers: { 'Accept': 'application/json' } });
-        if (res.ok) {
-            const data = await res.json();
-            if (data.thumbnail && data.thumbnail.source) {
-                const proxyThumb = `https://images.weserv.nl/?url=${encodeURIComponent(data.thumbnail.source)}&w=${size}&h=${size}&fit=cover`;
-                WIKI_CACHE[cacheKey] = proxyThumb;
-                imgElement.src = proxyThumb;
-                return;
-            }
-        }
-        WIKI_CACHE[cacheKey] = 'NOT_FOUND';
-    } catch {
-        WIKI_CACHE[cacheKey] = 'NOT_FOUND';
-    }
-}
+    // Manejador delegado único sin onerror inline
+    document.addEventListener(
+        'error',
+        function (evt) {
+            const img = evt.target;
+            if (!img || img.tagName !== 'IMG' || !img.classList.contains('tlatoa-avatar-img')) return;
+            const node = createInitialsAvatarNode(
+                img.getAttribute('data-name') || img.alt || 'TL',
+                img.getAttribute('data-color') || '#005FCC',
+                img.getAttribute('data-size') || '46',
+                img.getAttribute('data-class') || ''
+            );
+            img.replaceWith(node);
+        },
+        true
+    );
 
-function getInitials(name) {
-    if (!name) return '🦉';
-    const words = name.trim().split(/\s+/).filter(w => w.length > 0);
-    if (words.length >= 2) return (words[0][0] + words[1][0]).toUpperCase();
-    return name.substring(0, 2).toUpperCase();
-}
-
-function renderAvatarHtml(name, color, size, extraStyle = '') {
-    const initials = getInitials(name);
-    const bg = color ? `${color}1F` : '#EFF6FF';
-    const fg = color || '#1D4ED8';
-    const border = color ? `${color}40` : '#BFDBFE';
-    const fontSize = Math.round(size * 0.38);
-    return `<div style="width:${size}px;height:${size}px;min-width:${size}px;border-radius:50%;background:${bg};color:${fg};border:1.5px solid ${border};display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:${fontSize}px;flex-shrink:0;user-select:none;${extraStyle}">${escapeHtml(initials)}</div>`;
-}
-
-window.handleImgError = function(img) {
-    const name = img.getAttribute('data-name') || '';
-    const color = img.getAttribute('data-color') || '#4B5563';
-    const size = parseInt(img.getAttribute('data-size') || '46', 10);
-    const extraStyle = img.getAttribute('data-style') || '';
-    const div = document.createElement('div');
-    div.innerHTML = renderAvatarHtml(name, color, size, extraStyle);
-    if (div.firstElementChild) img.replaceWith(div.firstElementChild);
-};
+    global.TlatoaPagesUtils = {
+        escapeHtml,
+        safeHexColor,
+        safeUrl,
+        resolvePhotoUrl,
+        getInitials,
+        renderAvatarHtml,
+    };
+    global.escapeHtml = escapeHtml;
+})(window);

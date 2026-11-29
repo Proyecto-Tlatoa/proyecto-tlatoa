@@ -12,17 +12,35 @@ android {
         minSdk = 24
         targetSdk = 34
         versionCode = 1
-        versionName = "1.0.0"
+        versionName = "1.0.0-alpha"
 
         ndk {
             abiFilters.addAll(listOf("arm64-v8a", "armeabi-v7a", "x86_64"))
         }
     }
 
+    val keystorePath = System.getenv("TLATOA_KEYSTORE_PATH")
+    val keystorePass = System.getenv("TLATOA_KEYSTORE_PASS")
+    val keyAliasName = System.getenv("TLATOA_KEY_ALIAS")
+    val keyPass = System.getenv("TLATOA_KEY_PASS")
+
+    signingConfigs {
+        if (!keystorePath.isNullOrBlank() && !keystorePass.isNullOrBlank()
+            && !keyAliasName.isNullOrBlank() && !keyPass.isNullOrBlank()
+        ) {
+            create("release") {
+                storeFile = file(keystorePath)
+                storePassword = keystorePass
+                keyAlias = keyAliasName
+                keyPassword = keyPass
+            }
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = true
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.findByName("release")
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"

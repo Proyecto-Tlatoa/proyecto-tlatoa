@@ -4,22 +4,25 @@ services:
     container_name: proyecto_tlatoa_app
     restart: unless-stopped
     ports:
-      - "8000:8000"
+      - "127.0.0.1:8000:8000"
     volumes:
       - ./storage/data/json:/app/storage/data/json:ro
       - ./storage/raw/photos:/app/storage/raw/photos:ro
       - ./storage/electoral/actas:/app/storage/electoral/actas:rw
+      - ./storage/data/auditoria:/app/storage/data/auditoria:rw
+      - ./storage/cache:/app/storage/cache:rw
     environment:
       - APP_ENV=production
-      - DEBUG=False
+      - DEBUG=false
       - HOST=0.0.0.0
       - PORT=8000
+      - ENABLE_API_DOCS=false
 
   tor:
-    image: goldy/tor-hidden-service:latest
+    image: goldy/tor-hidden-service:0.4.8
     container_name: proyecto_tlatoa_tor
     restart: unless-stopped
-    links:
+    depends_on:
       - web
     environment:
       TLATOA_TOR_SERVICE_HOSTS: "80:web:8000"

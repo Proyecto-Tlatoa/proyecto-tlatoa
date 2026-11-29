@@ -2,6 +2,7 @@ use rusqlite::{params, Connection};
 use serde::{Deserialize, Serialize};
 use std::sync::Mutex;
 
+#[cfg(feature = "scraper")]
 pub mod scraper;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]

@@ -5,8 +5,7 @@
 # --- Secretos y entorno local ---
 .env
 .env.*
-!.env.exampleha
-.env.example
+!.env.example
 storage/raw/cookie.txt
 *.cookie
 
@@ -131,9 +130,7 @@ storage/*.db
 *.db-journal
 *.db-shm
 *.db-wal
-
-~/crates/
-crates/tlatoa-core/Cargo.toml
+storage/cache/*.sqlite*
 
 # --- Copias de seguridad locales de safe_overwrite (no se commitean) ---
 storage/backup/

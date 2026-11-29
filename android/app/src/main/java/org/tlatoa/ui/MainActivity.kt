@@ -22,11 +22,15 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
 import org.tlatoa.core.TlatoaEngine
@@ -36,7 +40,6 @@ import org.tlatoa.ui.theme.TlatoaTheme
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        TlatoaEngine.init(this)
 
         setContent {
             TlatoaTheme {
@@ -51,31 +54,50 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+private fun JSONObject.optCleanString(key: String): String {
+    if (isNull(key)) return ""
+    val value = optString(key, "").trim()
+    return if (value.equals("null", ignoreCase = true)) "" else value
+}
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TlatoaSearchScreen() {
+    val context = LocalContext.current
+    var dbReady by remember { mutableStateOf(false) }
+    var dbError by remember { mutableStateOf(false) }
     var searchQuery by remember { mutableStateOf("") }
     var results by remember { mutableStateOf<List<PoliticoSummary>>(emptyList()) }
     var isSearching by remember { mutableStateOf(false) }
     var selectedPolitico by remember { mutableStateOf<PoliticoSummary?>(null) }
     var selectedJson by remember { mutableStateOf("") }
 
-    LaunchedEffect(searchQuery) {
-        if (searchQuery.trim().length >= 2) {
+    LaunchedEffect(Unit) {
+        val ok = TlatoaEngine.initAsync(context)
+        dbReady = ok
+        dbError = !ok
+    }
+
+    LaunchedEffect(searchQuery, dbReady) {
+        if (!dbReady) return@LaunchedEffect
+        val trimmed = searchQuery.trim()
+        if (trimmed.length >= 2) {
+            delay(200)
             isSearching = true
-            results = withContext(Dispatchers.Default) {
-                TlatoaEngine.search(searchQuery.trim(), limit = 40)
+            results = withContext(Dispatchers.IO) {
+                TlatoaEngine.search(trimmed, limit = 40)
             }
             isSearching = false
         } else {
             results = emptyList()
+            isSearching = false
         }
     }
 
-    LaunchedEffect(selectedPolitico) {
+    LaunchedEffect(selectedPolitico, dbReady) {
         val current = selectedPolitico
-        if (current != null) {
-            selectedJson = withContext(Dispatchers.Default) {
+        if (current != null && dbReady) {
+            selectedJson = withContext(Dispatchers.IO) {
                 TlatoaEngine.getPoliticoDetails(current.slug)
             }
         } else {
@@ -133,13 +155,13 @@ fun TlatoaSearchScreen() {
                         ) {
                             Icon(
                                 imageVector = Icons.Default.WifiOff,
-                                contentDescription = "Offline",
+                                contentDescription = "Offline Alpha",
                                 modifier = Modifier.size(14.dp),
-                                tint = Color(0xFF2E7D32)
+                                tint = Color(0xFF1B5E20)
                             )
                             Text(
-                                text = "100% Offline",
-                                color = Color(0xFF2E7D32),
+                                text = "Alpha Offline",
+                                color = Color(0xFF1B5E20),
                                 fontSize = 11.sp,
                                 fontWeight = FontWeight.SemiBold
                             )
@@ -163,8 +185,9 @@ fun TlatoaSearchScreen() {
             OutlinedTextField(
                 value = searchQuery,
                 onValueChange = { searchQuery = it },
+                enabled = dbReady,
                 modifier = Modifier.fillMaxWidth(),
-                placeholder = { Text("Busca por nombre, estado o partido (ej. Noroña)...") },
+                placeholder = { Text("Busca por nombre, estado o partido...") },
                 leadingIcon = {
                     Icon(imageVector = Icons.Default.Search, contentDescription = "Buscar")
                 },
@@ -185,7 +208,23 @@ fun TlatoaSearchScreen() {
 
             Spacer(modifier = Modifier.height(12.dp))
 
-            if (results.isEmpty() && searchQuery.trim().length >= 2 && !isSearching) {
+            if (dbError) {
+                Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                    Text(
+                        text = "No fue posible inicializar la base de datos local (tlatoa.db).",
+                        color = MaterialTheme.colorScheme.error,
+                        fontSize = 14.sp
+                    )
+                }
+            } else if (!dbReady) {
+                Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                        CircularProgressIndicator()
+                        Spacer(modifier = Modifier.height(12.dp))
+                        Text("Preparando catálogo offline...", fontSize = 14.sp, color = Color.Gray)
+                    }
+                }
+            } else if (results.isEmpty() && searchQuery.trim().length >= 2 && !isSearching) {
                 Box(
                     modifier = Modifier.fillMaxSize(),
                     contentAlignment = Alignment.Center
@@ -248,7 +287,7 @@ fun PoliticoCard(politico: PoliticoSummary, onClick: () -> Unit) {
                 val parsedColor = try {
                     Color(android.graphics.Color.parseColor(politico.partidoColor))
                 } catch (_: Exception) {
-                    Color(0xFF6C757D)
+                    Color(0xFF59616B)
                 }
 
                 Surface(
@@ -297,6 +336,7 @@ fun PoliticoDetailDialog(
     rawJson: String,
     onDismiss: () -> Unit
 ) {
+    val uriHandler = LocalUriHandler.current
     val details = remember(rawJson) {
         try {
             if (rawJson.isNotEmpty()) JSONObject(rawJson) else null
@@ -329,31 +369,44 @@ fun PoliticoDetailDialog(
                 Text("Entidad: ${summary.entidad}")
 
                 if (details != null) {
-                    val principio = details.optString("principio_eleccion")
+                    val principio = details.optCleanString("principio_eleccion")
                     if (principio.isNotEmpty()) Text("Principio: $principio")
 
-                    val periodo = details.optString("periodo")
-                        .ifEmpty { details.optString("fecha_toma_protesta") }
-                        .ifEmpty { details.optString("fecha_inicio") }
+                    val periodo = details.optCleanString("periodo")
+                        .ifEmpty { details.optCleanString("fecha_toma_protesta") }
+                        .ifEmpty { details.optCleanString("fecha_inicio") }
                     if (periodo.isNotEmpty()) Text("Periodo / Inicio: $periodo")
 
-                    val suplente = details.optString("suplente_nombre")
-                    if (suplente.isNotEmpty() && suplente != "null") Text("Suplente: $suplente")
+                    val suplente = details.optCleanString("suplente_nombre")
+                    if (suplente.isNotEmpty()) Text("Suplente: $suplente")
 
-                    val estudios = details.optString("ultimo_grado_estudios")
-                        .ifEmpty { details.optString("preparacion_academica") }
-                    if (estudios.isNotEmpty() && estudios != "null") Text("Escolaridad: $estudios")
+                    val estudios = details.optCleanString("ultimo_grado_estudios")
+                        .ifEmpty { details.optCleanString("preparacion_academica") }
+                    if (estudios.isNotEmpty()) Text("Escolaridad: $estudios")
 
                     val meta = details.optJSONObject("metadata")
-                    val fuente = meta?.optString("fuente_url")
-                        ?.ifEmpty { details.optString("fuente_url") }
-                        ?: "Portal Oficial (.gob.mx)"
+                    val fuente = (meta?.optCleanString("fuente_url") ?: "")
+                        .ifEmpty { details.optCleanString("fuente_url") }
                     Spacer(modifier = Modifier.height(4.dp))
-                    Text(
-                        text = "Fuente Oficial: $fuente",
-                        fontSize = 12.sp,
-                        color = Color.Gray
-                    )
+                    if (fuente.startsWith("https://") || fuente.startsWith("http://")) {
+                        Text(
+                            text = "Abrir fuente oficial: $fuente",
+                            fontSize = 12.sp,
+                            color = MaterialTheme.colorScheme.primary,
+                            textDecoration = TextDecoration.Underline,
+                            modifier = Modifier.clickable {
+                                try {
+                                    uriHandler.openUri(fuente)
+                                } catch (_: Exception) {}
+                            }
+                        )
+                    } else {
+                        Text(
+                            text = "Fuente Oficial: Portal Gubernamental (.gob.mx)",
+                            fontSize = 12.sp,
+                            color = Color.Gray
+                        )
+                    }
                 }
             }
         }

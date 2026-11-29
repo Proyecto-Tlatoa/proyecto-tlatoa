@@ -1,9 +1,9 @@
-<svg viewBox="0 0 960 600" class="w-100 h-auto" id="mexicoSvgMap" style="filter: drop-shadow(0 4px 12px rgba(0,0,0,0.06));" aria-label="Mapa interactivo de la República Mexicana por entidad federativa" role="img">
+<svg viewBox="0 0 960 600" class="w-100 h-auto" id="mexicoSvgMap" style="filter: drop-shadow(0 4px 12px rgba(0,0,0,0.06));" aria-label="Mapa interactivo de las 32 entidades federativas de México" role="group">
     {% set gov_init = capas_mapa.gobernadores.estados if capas_mapa and capas_mapa.gobernadores else {} %}
     {% for st in mexico_paths %}
         {% set slug = st.slug %}
         {% set est = gov_init.get(slug) %}
-        {% set party = est.partido_mayoria if est else "Morena" %}
+        {% set party = est.partido_mayoria if est else "Sin datos" %}
         {% set color = est.color_mayoria if est else party_color_func(party) %}
         <path d="{{ st.d }}"
               id="state-{{ slug }}"
@@ -12,7 +12,7 @@
               data-name="{{ st.name }}"
               data-abbr="{{ est.abbr if est else 'MEX' }}"
               data-party="{{ party }}"
-              data-reps="{{ est.total_representantes if est else 1 }}"
+              data-reps="{{ est.total_representantes if est else 0 }}"
               data-url="{{ est.boton_url if est else '/estados/' ~ slug }}"
               data-conteo='{{ est.conteo_partidos|tojson if est else "{}" }}'
               data-titular="{{ est.titular if est and est.titular else '' }}"
@@ -27,7 +27,8 @@
               stroke-linejoin="round"
               tabindex="0"
               role="button"
-              aria-label="{{ st.name }}: {{ party }}">
+              aria-label="{{ st.name }}: {{ party }}"
+              aria-pressed="{{ 'true' if slug == 'baja-california' else 'false' }}">
         </path>
     {% endfor %}
 </svg>

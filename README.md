@@ -1,165 +1,200 @@
-# Proyecto Tlatoa
+<div align="center">
+  <img src="assets/banner.png" alt="Proyecto Tlatoa — Observatorio Ciudadano de Datos Abiertos" width="88%">
 
-<p align="center">
-  <img src="assets/banner.png" alt="Proyecto Tlatoa Banner" width="90%">
-</p>
+  <h1>Proyecto Tlatoa</h1>
 
-> **Plataforma ciudadana independiente, abierta y 100% desconectada (offline) para la fiscalización del poder público en México.**
+  <p>
+    <strong>Observatorio ciudadano abierto y neutral para consultar información oficial de representantes públicos en México.</strong>
+  </p>
 
-<p align="center">
-  <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/Rust-Core%20Engine-black?style=for-the-badge&logo=rust&logoColor=white" alt="Rust Core Engine"></a>
-  <a href="https://kotlinlang.org/"><img src="https://img.shields.io/badge/Kotlin-Android%20Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin Android"></a>
-  <a href="https://www.sqlite.org/"><img src="https://img.shields.io/badge/SQLite-FTS5%20Offline-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite FTS5"></a>
-  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-0.110+-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-AGPL--3.0-blue.svg?style=for-the-badge" alt="Licencia AGPL-3.0"></a>
-  <a href="docs/legal/DATA_LICENSE.md"><img src="https://img.shields.io/badge/Datos-CC%20BY%204.0-lightgrey.svg?style=for-the-badge" alt="CC BY 4.0"></a>
-</p>
+  <p>
+    <a href="https://proyecto-tlatoa.github.io/proyecto-tlatoa/">
+      <img src="https://img.shields.io/badge/Sitio%20Web-GitHub%20Pages%20(PWA)-005FCC?style=for-the-badge" alt="Abrir sitio web en GitHub Pages">
+    </a>
+    <a href="LICENSE">
+      <img src="https://img.shields.io/badge/Código-AGPL--3.0-1E293B?style=for-the-badge" alt="Licencia AGPL-3.0">
+    </a>
+    <a href="docs/legal/DATA_LICENSE.md">
+      <img src="https://img.shields.io/badge/Datos-CC%20BY%204.0-475569?style=for-the-badge" alt="Licencia de Datos CC BY 4.0">
+    </a>
+  </p>
 
----
+  <p>
+    <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+    <img src="https://img.shields.io/badge/FastAPI-ASGI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+    <img src="https://img.shields.io/badge/SQLite-FTS5-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite FTS5">
+    <img src="https://img.shields.io/badge/JavaScript-PWA%20Offline-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+    <img src="https://img.shields.io/badge/HTML5-Bootstrap%205-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 y Bootstrap 5">
+    <img src="https://img.shields.io/badge/Rust-Desktop%20(Alpha)-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust Alpha">
+    <img src="https://img.shields.io/badge/Kotlin-Android%20(Alpha)-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin Alpha">
+    <img src="https://img.shields.io/badge/Lua-5.4%20Scrapers-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua 5.4">
+  </p>
 
-## 📖 ¿Qué es Proyecto Tlatoa?
-
-En la lengua náhuatl, *Tlatoa* significa **"el que habla"** o **"hacer escuchar la voz"** (de donde proviene el término histórico *Tlatoani*).
-
-**Proyecto Tlatoa** es una herramienta de consulta ciudadana y soberanía de datos que permite conocer en **menos de 1 milisegundo** el historial real de los representantes populares en México:
-
-* **Trayectoria y Deserciones:** ¿Cuántas veces ha cambiado de bancada un legislador ("chapulineo")?
-* **Votaciones y Asistencias:** ¿Cómo votó en las reformas cruciales y cuál es su registro de asistencias?
-* **Escolaridad y Suplencias:** ¿Quién es su suplente oficial y cuál es su grado académico comprobable?
-* **100% Desconectado (Offline):** La base de datos completa de México viene integrada dentro de la aplicación (`storage/tlatoa.db`), operativa sin conexión celular ni consumo de datos móviles.
-
----
-
-## 🏛️ Arquitectura del Sistema y Funcionamiento Actual
-
-Proyecto Tlatoa combina runtimes multiplataforma para el usuario final con un núcleo de almacenamiento estructurado y un canal de integridad criptográfica:
-
-![Arquitectura Multiplataforma de Proyecto Tlatoa](docs/img/arquitectura_proyecto_tlatoa.svg)
-
-### Runtimes Disponibles:
-
-1. **📱 Android Nativo (.APK directo):** Escrito en **Kotlin + Jetpack Compose** con motor ultrarrápido en **Rust** (`crates/tlatoa-core`) vía JNI. Búsqueda instantánea en base SQLite FTS5 local sin depender de Google Play Store.
-2. **💻 Escritorio Nativo (Windows, Linux, macOS):** Aplicación portable autocontenida compilada en **Rust 2021** (`crates/tlatoa-desktop`). No requiere instalar Python ni dependencias externas.
-3. **🌐 Servidor Web Local (Python + FastAPI):** Servidor asíncrono ASGI con renderizado Jinja2 y pre-indexación en memoria RAM mediante `orjson` (< 15 ms por consulta).
+  <p>
+    <a href="#qué-es-proyecto-tlatoa">Qué es</a> &middot;
+    <a href="#qué-puedes-consultar">Qué puedes consultar</a> &middot;
+    <a href="#cómo-usarlo">Cómo usarlo</a> &middot;
+    <a href="#estado-actual-y-límites">Estado actual</a> &middot;
+    <a href="#para-desarrolladores">Para desarrolladores</a> &middot;
+    <a href="#documentación">Documentación</a>
+  </p>
+</div>
 
 ---
 
-## 🔄 Ingesta y Sincronización con Pulso Cívico
-
-Proyecto Tlatoa es una bifurcación independiente (Hard Fork) que se alimenta continuamente de fuentes gubernamentales primarias y mantiene un pipeline de sincronización selectiva con las bases de datos abiertas del proyecto original **[Pulso Cívico](https://github.com/elpulsocivico/pulso-civico)**:
-
-![Flujo de Datos e Ingesta desde Pulso Cívico](docs/img/flujo_sincronizacion_pulso_civico.svg)
-
-1. **Fuentes Oficiales Primarias:** Extracción desde portales `.gob.mx` (SIL-SEGOB, SITL Diputados, Senado, 32 Congresos Estatales, Periódicos Oficiales Estatales, DOF e INEGI).
-2. **Upstream Pulso Cívico:** Extracción masiva comunitaria en el repositorio base `elpulsocivico/pulso-civico`.
-3. **Pipeline de Sincronización Tlatoa:** `git fetch upstream` incorpora nuevos datasets (`storage/data/json/`) y parches de indexación (`tools/`) preservando intactas las personalizaciones locales y runtimes propios de Tlatoa.
-4. **Compilación Multiplataforma:** `tools/build_mobile_db.py` transforma los más de 3,200 datasets JSON en la base de datos binaria compacta `storage/tlatoa.db` con búsqueda FTS5 tolerante a acentos.
-
-## [!IMPORTANTE]
-
-### 🕷️ Suite de Scrapers (Rama Huérfana `scrapers`) y Política de Contribuciones
-
-Para preservar la ligereza del repositorio de aplicaciones y runtimes offline, la suite completa de extractores (PHP, Python y Lua) se mantiene aislada en la rama huérfana **`scrapers`**:
-
-> ```bash
-> # Inspeccionar o utilizar los extractores
-> git checkout scrapers
-> ```
-
-o tambien solo clonar la rama y hacer PR manualmente en el [Repositorio Base](https://github.com/elpulsocivico/pulso-civico)
-
-> ```bash
-> git clone https://github.com/Proyecto-Tlatoa/proyecto-tlatoa -b scrapers
-> ```
-
-Consulta el `README.md` de dicha rama para conocer los parámetros de ejecución, cumplimiento de `robots.txt` y directivas éticas de rate-limiting (1,250 ms).
-
-**🚫 Aviso de Pull Requests en este Hard Fork:**
-
-En este repositorio **no se aceptan Pull Requests**. Si desarrollas o mejoras un scraper, o deseas incorporar nuevos datasets, envía tu contribución mediante Pull Request directamente al repositorio base upstream: **[`pulso-civico/pulso-civico/main`](https://github.com/elpulsocivico/pulso-civico)** siguiendo los contratos canónicos de datos.
+> [!TIP]
+> **Úsalo ahora sin instalar nada:** Entra directo a la versión web oficial en [**https://proyecto-tlatoa.github.io/proyecto-tlatoa/**](https://proyecto-tlatoa.github.io/proyecto-tlatoa/). Funciona en celular y computadora, no tiene rastreadores ni publicidad, y una vez abierta sigue funcionando incluso sin conexión a internet (PWA).
 
 ---
 
-## 📚 Documentación Integral del Proyecto
+## Qué es Proyecto Tlatoa
 
-> 🧭 **Guía Completa para Desarrolladores:** Consulta **[`index.md`](index.md)** para conocer la constitución del proyecto, el mapa exhaustivo de cada carpeta y archivo, y las instrucciones de desarrollo.
+En náhuatl, *Tlatoa* significa **"el que habla"** o **"hacer escuchar la voz"**.
 
-Toda la documentación está clasificada en cuatro secciones temáticas:
+**Proyecto Tlatoa** reúne en un solo lugar información que ya es pública en México —pero que normalmente está repartida en decenas de portales difíciles de buscar o que dejan de estar disponibles cuando cambia una legislatura o un gobierno.
 
-### 1. 🏛️ Arquitectura, Filosofía y Resiliencia
+### Nuestras tres reglas básicas
 
-* [**index.md**](index.md) — **Guía Maestra y Mapa Arquitectónico del Repositorio**.
-* [**Arquitectura del Sistema**](docs/ARQUITECTURA.md) — Arquitectura técnica integral, modelo de grafo ciudadano y desacoplamiento persona vs. mandato.
-* [**Manifiesto Ético**](docs/MANIFIESTO.md) — Manifiesto ciudadano, principios inviolables de neutralidad fáctica y código abierto.
-* [**Protocolo de Resiliencia**](docs/PLAN_RESILIENCIA_Y_PRESERVACION.md) — Protocolo formal de resiliencia, integridad criptográfica (SHA-256 / Merkle) y preservación digital.
-* [**Historial de Migración**](docs/historial/HISTORIAL_MIGRACION.md) — Registro de auditoría técnica y resolución de anomalías estructurales históricas.
-
-### 2. 📊 Modelos, Esquemas y Fuentes Oficiales
-
-* [**Esquemas de Datos (Data Schema)**](docs/DATA_SCHEMA.md) — Contratos canónicos de datos y esquemas JSON (`snake_case`, UTF-8).
-* [**Diccionario de Datos**](docs/DICCIONARIO_DE_DATOS.md) — Diccionario completo de entidades, tablas, campos y relaciones.
-* [**Fuentes Oficiales**](docs/FUENTES.md) — Catálogo de fuentes primarias oficiales del Estado mexicano (.gob.mx).
-* [**Cobertura Estatal**](docs/ESTADOS_COBERTURA.md) — Estado de cobertura legislativa y datasets de los 32 estados.
-* [**Poder Ejecutivo Estatal**](docs/PODER_EJECUTIVO_ESTADOS.md) — Modelo de datos y cobertura de mandatarios estatales y regentes (1929–2030).
-
-### 3. 🛠️ Desarrollo, Scrapers y Contribución
-
-* [**Suite de Scrapers (Rama Huérfana `scrapers`)**](https://github.com/Proyecto-Tlatoa/proyecto-tlatoa/tree/scrapers) — Suite completa de extractores oficiales (PHP, Python, Lua) en entorno aislado.
-* [**Cómo Crear un Scraper**](docs/COMO_CREAR_UN_SCRAPER.md) — Guía paso a paso para programar extractores en Lua o Python.
-* [**Playbook de Congresos Locales**](docs/PLAYBOOK_LOCALES.md) — Playbook de extracción para congresos locales y alcaldías asistida por IA.
-* [**Pipeline de Staging**](docs/PIPELINE_STAGING.md) — Buzón seguro para enviar evidencia ciudadana sin programar.
-* [**Reglas para Asistentes de IA (AGENTS.md)**](AGENTS.md) — Reglas obligatorias para asistentes de Inteligencia Artificial (Claude, Gemini, ChatGPT, Codex, Cursor).
-* [**Guía de Contribución**](.github/CONTRIBUTING.md) — Guía de colaboración comunitaria y estándares de Pull Requests.
-
-### 4. 📱 Soporte y Operación
-
-* [**Solución de Problemas**](docs/SOLUCION_DE_PROBLEMAS.md) — Guía de solución de problemas para Android, Windows, Linux y Web.
-* [**Manual de Datos y Evidencia**](docs/MANUAL_DE_DATOS_Y_EVIDENCIA.md) — Manual de estándares de evidencia y pruebas criptográficas.
+1. **Solo hechos con fuente oficial:** Cada ficha conserva el enlace directo al portal de origen (`.gob.mx`, Diario Oficial de la Federación, INE o congresos locales). Si un dato no aparece en la fuente oficial, se muestra `"Sin datos"`; nunca se inventa ni se deduce.
+2. **Neutralidad estricta:** La plataforma no emite opiniones, calificaciones ni adjetivos sobre personas o partidos políticos.
+3. **Privacidad y cero rastreo:** Solo se registra información pública propia del cargo (oficina institucional, conmutador o correo oficial). No se recopilan datos personales privados ni se usan cookies comerciales o analítica de terceros.
 
 ---
 
-## 📱 Cómo Ejecutar la Aplicación
+## Qué puedes consultar
 
-### Android (.APK directo, 100% Offline)
+| Módulo | Qué te permite revisar hoy | Disponible en |
+|---|---|---|
+| **Buscador nacional** | Más de **16,600 registros** vigentes e históricos de Presidencia, gubernaturas, Senado, Diputados Federales, congresos locales y presidencias municipales | Web Pages + Local |
+| **Trayectoria y cambios de partido** | Línea de tiempo de cargos anteriores y partidos por los que ha pasado cada figura pública | Web Local (`app/`) |
+| **Comisiones, asistencias y suplencias** | Enlaces entre titulares con licencia y suplentes, integración de comisiones e indicadores registrados en pleno | Web Local (`app/`) |
+| **Preparación académica** | Nivel máximo de estudios, carrera e institución reportada en fichas curriculares | Web Local (`app/`) |
+| **Constructor de reportes y exportación** | Filtros combinados por entidad, cargo, partido o periodo con descarga directa en **CSV** (Excel) y **JSON** | Web Pages (CSV/JSON) + Local |
+| **Verificación de actas (`/electoral`)** | Carga ciudadana de actas con limpieza automática de metadatos privados (EXIF/GPS) | Web Local (`app/`) |
 
-* Descarga `tlatoa-vX.X.X.apk` desde **[Releases](https://github.com/Proyecto-Tlatoa/proyecto-tlatoa/releases)**.
-* No requiere Google Play Store ni conexión permanente. Búsquedas en < 1 ms.
+---
 
-### Escritorio Nativo (Windows, Linux, macOS)
+## Cómo usarlo
 
-* Descarga el ejecutable desde **[Releases](https://github.com/Proyecto-Tlatoa/proyecto-tlatoa/releases)**:
-  * **Windows:** `tlatoa-desktop-windows-x86_64.exe`
-  * **Linux:** `tlatoa-desktop-linux-x86_64` (dar permisos con `chmod +x`)
-  * **macOS:** `tlatoa-desktop-macos-x86_64`
+Elige la opción que mejor se adapte a lo que necesitas:
 
-### Servidor Web Local (Python + FastAPI)
+| Opción | Ideal para | Qué necesitas | Estado |
+|---|---|---|---|
+| **[Web en GitHub Pages](https://proyecto-tlatoa.github.io/proyecto-tlatoa/)** | Ciudadanos, periodistas e investigadores que quieren buscar y exportar rápido | Solo tu navegador (celular o PC); funciona offline tras la primera visita | **Estable** |
+| **Web completa en tu equipo (`app/`)** | Consultas avanzadas: mapa nacional, perfil académico detallado, comisiones y `/electoral` | Python 3 en Linux, Windows o macOS | **Estable** |
+| **App de Escritorio (`crates/tlatoa-desktop`)** | Pruebas locales desconectadas usando el índice compilado `storage/tlatoa.db` | Binario Rust + `tlatoa.db` | **Alpha** |
+| **App Android (`android/`)** | Pruebas en teléfono sin internet sobre la base SQLite FTS5 | APK compilado | **Alpha** |
 
+> [!NOTE]
+> Los clientes nativos de **Escritorio** y **Android** están marcados como **Alpha** (etapa de pruebas). Para consulta diaria confiable, utiliza [**la web en GitHub Pages**](https://proyecto-tlatoa.github.io/proyecto-tlatoa/) o el servidor local `app/`.
+
+---
+
+## Estado actual y límites
+
+Queremos ser transparentes sobre lo que sí cubre el proyecto hoy y lo que aún falta mejorar:
+
+- **Base histórica y vigente:** El catálogo web compila **16,661 registros** unificados provenientes de archivos JSON auditables en [`storage/data/json/`](storage/data/json/).
+- **Brechas conocidas:** El seguimiento de iniciativas parlamentarias es todavía parcial, las declaraciones patrimoniales (PNT/Declaranet) están pendientes, y varios portales locales `.gob.mx` sufren caídas frecuentes que retrasan actualizaciones. Ante cualquier diferencia, siempre prevalece la fuente oficial vigente.
+- **Origen y contribuciones:** Proyecto Tlatoa es una bifurcación independiente (*Hard Fork*) de [Pulso Cívico](https://github.com/elpulsocivico/pulso-civico) bajo licencia [`AGPL-3.0`](LICENSE). Si mejoras extractores de datos generales, te invitamos a compartirlos también en el repositorio base upstream.
+
+---
+
+## Para desarrolladores
+
+El núcleo activo corre sobre **Python 3 + FastAPI + Jinja2** con un compilador único hacia **SQLite FTS5** ([`app/services/catalog_builder.py`](app/services/catalog_builder.py)) que alimenta tanto al servidor web (`storage/cache/tlatoa_index.sqlite`) como a la PWA de `pages/` (`pages/data/search_index.json`) y a los clientes `Alpha` (`storage/tlatoa.db`).
+
+<details>
+<summary><strong>Cómo ejecutar el servidor web completo en local (Bash, Zsh, Fish, Csh, PowerShell, CMD y Nushell)</strong></summary>
+
+#### Bash / Zsh (Linux / macOS / Git Bash)
 ```bash
-# 1. Configurar entorno
 cp .env.example .env
-
-# 2. Instalar dependencias e iniciar
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-uvicorn app.main:app --reload --port 8000
+uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
-Consulta en tu navegador: `http://localhost:8000`
+#### Fish (Linux / macOS)
+```fish
+cp .env.example .env
+python3 -m venv .venv; and source .venv/bin/activate.fish
+pip install -r requirements.txt
+uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+#### Csh / Tcsh (Linux / BSD)
+```csh
+cp .env.example .env
+python3 -m venv .venv && source .venv/bin/activate.csh
+pip install -r requirements.txt
+uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+#### PowerShell (Windows)
+```powershell
+Copy-Item .env.example .env
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+#### CMD / Símbolo del sistema (Windows)
+```bat
+copy .env.example .env
+python -m venv .venv
+.venv\Scripts\activate.bat
+pip install -r requirements.txt
+uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+#### Nushell (Linux / macOS / Windows)
+```nu
+cp .env.example .env
+python3 -m venv .venv
+# En Windows sustituye ".venv/bin/..." por ".venv\Scripts\..." y usa "python"
+.venv/bin/pip install -r requirements.txt
+.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+Abre `http://127.0.0.1:8000` en tu navegador. En el primer arranque se construirá automáticamente `storage/cache/tlatoa_index.sqlite`.
+
+</details>
+
+<details>
+<summary><strong>Cómo recompilar la PWA de GitHub Pages y ejecutar pruebas</strong></summary>
+
+```bash
+# Recompilar índice móvil/offline y sitio estático en pages/
+python3 tools/build_mobile_db.py
+python3 tools/build_pages_site.py
+
+# Validaciones del proyecto
+python3 tools/audit_encoding.py
+python3 -m unittest discover -s tests -v
+python3 tools/test_safe_overwrite.py
+```
+
+</details>
 
 ---
 
-## ⚖️ Licencias y Aviso Legal
+## Documentación
 
-* **Código de la plataforma:** [GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE).
-* **Datasets de datos abiertos:** [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](docs/legal/DATA_LICENSE.md).
-* **Aviso Legal e Identidad:** [docs/legal/NOTICE.md](docs/legal/NOTICE.md).
-* **Guía de Contribución y Código de Conducta:** [.github/CONTRIBUTING.md](.github/CONTRIBUTING.md) · [.github/CODE_OF_CONDUCT.md](.github/CODE_OF_CONDUCT.md).
+Toda la documentación del repositorio está organizada en seis guías claras:
 
-<sub>Proyecto Tlatoa es una bifurcación independiente iniciada en octubre de 2026. Código base derivado originalmente de Pulso Cívico (Copyright (c) 2024-2026 Autores Originales), distribuido bajo licencia GNU AGPLv3. Código fuente disponible en <a href="https://github.com/Proyecto-Tlatoa/proyecto-tlatoa">https://github.com/Proyecto-Tlatoa/proyecto-tlatoa</a>.</sub>
+| Documento | Contenido |
+|---|---|
+| [**Preservación de Datos y Principios**](docs/PRESERVACION_Y_PRINCIPIOS.md) | Por qué se pierden datos públicos en México, reglas de neutralidad y plan realista por etapas |
+| [**Arquitectura del Sistema**](docs/ARQUITECTURA.md) | Flujo único SQLite FTS5, módulos activos, controles de seguridad y clientes Alpha |
+| [**Esquema y Contratos de Datos**](docs/DATA_SCHEMA.md) | Campos estándar de los JSON canónicos y estructura de tablas SQLite |
+| [**Catálogo de Fuentes y Cobertura**](docs/FUENTES.md) | Dependencias oficiales consultadas (federal, 32 estados y municipios) y brechas reales |
+| [**Guía de Datos, Extractores y Operación**](docs/GUIA_DATOS_Y_OPERACION.md) | Cómo reportar datos sin programar, crear extractores y usar sobreescritura segura |
+| [**Solución de Problemas**](docs/SOLUCION_DE_PROBLEMAS.md) | Respuestas rápidas a fallas en la web, caché PWA, índice SQLite y clientes Alpha |
 
----
+### Gobernanza y documentos legales
 
-## 🗺️ Navegación Rápida
-
-* [Arquitectura del Sistema](docs/ARQUITECTURA.md) · [Manifiesto Ético](docs/MANIFIESTO.md) · [Protocolo de Resiliencia](docs/PLAN_RESILIENCIA_Y_PRESERVACION.md)
-* [Esquemas de Datos](docs/DATA_SCHEMA.md) · [Diccionario de Datos](docs/DICCIONARIO_DE_DATOS.md) · [Fuentes Oficiales](docs/FUENTES.md)
-* [Cobertura Estatal](docs/ESTADOS_COBERTURA.md) · [Crear Scraper](docs/COMO_CREAR_UN_SCRAPER.md) · [Solución de Problemas](docs/SOLUCION_DE_PROBLEMAS.md)
+- **Asistentes de IA y reglas técnicas:** [`AGENTS.md`](AGENTS.md)
+- **Colaboración:** [Guía de Contribución](.github/CONTRIBUTING.md) &middot; [Código de Conducta](.github/CODE_OF_CONDUCT.md) &middot; [Política de Seguridad](.github/SECURITY.md)
+- **Licencias:** [Código (`GNU AGPL-3.0`)](LICENSE) &middot; [Datos (`CC BY 4.0`)](docs/legal/DATA_LICENSE.md) &middot; [Aviso Legal](docs/legal/NOTICE.md)

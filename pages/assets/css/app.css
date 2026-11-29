@@ -1,6 +1,6 @@
 /**
- * Proyecto Tlatoa — Estilos de Interfaz Estática (GitHub Pages)
- * Complementa tlatoa.css y Bootstrap 5.3
+ * Proyecto Tlatoa — Estilos de Interfaz Estática PWA (GitHub Pages)
+ * Complementa tlatoa.css y Bootstrap 5.3 con soporte Dark Mode y WCAG 2.1 AA
  */
 
 :root {
@@ -8,8 +8,18 @@
     --ios-surface: #FFFFFF;
     --ios-text: #111827;
     --ios-secondary: #59595E;
-    --ios-blue: #007AFF;
+    --ios-separator: rgba(0, 0, 0, 0.08);
+    --ios-blue: #005FCC;
     --ios-card-radius: 16px;
+}
+
+[data-bs-theme="dark"] {
+    --ios-bg: #0F172A;
+    --ios-surface: #1E293B;
+    --ios-text: #F8FAFC;
+    --ios-secondary: #94A3B8;
+    --ios-separator: rgba(255, 255, 255, 0.12);
+    --ios-blue: #60A5FA;
 }
 
 body {
@@ -20,7 +30,6 @@ body {
     flex-direction: column;
 }
 
-/* Banner de Cabecera */
 .banner-container {
     width: 100%;
     max-width: 1200px;
@@ -35,7 +44,6 @@ body {
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
 }
 
-/* Píldoras de Filtro Cívico */
 .filter-pills-scroll {
     display: flex;
     gap: 8px;
@@ -47,34 +55,35 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 6px 14px;
+    padding: 8px 14px;
+    min-height: 44px;
     border-radius: 50px;
-    border: 1px solid rgba(0, 0, 0, 0.1);
-    background: #FFFFFF;
+    border: 1px solid var(--ios-separator);
+    background: var(--ios-surface);
     color: var(--ios-secondary);
-    font-size: 0.82rem;
+    font-size: 0.84rem;
     font-weight: 500;
     cursor: pointer;
     white-space: nowrap;
     transition: all 0.15s ease;
 }
 .filter-pill:hover {
-    background: #F2F2F7;
+    background: var(--ios-bg);
     color: var(--ios-text);
-    border-color: rgba(0, 0, 0, 0.18);
+    border-color: var(--ios-blue);
 }
 .filter-pill.active {
     background: var(--ios-blue);
     color: #FFFFFF;
     border-color: var(--ios-blue);
     font-weight: 600;
-    box-shadow: 0 2px 8px rgba(0, 122, 255, 0.25);
+    box-shadow: 0 2px 8px rgba(0, 95, 204, 0.25);
 }
 
-/* Tarjetas de Representantes */
 .card-pol {
-    background: #FFFFFF;
-    border: 1px solid rgba(0, 0, 0, 0.06);
+    background: var(--ios-surface);
+    color: var(--ios-text);
+    border: 1px solid var(--ios-separator);
     border-radius: var(--ios-card-radius);
     padding: 14px 16px;
     cursor: pointer;
@@ -84,13 +93,47 @@ body {
     flex-direction: column;
     justify-content: space-between;
 }
-.card-pol:hover {
+.card-pol:hover,
+.card-pol:focus-visible {
     transform: translateY(-2px);
-    border-color: rgba(0, 122, 255, 0.35);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    border-color: var(--ios-blue);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    outline: 2px solid var(--ios-blue);
+    outline-offset: 1px;
 }
 
-/* Botón flotante Volver Arriba */
+.tlatoa-avatar-img {
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 12px;
+    flex-shrink: 0;
+    background: #E5E7EB;
+    border: 1.5px solid var(--ios-separator);
+}
+.avatar-fallback-circle {
+    border-radius: 50%;
+    border: 1.5px solid var(--ios-separator);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    flex-shrink: 0;
+    user-select: none;
+    margin-right: 12px;
+}
+.modal-avatar-center {
+    margin: 0 auto 12px auto !important;
+    display: flex !important;
+}
+
+.btn-touch {
+    min-height: 44px;
+    min-width: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
 .btn-top {
     position: fixed;
     bottom: 24px;
@@ -113,4 +156,30 @@ body {
 .btn-top:hover {
     background: var(--ios-blue);
     transform: translateY(-2px);
+}
+
+.text-accessible-info {
+    color: #0369A1 !important;
+}
+
+[data-bs-theme="dark"] .text-accessible-info {
+    color: #38BDF8 !important;
+}
+[data-bs-theme="dark"] .bg-white,
+[data-bs-theme="dark"] .navbar-ios,
+[data-bs-theme="dark"] .modal-content {
+    background-color: var(--ios-surface) !important;
+    color: var(--ios-text) !important;
+}
+[data-bs-theme="dark"] .bg-light,
+[data-bs-theme="dark"] .input-group-text {
+    background-color: #0F172A !important;
+    color: var(--ios-text) !important;
+}
+[data-bs-theme="dark"] .text-dark {
+    color: var(--ios-text) !important;
+}
+[data-bs-theme="dark"] .text-secondary,
+[data-bs-theme="dark"] .text-muted {
+    color: var(--ios-secondary) !important;
 }

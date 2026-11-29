@@ -99,9 +99,9 @@
             </span>
         </div>
         <div class="progress" style="height: 12px; border-radius: 6px; background-color: #e2e8f0;">
-            <div id="barraPosgrado" class="progress-bar bg-primary" role="progressbar" style="width: {{ stats.resumen_posgrados.porcentaje }}%;" title="Posgrado"></div>
-            <div id="barraLicenciatura" class="progress-bar bg-success" role="progressbar" style="width: {{ stats.resumen_licenciaturas.porcentaje }}%;" title="Licenciatura"></div>
-            <div id="barraMediaTrunca" class="progress-bar bg-warning" role="progressbar" style="width: {{ stats.resumen_media_trunca.porcentaje }}%;" title="Trunca / Media Superior"></div>
+            <div id="barraPosgrado" class="progress-bar bg-primary" role="progressbar" style="width: {{ stats.resumen_posgrados.porcentaje }}%;" title="Posgrado" aria-label="Representantes con posgrado: {{ stats.resumen_posgrados.porcentaje }}%" aria-valuenow="{{ stats.resumen_posgrados.porcentaje }}" aria-valuemin="0" aria-valuemax="100"></div>
+            <div id="barraLicenciatura" class="progress-bar bg-success" role="progressbar" style="width: {{ stats.resumen_licenciaturas.porcentaje }}%;" title="Licenciatura" aria-label="Representantes con licenciatura: {{ stats.resumen_licenciaturas.porcentaje }}%" aria-valuenow="{{ stats.resumen_licenciaturas.porcentaje }}" aria-valuemin="0" aria-valuemax="100"></div>
+            <div id="barraMediaTrunca" class="progress-bar bg-warning" role="progressbar" style="width: {{ stats.resumen_media_trunca.porcentaje }}%;" title="Trunca / Media Superior" aria-label="Media superior o trunca: {{ stats.resumen_media_trunca.porcentaje }}%" aria-valuenow="{{ stats.resumen_media_trunca.porcentaje }}" aria-valuemin="0" aria-valuemax="100"></div>
         </div>
     </div>
 
@@ -162,17 +162,18 @@
 
     <!-- Fila 2: Buscador en Tiempo Real -->
     <div class="mb-3">
+        <label for="buscadorEnVivo" class="visually-hidden">Buscar figura pública, municipio, carrera o universidad</label>
         <div class="input-group">
             <span class="input-group-text bg-light border-end-0 text-muted rounded-start-pill ps-3">
-                <i class="bi bi-search"></i>
+                <i class="bi bi-search" aria-hidden="true"></i>
             </span>
             <input type="text" 
                    id="buscadorEnVivo" 
                    class="form-control bg-light border-start-0 border-end-0 py-2 shadow-none" 
                    placeholder="Buscar por nombre, estado, municipio cabecera, carrera (ej. médico, abogado), universidad..." 
                    autocomplete="off">
-            <button class="btn btn-outline-secondary border-start-0 bg-light rounded-end-pill pe-3" type="button" id="btnLimpiarTexto" title="Borrar búsqueda" style="display: none;">
-                <i class="bi bi-x-lg"></i>
+            <button class="btn btn-outline-secondary border-start-0 bg-light rounded-end-pill pe-3 btn-touch" type="button" id="btnLimpiarTexto" title="Borrar búsqueda" aria-label="Limpiar búsqueda" style="display: none;">
+                <i class="bi bi-x-lg" aria-hidden="true"></i>
             </button>
         </div>
     </div>
@@ -296,7 +297,7 @@
 
 <!-- Barra de Conteo y Chips de Filtros Activos -->
 <div class="d-flex flex-column flex-sm-row justify-content-between align-items-start align-items-sm-center gap-2 mb-3 px-1 small text-muted">
-    <div class="d-flex align-items-center flex-wrap gap-2">
+    <div class="d-flex align-items-center flex-wrap gap-2" aria-live="polite">
         <span>Mostrando <strong class="text-dark" id="conteoVisible">{{ politicos|length }}</strong> de <span id="conteoTotal">{{ total_politicos|default(stats.total_legisladores) }}</span> figuras auditadas</span>
         <div id="contenedorChipsActivos" class="d-flex flex-wrap gap-1"></div>
     </div>
@@ -325,494 +326,27 @@
     </button>
 </div>
 
+<!-- Error de Carga -->
+<div id="errorCargaEstudios" class="alert alert-warning d-flex align-items-center justify-content-between rounded-4 border shadow-sm my-3 d-none" role="alert">
+    <span><i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>No se pudieron cargar las fichas académicas en este momento.</span>
+    <button type="button" id="btnReintentarEstudios" class="btn btn-sm btn-outline-dark rounded-pill px-3 btn-touch">Reintentar</button>
+</div>
+
 <!-- Estado Vacío cuando ningún resultado coincide -->
 <div id="sinResultados" class="card-civic p-5 text-center bg-white rounded-4 border shadow-sm my-4 d-none">
     <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-light text-muted mb-3" style="width: 60px; height: 60px;">
-        <i class="bi bi-search fs-3"></i>
+        <i class="bi bi-search fs-3" aria-hidden="true"></i>
     </div>
-    <h3 class="h5 fw-bold text-dark mb-1">No se encontraron figuras con estos criterios</h3>
+    <h2 class="h5 fw-bold text-dark mb-1">No se encontraron figuras con estos criterios</h2>
     <p class="text-muted small mb-3">Prueba desmarcando cargos, cambiando de estado o buscando otro término.</p>
-    <button type="button" class="btn btn-primary rounded-pill btn-sm px-4" id="btnRestablecerVacios">
+    <button type="button" class="btn btn-primary rounded-pill btn-sm px-4 btn-touch" id="btnRestablecerVacios">
         Restablecer todos los filtros
     </button>
 </div>
 
-<!-- Lógica JavaScript Reactiva con Lazy Loading y Recálculo Dinámico de Píldoras -->
-<script>
-document.addEventListener('DOMContentLoaded', function () {
-    function escapeHtml(str) {
-        if (!str) return '';
-        return String(str)
-            .replace(/&/g, '&amp;')
-            .replace(/</g, '&lt;')
-            .replace(/>/g, '&gt;')
-            .replace(/"/g, '&quot;')
-            .replace(/'/g, '&#039;');
-    }
-
-    const apiUrl = '/api/estudios';
-    const selectorCategorias = document.getElementById('selectorCategorias');
-    const selectorPartidos = document.getElementById('selectorPartidos');
-    const buscadorEnVivo = document.getElementById('buscadorEnVivo');
-    const btnLimpiarTexto = document.getElementById('btnLimpiarTexto');
-    const filtroEstado = document.getElementById('filtroEstado');
-    const filtroDisciplina = document.getElementById('filtroDisciplina');
-    const filtroInstitucion = document.getElementById('filtroInstitucion');
-    const switchActivos = document.getElementById('filtroSoloActivos');
-    const btnLimpiarTodo = document.getElementById('btnLimpiarTodo');
-    const btnRestablecerVacios = document.getElementById('btnRestablecerVacios');
-    const btnDesmarcarCargos = document.getElementById('btnDesmarcarCargos');
-    const cargoCheckboxes = document.querySelectorAll('.check-cargo');
-
-    const grid = document.getElementById('gridLegisladores');
-    const conteoVisible = document.getElementById('conteoVisible');
-    const conteoTotal = document.getElementById('conteoTotal');
-    const sinResultados = document.getElementById('sinResultados');
-    const contenedorChips = document.getElementById('contenedorChipsActivos');
-    const sentinel = document.getElementById('infiniteScrollSentinel');
-    const btnCargarMas = document.getElementById('btnCargarMas');
-    const loaderSpinner = document.getElementById('loaderSpinner');
-
-    // Badges de las Píldoras de Categoría
-    const badgePillTodos = document.getElementById('badgePillTodos');
-    const badgePillPosgrados = document.getElementById('badgePillPosgrados');
-    const badgePillLicenciaturas = document.getElementById('badgePillLicenciaturas');
-    const badgePillMediaTrunca = document.getElementById('badgePillMediaTrunca');
-
-    // Elementos del Termómetro
-    const termometroBadgeTipo = document.getElementById('termometroBadgeTipo');
-    const termometroTitulo = document.getElementById('termometroTitulo');
-    const termometroSubtitulo = document.getElementById('termometroSubtitulo');
-    const termometroEnlaceEstado = document.getElementById('termometroEnlaceEstado');
-    const linkFichaEstado = document.getElementById('linkFichaEstado');
-    const termometroLeyendaValores = document.getElementById('termometroLeyendaValores');
-    const barraPosgrado = document.getElementById('barraPosgrado');
-    const barraLicenciatura = document.getElementById('barraLicenciatura');
-    const barraMediaTrunca = document.getElementById('barraMediaTrunca');
-    const termometroValPosgrado = document.getElementById('termometroValPosgrado');
-    const termometroValLicenciatura = document.getElementById('termometroValLicenciatura');
-    const termometroValMediaTrunca = document.getElementById('termometroValMediaTrunca');
-
-    let categoriaActual = '{{ categoria_activa }}';
-    let partidoActual = 'todos';
-    let currentPage = 1;
-    let isLoading = false;
-    let hasMore = {{ 'true' if total_politicos > 32 else 'false' }};
-    let currentAbortController = null;
-    let userHasScrolled = false;
-
-    function getSelectedCargos() {
-        const checked = [];
-        cargoCheckboxes.forEach(cb => {
-            if (cb.checked) checked.push(cb.value);
-        });
-        return checked;
-    }
-
-    function getParametros(pageNumber = 1) {
-        const params = new URLSearchParams();
-        params.set('page', pageNumber);
-        params.set('limit', '32');
-
-        if (categoriaActual && categoriaActual !== 'todos') {
-            params.set('categoria', categoriaActual);
-        }
-
-        const q = (buscadorEnVivo.value || '').trim();
-        if (q) params.set('q', q);
-
-        const est = filtroEstado.value;
-        if (est && est !== 'todos') params.set('estado', est);
-
-        if (partidoActual && partidoActual !== 'todos') {
-            params.set('partido', partidoActual);
-        }
-
-        const disc = filtroDisciplina.value;
-        if (disc && disc !== 'todas') params.set('disciplina', disc);
-
-        if (filtroInstitucion && filtroInstitucion.value !== 'todas') {
-            params.set('institucion', filtroInstitucion.value);
-        }
-
-        const cargos = getSelectedCargos();
-        if (cargos.length > 0) {
-            params.set('cargos', cargos.join(','));
-        }
-
-        if (switchActivos && switchActivos.checked) {
-            params.set('activo', '1');
-        }
-
-        return params;
-    }
-
-    function syncCargoButtonStyles() {
-        cargoCheckboxes.forEach(cb => {
-            const label = cb.closest('label');
-            if (!label) return;
-            if (cb.checked) {
-                label.classList.remove('btn-outline-secondary');
-                label.classList.add('btn-primary', 'text-white');
-            } else {
-                label.classList.remove('btn-primary', 'text-white');
-                label.classList.add('btn-outline-secondary');
-            }
-        });
-    }
-
-    function renderChipsActivos() {
-        let chipsHtml = '';
-        const q = (buscadorEnVivo.value || '').trim();
-        const est = filtroEstado.value;
-        const disc = filtroDisciplina.value;
-        const inst = filtroInstitucion ? filtroInstitucion.value : 'todas';
-        const cargos = getSelectedCargos();
-        const esActivo = switchActivos && switchActivos.checked;
-
-        if (categoriaActual !== 'todos') {
-            const labels = {
-                'posgrados': '🎓 Posgrados',
-                'licenciatura': '📜 Licenciaturas',
-                'media-trunca': '📄 Media / Trunca'
-            };
-            chipsHtml += `<span class="badge bg-primary text-white d-inline-flex align-items-center gap-1 rounded-pill px-2 py-1">${labels[categoriaActual] || categoriaActual} <i class="bi bi-x-circle cursor-pointer" onclick="window.quitarFiltro('categoria')"></i></span>`;
-        }
-
-        if (cargos.length > 0) {
-            const cargoLabels = {
-                'senador': 'Senadores',
-                'diputado_federal': 'Dip. Federales',
-                'diputado_local': 'Dip. Locales',
-                'alcalde': 'Alcaldes',
-                'edil': 'Regidores/Síndicos',
-                'gobernador': 'Gobernadores'
-            };
-            const labelsTxt = cargos.map(c => cargoLabels[c] || c).join(', ');
-            chipsHtml += `<span class="badge bg-info-subtle text-info-emphasis border d-inline-flex align-items-center gap-1 rounded-pill px-2 py-1">🏛️ ${labelsTxt} <i class="bi bi-x-circle cursor-pointer" onclick="window.quitarFiltro('cargos')"></i></span>`;
-        }
-
-        if (est !== 'todos') {
-            const opt = filtroEstado.options[filtroEstado.selectedIndex];
-            const nomEst = opt ? opt.text.split('(')[0].trim() : est;
-            chipsHtml += `<span class="badge bg-secondary text-white d-inline-flex align-items-center gap-1 rounded-pill px-2 py-1">📍 ${nomEst} <i class="bi bi-x-circle cursor-pointer" onclick="window.quitarFiltro('estado')"></i></span>`;
-        }
-
-        if (partidoActual !== 'todos') {
-            chipsHtml += `<span class="badge bg-dark text-white d-inline-flex align-items-center gap-1 rounded-pill px-2 py-1">🚩 ${partidoActual} <i class="bi bi-x-circle cursor-pointer" onclick="window.quitarFiltro('partido')"></i></span>`;
-        }
-
-        if (disc !== 'todas') {
-            chipsHtml += `<span class="badge bg-light text-dark border d-inline-flex align-items-center gap-1 rounded-pill px-2 py-1">📚 ${disc} <i class="bi bi-x-circle cursor-pointer" onclick="window.quitarFiltro('disciplina')"></i></span>`;
-        }
-
-        if (inst !== 'todas') {
-            const instMap = { 'publica': 'Univ. Pública', 'privada': 'Univ. Privada', 'mixta': 'Formación Mixta' };
-            chipsHtml += `<span class="badge bg-light text-dark border d-inline-flex align-items-center gap-1 rounded-pill px-2 py-1">${instMap[inst] || inst} <i class="bi bi-x-circle cursor-pointer" onclick="window.quitarFiltro('institucion')"></i></span>`;
-        }
-
-        if (esActivo) {
-            chipsHtml += `<span class="badge bg-success-subtle text-success border border-success-subtle d-inline-flex align-items-center gap-1 rounded-pill px-2 py-1">🟢 En funciones (LXVI) <i class="bi bi-x-circle cursor-pointer" onclick="window.quitarFiltro('activo')"></i></span>`;
-        }
-
-        if (q) {
-            chipsHtml += `<span class="badge bg-warning-subtle text-dark border d-inline-flex align-items-center gap-1 rounded-pill px-2 py-1">🔍 "${escapeHtml(q)}" <i class="bi bi-x-circle cursor-pointer" onclick="window.quitarFiltro('texto')"></i></span>`;
-        }
-
-        contenedorChips.innerHTML = chipsHtml;
-    }
-
-    async function cargarLote(reset = false) {
-        if (isLoading) return;
-        if (!reset && !hasMore) return;
-
-        if (currentAbortController) {
-            currentAbortController.abort();
-        }
-        currentAbortController = new AbortController();
-
-        isLoading = true;
-        const targetPage = reset ? 1 : (currentPage + 1);
-
-        if (reset) {
-            grid.innerHTML = '';
-            sinResultados.classList.add('d-none');
-            grid.classList.remove('d-none');
-        }
-
-        if (sentinel) {
-            sentinel.classList.remove('d-none');
-            if (loaderSpinner) loaderSpinner.classList.remove('d-none');
-            if (btnCargarMas) btnCargarMas.classList.add('d-none');
-        }
-
-        try {
-            const params = getParametros(targetPage);
-            const response = await fetch(`${apiUrl}?${params.toString()}`, {
-                signal: currentAbortController.signal,
-                headers: { 'Accept': 'application/json' }
-            });
-
-            if (!response.ok) throw new Error('Error al cargar datos escolares');
-
-            const data = await response.json();
-            if (data.ok) {
-                // Actualizar píldoras con métricas reactivas del universo filtrado
-                if (data.stats && data.stats.por_categoria) {
-                    if (badgePillTodos) badgePillTodos.textContent = Number(data.stats.por_categoria.todos || 0).toLocaleString();
-                    if (badgePillPosgrados) badgePillPosgrados.textContent = Number(data.stats.por_categoria.posgrados || 0).toLocaleString();
-                    if (badgePillLicenciaturas) badgePillLicenciaturas.textContent = Number(data.stats.por_categoria.licenciatura || 0).toLocaleString();
-                    if (badgePillMediaTrunca) badgePillMediaTrunca.textContent = Number(data.stats.por_categoria['media-trunca'] || 0).toLocaleString();
-                }
-
-                // Actualizar Termómetro / Radiografía Superior
-                if (data.stats) {
-                    const st = data.stats;
-                    barraPosgrado.style.width = st.pct_posgrados + '%';
-                    barraLicenciatura.style.width = st.pct_licenciaturas + '%';
-                    barraMediaTrunca.style.width = st.pct_media_trunca + '%';
-
-                    termometroLeyendaValores.textContent = `Posgrados: ${st.pct_posgrados}% | Licenciaturas: ${st.pct_licenciaturas}% | Trunca/Media: ${st.pct_media_trunca}%`;
-
-                    termometroValPosgrado.textContent = `${st.posgrados} (${st.pct_posgrados}%)`;
-                    termometroValLicenciatura.textContent = `${st.licenciaturas} (${st.pct_licenciaturas}%)`;
-                    termometroValMediaTrunca.textContent = `${st.media_trunca} (${st.pct_media_trunca}%)`;
-
-                    if (data.estado_info && data.estado_info.nombre) {
-                        termometroBadgeTipo.textContent = 'Entidad Federativa';
-                        termometroTitulo.textContent = `📍 ${data.estado_info.nombre} (${st.total} representantes)`;
-                        termometroSubtitulo.textContent = `Radiografía de preparación académica de los representantes vinculados a ${data.estado_info.nombre}.`;
-                        linkFichaEstado.href = `/estados/${data.estado_info.slug}`;
-                        linkFichaEstado.textContent = `Ver expediente de ${data.estado_info.nombre} →`;
-                        termometroEnlaceEstado.style.display = 'block';
-                    } else {
-                        termometroBadgeTipo.textContent = 'Radiografía Dinámica';
-                        termometroTitulo.textContent = `Distribución Académica (${st.total} figuras)`;
-                        termometroSubtitulo.textContent = `Radiografía de preparación curricular según los filtros de cargo, entidad y partido seleccionados.`;
-                        termometroEnlaceEstado.style.display = 'none';
-                    }
-                }
-
-                // Renderizar cards
-                if (data.html && data.html.trim() !== '') {
-                    grid.insertAdjacentHTML('beforeend', data.html);
-                    sinResultados.classList.add('d-none');
-                    grid.classList.remove('d-none');
-                } else if (reset) {
-                    sinResultados.classList.remove('d-none');
-                    grid.classList.add('d-none');
-                }
-
-                // Contadores visibles
-                const totalEnDOM = grid.querySelectorAll('.politico-card-item').length;
-                if (conteoVisible) conteoVisible.textContent = totalEnDOM.toLocaleString();
-                if (conteoTotal && data.total_filtrados !== undefined) {
-                    conteoTotal.textContent = Number(data.total_filtrados).toLocaleString();
-                }
-
-                currentPage = targetPage;
-                hasMore = Boolean(data.has_more);
-
-                if (!hasMore && sentinel) {
-                    sentinel.classList.add('d-none');
-                }
-            }
-        } catch (err) {
-            if (err.name !== 'AbortError') {
-                console.error('Error cargando representantes escolares:', err);
-            }
-        } finally {
-            isLoading = false;
-            if (loaderSpinner) loaderSpinner.classList.add('d-none');
-            if (hasMore && btnCargarMas) {
-                btnCargarMas.classList.remove('d-none');
-            }
-            renderChipsActivos();
-        }
-    }
-
-    let debounceTimer = null;
-    function debounce(fn, delay = 250) {
-        return function (...args) {
-            clearTimeout(debounceTimer);
-            debounceTimer = setTimeout(() => fn.apply(this, args), delay);
-        };
-    }
-
-    // Eventos de Píldoras de Categoría Académica
-    selectorCategorias.addEventListener('click', function (e) {
-        const btn = e.target.closest('button[data-categoria]');
-        if (!btn) return;
-
-        categoriaActual = btn.getAttribute('data-categoria');
-
-        selectorCategorias.querySelectorAll('button[data-categoria]').forEach(function (b) {
-            if (b === btn) {
-                b.className = 'btn btn-sm rounded-pill px-3 fw-semibold btn-primary';
-            } else {
-                b.className = 'btn btn-sm rounded-pill px-3 fw-semibold btn-light border text-dark';
-            }
-        });
-
-        const nuevaUrl = (categoriaActual === 'todos') ? '/estudios' : '/estudios/' + categoriaActual;
-        window.history.replaceState({ categoria: categoriaActual }, '', nuevaUrl);
-
-        cargarLote(true);
-    });
-
-    // Eventos de Selección de Partidos
-    selectorPartidos.addEventListener('click', function (e) {
-        const btn = e.target.closest('button[data-partido]');
-        if (!btn) return;
-
-        partidoActual = btn.getAttribute('data-partido');
-
-        selectorPartidos.querySelectorAll('button[data-partido]').forEach(function (b) {
-            if (b === btn) {
-                b.classList.remove('btn-light', 'border');
-                b.classList.add('btn-dark', 'active');
-            } else {
-                b.classList.remove('btn-dark', 'active');
-                b.classList.add('btn-light', 'border');
-            }
-        });
-
-        cargarLote(true);
-    });
-
-    // Eventos de Checkboxes de Cargos
-    cargoCheckboxes.forEach(cb => {
-        cb.addEventListener('change', function () {
-            syncCargoButtonStyles();
-            cargarLote(true);
-        });
-    });
-
-    if (btnDesmarcarCargos) {
-        btnDesmarcarCargos.addEventListener('click', function () {
-            cargoCheckboxes.forEach(cb => { cb.checked = false; });
-            syncCargoButtonStyles();
-            cargarLote(true);
-        });
-    }
-
-    // Buscador
-    buscadorEnVivo.addEventListener('input', function () {
-        btnLimpiarTexto.style.display = this.value ? 'block' : 'none';
-        debounce(() => cargarLote(true))();
-    });
-
-    btnLimpiarTexto.addEventListener('click', function () {
-        buscadorEnVivo.value = '';
-        btnLimpiarTexto.style.display = 'none';
-        cargarLote(true);
-        buscadorEnVivo.focus();
-    });
-
-    // Selects
-    filtroEstado.addEventListener('change', () => cargarLote(true));
-    filtroDisciplina.addEventListener('change', () => cargarLote(true));
-    if (filtroInstitucion) filtroInstitucion.addEventListener('change', () => cargarLote(true));
-    if (switchActivos) switchActivos.addEventListener('change', () => cargarLote(true));
-
-    // Resetear
-    function resetearTodosLosFiltros() {
-        categoriaActual = 'todos';
-        partidoActual = 'todos';
-        buscadorEnVivo.value = '';
-        btnLimpiarTexto.style.display = 'none';
-        filtroEstado.value = 'todos';
-        filtroDisciplina.value = 'todas';
-        if (filtroInstitucion) filtroInstitucion.value = 'todas';
-        if (switchActivos) switchActivos.checked = false;
-        cargoCheckboxes.forEach(cb => { cb.checked = false; });
-        syncCargoButtonStyles();
-
-        selectorCategorias.querySelectorAll('button[data-categoria]').forEach(function (b) {
-            b.className = (b.getAttribute('data-categoria') === 'todos') 
-                ? 'btn btn-sm rounded-pill px-3 fw-semibold btn-primary' 
-                : 'btn btn-sm rounded-pill px-3 fw-semibold btn-light border text-dark';
-        });
-
-        selectorPartidos.querySelectorAll('button[data-partido]').forEach(function (b) {
-            if (b.getAttribute('data-partido') === 'todos') {
-                b.classList.remove('btn-light', 'border');
-                b.classList.add('btn-dark', 'active');
-            } else {
-                b.classList.remove('btn-dark', 'active');
-                b.classList.add('btn-light', 'border');
-            }
-        });
-
-        window.history.replaceState({ categoria: 'todos' }, '', '/estudios');
-        cargarLote(true);
-    }
-
-    btnLimpiarTodo.addEventListener('click', resetearTodosLosFiltros);
-    btnRestablecerVacios.addEventListener('click', resetearTodosLosFiltros);
-
-    // Función global para quitar chips
-    window.quitarFiltro = function (tipo) {
-        if (tipo === 'categoria') {
-            categoriaActual = 'todos';
-            selectorCategorias.querySelectorAll('button[data-categoria]').forEach(function (b) {
-                b.className = (b.getAttribute('data-categoria') === 'todos') 
-                    ? 'btn btn-sm rounded-pill px-3 fw-semibold btn-primary' 
-                    : 'btn btn-sm rounded-pill px-3 fw-semibold btn-light border text-dark';
-            });
-            window.history.replaceState({ categoria: 'todos' }, '', '/estudios');
-        } else if (tipo === 'cargos') {
-            cargoCheckboxes.forEach(cb => { cb.checked = false; });
-            syncCargoButtonStyles();
-        } else if (tipo === 'estado') {
-            filtroEstado.value = 'todos';
-        } else if (tipo === 'partido') {
-            partidoActual = 'todos';
-            selectorPartidos.querySelectorAll('button[data-partido]').forEach(function (b) {
-                if (b.getAttribute('data-partido') === 'todos') {
-                    b.classList.remove('btn-light', 'border');
-                    b.classList.add('btn-dark', 'active');
-                } else {
-                    b.classList.remove('btn-dark', 'active');
-                    b.classList.add('btn-light', 'border');
-                }
-            });
-        } else if (tipo === 'disciplina') {
-            filtroDisciplina.value = 'todas';
-        } else if (tipo === 'institucion') {
-            if (filtroInstitucion) filtroInstitucion.value = 'todas';
-        } else if (tipo === 'activo') {
-            if (switchActivos) switchActivos.checked = false;
-        } else if (tipo === 'texto') {
-            buscadorEnVivo.value = '';
-            btnLimpiarTexto.style.display = 'none';
-        }
-        cargarLote(true);
-    };
-
-    // Botón de Cargar Más manual
-    if (btnCargarMas) {
-        btnCargarMas.addEventListener('click', () => cargarLote(false));
-    }
-
-    // Scroll infinito proactivo
-    window.addEventListener('scroll', () => { userHasScrolled = true; }, { passive: true, once: true });
-
-    if ('IntersectionObserver' in window && sentinel) {
-        const observer = new IntersectionObserver((entries) => {
-            if (entries[0].isIntersecting && userHasScrolled && hasMore && !isLoading) {
-                cargarLote(false);
-            }
-        }, {
-            root: null,
-            rootMargin: '250px',
-            threshold: 0.1
-        });
-        observer.observe(sentinel);
-    }
-
-    syncCargoButtonStyles();
-    renderChipsActivos();
-});
-</script>
+<div id="estudiosConfig" class="d-none" data-categoria="{{ categoria_activa }}" data-has-more="{{ 'true' if total_politicos > 32 else 'false' }}"></div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/assets/js/estudios.js" defer></script>
 {% endblock %}

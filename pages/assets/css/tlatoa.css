@@ -1,23 +1,55 @@
 /**
- * Proyecto Tlatoa — Estilos Globales & Sistema de Diseño Cívico
- * Inspirado en tipografía clara y estilo minimalista iOS / Clean Civic Design.
+ * Proyecto Tlatoa — Estilos Globales, WCAG 2.1 AA y Modo Oscuro por Variables CSS.
  */
 
 :root {
     --ios-bg: #F2F2F7;
     --ios-surface: #FFFFFF;
+    --ios-surface-alt: #F8F9FA;
     --ios-text: #1C1C1E;
-    /* Accesibilidad WCAG AA: #59595E provee ratio > 4.5:1 sobre fondo claro */
-    --ios-secondary: #59595E;
-    --ios-separator: rgba(60, 60, 67, 0.12);
-    --ios-blue: #007AFF;
+    --ios-secondary: #525258;
+    --ios-separator: rgba(60, 60, 67, 0.14);
+    /* WCAG AA >= 4.5:1 sobre blanco (#5.9:1) y sobre #EBF3FF (#5.3:1) */
+    --ios-blue: #005FCC;
     --ios-blue-light: #EBF3FF;
     --ios-gray-fill: #E5E5EA;
     --ios-card-radius: 20px;
+    --ios-warning-text: #7A5200;
+    --ios-info-text: #0B6E82;
+}
+
+:root[data-theme="dark"] {
+    --ios-bg: #0F1419;
+    --ios-surface: #19212A;
+    --ios-surface-alt: #212B36;
+    --ios-text: #E8EDF2;
+    --ios-secondary: #B0BAC5;
+    --ios-separator: rgba(255, 255, 255, 0.14);
+    --ios-blue: #58A6FF;
+    --ios-blue-light: rgba(88, 166, 255, 0.16);
+    --ios-gray-fill: #27323F;
+    --ios-warning-text: #F5C451;
+    --ios-info-text: #67D4EA;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+        --ios-bg: #0F1419;
+        --ios-surface: #19212A;
+        --ios-surface-alt: #212B36;
+        --ios-text: #E8EDF2;
+        --ios-secondary: #B0BAC5;
+        --ios-separator: rgba(255, 255, 255, 0.14);
+        --ios-blue: #58A6FF;
+        --ios-blue-light: rgba(88, 166, 255, 0.16);
+        --ios-gray-fill: #27323F;
+        --ios-warning-text: #F5C451;
+        --ios-info-text: #67D4EA;
+    }
 }
 
 body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
     background-color: var(--ios-bg);
     color: var(--ios-text);
     -webkit-font-smoothing: antialiased;
@@ -27,35 +59,71 @@ body {
     flex-direction: column;
 }
 
-/* Enlace accesible para saltar directo al contenido principal */
+:root[data-theme="dark"] .bg-white,
+:root[data-theme="dark"] .bg-light,
+:root[data-theme="dark"] .card,
+:root[data-theme="dark"] .modal-content,
+:root[data-theme="dark"] .dropdown-menu {
+    background-color: var(--ios-surface) !important;
+    color: var(--ios-text) !important;
+    border-color: var(--ios-separator) !important;
+}
+
+:root[data-theme="dark"] .text-dark {
+    color: var(--ios-text) !important;
+}
+
+:root[data-theme="dark"] .text-muted,
+:root[data-theme="dark"] .text-secondary {
+    color: var(--ios-secondary) !important;
+}
+
+:root[data-theme="dark"] .form-control,
+:root[data-theme="dark"] .form-select {
+    background-color: var(--ios-surface-alt);
+    color: var(--ios-text);
+    border-color: var(--ios-separator);
+}
+
+:root[data-theme="dark"] .table {
+    --bs-table-bg: var(--ios-surface);
+    --bs-table-color: var(--ios-text);
+    --bs-table-border-color: var(--ios-separator);
+}
+
+.text-accessible-warning {
+    color: var(--ios-warning-text) !important;
+}
+
+.text-accessible-info {
+    color: var(--ios-info-text) !important;
+}
+
 .skip-link {
     position: absolute;
     top: -100px;
     left: 1rem;
-    background: var(--ios-blue);
+    background: #005FCC;
     color: #FFFFFF;
-    padding: 0.5rem 1rem;
+    padding: 0.6rem 1rem;
     border-radius: 8px;
     z-index: 9999;
     text-decoration: none;
     font-weight: 600;
-    font-size: 0.85rem;
+    font-size: 0.88rem;
     transition: top 0.2s ease-in-out;
 }
 .skip-link:focus {
     top: 1rem;
 }
 
-/* Indicadores de foco accesibles */
 :focus-visible {
     outline: 2px solid var(--ios-blue);
     outline-offset: 2px;
 }
 
 .navbar-ios {
-    background: rgba(255, 255, 255, 0.92);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
+    background: var(--ios-surface);
     border-bottom: 1px solid var(--ios-separator);
     position: sticky;
     top: 0;
@@ -70,10 +138,10 @@ body {
     border-radius: 12px;
     font-size: 0.78rem;
     font-weight: 600;
-    background: #F2F2F7;
+    background: var(--ios-surface-alt);
     color: var(--ios-text);
-    border: 1px solid rgba(0, 0, 0, 0.06);
-    line-height: 1;
+    border: 1px solid var(--ios-separator);
+    line-height: 1.2;
 }
 
 .party-icon {
@@ -81,17 +149,30 @@ body {
     vertical-align: middle;
 }
 
+.avatar-initials {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--ios-blue-light);
+    color: var(--ios-blue);
+    font-weight: 700;
+    font-size: 0.85rem;
+    flex-shrink: 0;
+    border: 1px solid var(--ios-separator);
+    user-select: none;
+}
+
 .card-civic {
     background: var(--ios-surface);
     border-radius: var(--ios-card-radius);
-    border: 1px solid rgba(0, 0, 0, 0.05);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    border: 1px solid var(--ios-separator);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-
 .card-civic:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
 }
 
 .text-truncate-2 {
@@ -120,7 +201,7 @@ body {
 .spotlight-backdrop {
     position: fixed;
     inset: 0;
-    background: rgba(0, 0, 0, 0.4);
+    background: rgba(0, 0, 0, 0.52);
     backdrop-filter: blur(8px);
     z-index: 2000;
     display: none;
@@ -130,31 +211,33 @@ body {
 }
 
 .spotlight-card {
-    background: #FFFFFF;
+    background: var(--ios-surface);
+    color: var(--ios-text);
+    border: 1px solid var(--ios-separator);
     border-radius: 20px;
-    width: 90%;
+    width: 92%;
     max-width: 600px;
-    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
-    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.35);
+    overflow: visible;
 }
 
 .nav-link-ios {
-    color: #48484A;
+    color: var(--ios-secondary);
     font-size: 0.88rem;
     font-weight: 500;
-    padding: 0.4rem 0.75rem;
+    padding: 0.45rem 0.75rem;
     border-radius: 10px;
     transition: color 0.15s ease, background-color 0.15s ease;
     text-decoration: none;
     display: inline-flex;
     align-items: center;
     gap: 0.35rem;
-    min-height: 40px; /* Ergonomía táctil */
+    min-height: 44px;
     white-space: nowrap;
 }
 .nav-link-ios:hover {
     color: var(--ios-blue);
-    background-color: rgba(0, 122, 255, 0.06);
+    background-color: var(--ios-blue-light);
 }
 .nav-link-ios.active {
     color: var(--ios-blue);
@@ -162,48 +245,145 @@ body {
     background-color: var(--ios-blue-light);
 }
 
-.hover-text-primary:hover {
-    color: var(--ios-blue) !important;
+.btn-touch {
+    min-height: 44px;
+    min-width: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
-.hover-text-danger:hover {
-    color: #DC3545 !important;
+
+.btn-chip-remove {
+    background: transparent;
+    border: 0;
+    color: inherit;
+    padding: 4px 6px;
+    min-width: 28px;
+    min-height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    cursor: pointer;
+}
+.btn-chip-remove:hover {
+    background: rgba(0, 0, 0, 0.08);
 }
 
 .bg-purple-subtle, .badge-suplente {
     background-color: #F3E8FF !important;
-    color: #6B21A8 !important;
+    color: #581C87 !important;
     border: 1px solid #D8B4FE !important;
     font-weight: 600;
 }
 .text-purple {
-    color: #6B21A8 !important;
+    color: #581C87 !important;
 }
 
 .hover-bg:hover {
-    background-color: rgba(0, 122, 255, 0.05);
+    background-color: var(--ios-blue-light);
 }
 
-/* Tarjetas interactivas de noticias y logros presidenciales */
 .cursor-pointer {
     cursor: pointer;
 }
 
 .card-noticia-interactiva {
-    cursor: pointer;
     transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
-
 .card-noticia-interactiva:hover {
     transform: translateY(-3px);
-    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08) !important;
-    border-color: rgba(0, 122, 255, 0.4) !important;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1) !important;
+    border-color: var(--ios-blue) !important;
 }
 
-.card-noticia-interactiva:focus-visible {
-    outline: 2px solid var(--ios-blue);
-    outline-offset: 2px;
+.sticky-col-mobile {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    background-color: var(--ios-surface) !important;
 }
 
-.hover-underline:hover {
-    text-decoration: underline !important;
+.text-accessible-info {
+    color: #0369A1 !important;
+}
+[data-bs-theme="dark"] .text-accessible-info {
+    color: #38BDF8 !important;
+}
+
+.card-apple {
+    background: var(--ios-surface);
+    border-radius: 20px;
+    border: 1px solid var(--ios-separator);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    min-height: 290px;
+}
+.card-apple:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+.avatar-img {
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--ios-surface);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.name-clamp {
+    font-size: 0.92rem;
+    line-height: 1.25;
+    min-height: 2.3rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.chip-neutral {
+    background: var(--ios-bg);
+    color: var(--ios-text);
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 8px;
+}
+.chip-titular {
+    background: #E8F5E9;
+    color: #1B5E20;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 6px;
+}
+.chip-suplente {
+    background: #FFF3E0;
+    color: #9A3412;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 6px;
+}
+.chip-age {
+    background: #F3E8FF;
+    color: #581C87;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 6px;
+}
+[data-bs-theme="dark"] .chip-titular {
+    background: rgba(34, 197, 94, 0.2);
+    color: #86EFAC;
+}
+[data-bs-theme="dark"] .chip-suplente {
+    background: rgba(249, 115, 22, 0.2);
+    color: #FDBA74;
+}
+[data-bs-theme="dark"] .chip-age {
+    background: rgba(168, 85, 247, 0.2);
+    color: #E9D5FF;
+}
+.shadow-2xs {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
 }

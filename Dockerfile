@@ -1,27 +1,25 @@
 FROM python:3.12-slim
 
-# Evitar buffers y escribir logs directamente
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1
 
-# Instalar tor y dependencias de sistema mínimas
-RUN apt-get update && apt-get install -y --no-install-recommends \
-    tor \
-    curl \
-    && rm -rf /var/lib/apt/lists/*
+RUN adduser --disabled-password --gecos "" appuser
 
 WORKDIR /app
 
-# Instalar requerimientos de Python
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Copiar aplicación y recursos necesarios
-COPY app/ ./app/
-COPY storage/ ./storage/
-COPY assets/ ./assets/
+COPY --chown=appuser:appuser app/ ./app/
+COPY --chown=appuser:appuser assets/ ./assets/
+COPY --chown=appuser:appuser tools/ ./tools/
+COPY --chown=appuser:appuser storage/data/json/ ./storage/data/json/
 
-# Exponer el puerto de la aplicación FastAPI
+RUN mkdir -p /app/storage/cache /app/storage/electoral/actas /app/storage/data/auditoria \
+    && chown -R appuser:appuser /app/storage
+
+USER appuser
+
 EXPOSE 8000
 
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]

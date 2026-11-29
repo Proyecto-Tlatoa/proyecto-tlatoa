@@ -1,6 +1,7 @@
 use std::env;
 use std::path::Path;
 use std::time::Instant;
+#[cfg(feature = "scraper")]
 use tlatoa_core::scraper::LuaScraperEngine;
 use tlatoa_core::TlatoaEngine;
 
@@ -32,28 +33,37 @@ fn main() {
 
     match command {
         "scrape" => {
-            if args.len() < 3 {
-                eprintln!("❌ Error: Debes especificar la ruta del script Lua.");
-                eprintln!("Ejemplo: tlatoa-cli scrape scrapers/template.lua");
-                std::process::exit(1);
-            }
-            let script_path = Path::new(&args[2]);
-            if !script_path.exists() {
-                eprintln!("❌ El archivo no existe: {}", script_path.display());
-                std::process::exit(1);
-            }
+            #[cfg(feature = "scraper")]
+            {
+                if args.len() < 3 {
+                    eprintln!("❌ Error: Debes especificar la ruta del script Lua.");
+                    eprintln!("Ejemplo: tlatoa-cli scrape scrapers/template.lua");
+                    std::process::exit(1);
+                }
+                let script_path = Path::new(&args[2]);
+                if !script_path.exists() {
+                    eprintln!("❌ El archivo no existe: {}", script_path.display());
+                    std::process::exit(1);
+                }
 
-            match LuaScraperEngine::new() {
-                Ok(engine) => {
-                    if let Err(e) = engine.run_script_file(script_path) {
-                        eprintln!("❌ Error en ejecución de script Lua: {}", e);
+                match LuaScraperEngine::new() {
+                    Ok(engine) => {
+                        if let Err(e) = engine.run_script_file(script_path) {
+                            eprintln!("❌ Error en ejecución de script Lua: {}", e);
+                            std::process::exit(1);
+                        }
+                    }
+                    Err(e) => {
+                        eprintln!("❌ No se pudo inicializar el motor de Lua: {}", e);
                         std::process::exit(1);
                     }
                 }
-                Err(e) => {
-                    eprintln!("❌ No se pudo inicializar el motor de Lua: {}", e);
-                    std::process::exit(1);
-                }
+            }
+            #[cfg(not(feature = "scraper"))]
+            {
+                let _ = &args;
+                eprintln!("⚠️ Compila tlatoa-cli con '--features scraper' para ejecutar scripts Lua.");
+                std::process::exit(1);
             }
         }
         "status" => {

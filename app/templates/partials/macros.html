@@ -1,0 +1,18 @@
+{# Macros accesibles de Proyecto Tlatoa (sin |safe innecesario ni peticiones a terceros) #}
+
+{% macro avatar_ciudadano(nombre, foto_url, size=48, css_class='rounded-circle border object-fit-cover') %}
+    {% set parts = (nombre or 'TL').split() %}
+    {% set iniciales = (parts[0][:1] ~ (parts[1][:1] if parts|length > 1 else parts[0][1:2]))|upper %}
+    {% if foto_url %}
+        <img src="{{ foto_url }}"
+             alt="Fotografía oficial de {{ nombre }}"
+             width="{{ size }}"
+             height="{{ size }}"
+             loading="lazy"
+             class="{{ css_class }}"
+             data-avatar-name="{{ nombre }}"
+             data-avatar-size="{{ size }}">
+    {% else %}
+        <span class="avatar-initials" style="width: {{ size }}px; height: {{ size }}px;" aria-hidden="true">{{ iniciales }}</span>
+    {% endif %}
+{% endmacro %}

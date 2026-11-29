@@ -33,9 +33,9 @@
         </div>
         <div class="col-lg-4 mt-4 mt-lg-0">
             <div class="p-4 bg-light rounded-4 border">
-                <h6 class="fw-bold text-dark mb-2">
-                    <i class="bi bi-folder2-open text-primary me-1"></i> Mapa Rápido del Entorno Activo
-                </h6>
+                <h2 class="h6 fw-bold text-dark mb-2">
+                    <i class="bi bi-folder2-open text-primary me-1" aria-hidden="true"></i> Mapa Rápido del Entorno Activo
+                </h2>
                 <ul class="list-unstyled small text-secondary mb-0 d-flex flex-column gap-2">
                     <li><code>app/main.py</code> &mdash; Punto de entrada FastAPI</li>
                     <li><code>app/routers/</code> &mdash; Endpoints web y API</li>
@@ -52,9 +52,9 @@
 <div class="card-civic p-4 mb-5 border shadow-sm">
     <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
         <div>
-            <h4 class="fw-bold text-dark mb-1">
-                <i class="bi bi-sliders text-primary me-2"></i>¿Cómo compilar y ejecutar según tu OS?
-            </h4>
+            <h2 class="h4 fw-bold text-dark mb-1">
+                <i class="bi bi-sliders text-primary me-2" aria-hidden="true"></i>¿Cómo compilar y ejecutar según tu OS?
+            </h2>
             <p class="text-secondary small mb-0">
                 Despliega tu sistema operativo para ver los comandos de terminal y la sublista <strong>Agentes</strong>.
             </p>
@@ -73,7 +73,7 @@
                 <div class="accordion-body">
                     <div class="d-flex justify-content-between align-items-center mb-2">
                         <span class="small fw-semibold text-secondary">Comandos de instalación, ejecución y verificación (Bash / Zsh):</span>
-                        <button class="btn btn-sm btn-outline-secondary rounded-pill py-0 px-2 btn-copy-block" data-target="cmd-linux">
+                        <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3 btn-copy-block btn-touch" data-target="cmd-linux">
                             <i class="bi bi-clipboard me-1"></i>Copiar comandos
                         </button>
                     </div>
@@ -104,7 +104,7 @@ python3 tools/audit_encoding.py</code></pre>
                                 <div class="accordion-body bg-white">
                                     <div class="d-flex justify-content-between align-items-center mb-2">
                                         <span class="small text-muted">Pega este prompt al inicio de tu conversación con Cursor, Claude, ChatGPT, Gemini o Copilot:</span>
-                                        <button class="btn btn-sm btn-primary rounded-pill py-0 px-3 btn-copy-block" data-target="prompt-linux">
+                                        <button type="button" class="btn btn-sm btn-primary rounded-pill px-3 btn-copy-block btn-touch" data-target="prompt-linux">
                                             <i class="bi bi-clipboard-check me-1"></i>Copiar Prompt
                                         </button>
                                     </div>
@@ -137,7 +137,7 @@ REGLAS OBLIGATORIAS DE RUTAS Y ENTORNOS:
                 <div class="accordion-body">
                     <div class="d-flex justify-content-between align-items-center mb-2">
                         <span class="small fw-semibold text-secondary">Comandos de instalación, ejecución y runner centralizado (PowerShell):</span>
-                        <button class="btn btn-sm btn-outline-secondary rounded-pill py-0 px-2 btn-copy-block" data-target="cmd-windows">
+                        <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3 btn-copy-block btn-touch" data-target="cmd-windows">
                             <i class="bi bi-clipboard me-1"></i>Copiar comandos
                         </button>
                     </div>
@@ -168,7 +168,7 @@ powershell -ExecutionPolicy Bypass -File .\tools\run.ps1 health</code></pre>
                                 <div class="accordion-body bg-white">
                                     <div class="d-flex justify-content-between align-items-center mb-2">
                                         <span class="small text-muted">Pega este prompt al inicio de tu conversación con Cursor, Claude, ChatGPT, Gemini o Copilot:</span>
-                                        <button class="btn btn-sm btn-primary rounded-pill py-0 px-3 btn-copy-block" data-target="prompt-windows">
+                                        <button type="button" class="btn btn-sm btn-primary rounded-pill px-3 btn-copy-block btn-touch" data-target="prompt-windows">
                                             <i class="bi bi-clipboard-check me-1"></i>Copiar Prompt
                                         </button>
                                     </div>
@@ -179,7 +179,7 @@ REGLAS OBLIGATORIAS DE RUTAS Y ENTORNOS:
 3. Los datasets JSON viven en `storage\data\json\`.
 4. Toda operación interna de consola DEBE ejecutarse con el runner centralizado:
    - `python -m py_compile app\main.py app\routers\web.py`
-   - `powershell -ExecutionPolicy Bypass -File .\tools\run.ps1 lint "src\Services\MiArchivo.php"`
+   - `powershell -ExecutionPolicy Bypass -File .\tools\run.ps1 lint "app\main.py,app\routers\web.py"`
    - `powershell -ExecutionPolicy Bypass -File .\tools\run.ps1 health`
    - `powershell -ExecutionPolicy Bypass -File .\tools\run.ps1 git:status`
 5. Mantén neutralidad estricta, archivos &lt; 400 líneas, enlaza siempre `fuente_url` oficial (.gob.mx) y nunca uses `git add .`.</code></pre>
@@ -202,7 +202,7 @@ REGLAS OBLIGATORIAS DE RUTAS Y ENTORNOS:
                 <div class="accordion-body">
                     <div class="d-flex justify-content-between align-items-center mb-2">
                         <span class="small fw-semibold text-secondary">Comandos de instalación, ejecución y verificación (Zsh):</span>
-                        <button class="btn btn-sm btn-outline-secondary rounded-pill py-0 px-2 btn-copy-block" data-target="cmd-mac">
+                        <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3 btn-copy-block btn-touch" data-target="cmd-mac">
                             <i class="bi bi-clipboard me-1"></i>Copiar comandos
                         </button>
                     </div>
@@ -233,7 +233,7 @@ python3 tools/audit_encoding.py</code></pre>
                                 <div class="accordion-body bg-white">
                                     <div class="d-flex justify-content-between align-items-center mb-2">
                                         <span class="small text-muted">Pega este prompt al inicio de tu conversación con Cursor, Claude, ChatGPT, Gemini o Copilot:</span>
-                                        <button class="btn btn-sm btn-primary rounded-pill py-0 px-3 btn-copy-block" data-target="prompt-mac">
+                                        <button type="button" class="btn btn-sm btn-primary rounded-pill px-3 btn-copy-block btn-touch" data-target="prompt-mac">
                                             <i class="bi bi-clipboard-check me-1"></i>Copiar Prompt
                                         </button>
                                     </div>
@@ -257,18 +257,8 @@ REGLAS OBLIGATORIAS DE RUTAS Y ENTORNOS:
     </div>
 </div>
 
-<script>
-document.querySelectorAll('.btn-copy-block').forEach(function(btn) {
-    btn.addEventListener('click', function() {
-        const targetId = btn.getAttribute('data-target');
-        const el = document.getElementById(targetId);
-        if (!el) return;
-        navigator.clipboard.writeText(el.innerText).then(function() {
-            const original = btn.innerHTML;
-            btn.innerHTML = '<i class="bi bi-check2 me-1"></i>¡Copiado!';
-            setTimeout(function() { btn.innerHTML = original; }, 1800);
-        });
-    });
-});
-</script>
+{% endblock %}
+
+{% block scripts %}
+<script src="/assets/js/desarrolladores.js"></script>
 {% endblock %}

@@ -1,0 +1,190 @@
+<!-- EXPEDIENTE EJECUTIVO IMPRESO (Solo visible al imprimir / PDF) -->
+<div class="d-none d-print-block print-dossier">
+    <!-- 1. Membrete Oficial -->
+    <header class="print-header">
+        <div class="print-header-brand">
+            <div class="print-brand-title">{{ app_name|upper }}</div>
+            <div class="print-brand-subtitle">{{ app_tagline }} &bull; Observatorio Ciudadano</div>
+        </div>
+        <div class="print-header-meta">
+            <span class="print-badge-official">EXPEDIENTE OFICIAL LEGISLATIVO</span>
+            <div class="print-meta-text">
+                <strong>Folio SIL:</strong> SIL-{{ politico.referencia_sil or 'S/N' }} &bull; 
+                <strong>Legislatura:</strong> {{ meta_legislatura.romano }} ({{ meta_legislatura.periodo or '' }})<br>
+                <strong>Fecha de Emisión:</strong> <span class="print-date-target"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Ficha de Identidad y Situación Jurídica -->
+    <section class="print-hero-card">
+        <div class="print-hero-photo-col">
+            {% if fotoPerfil %}
+            <img src="{{ fotoPerfil }}"
+                 alt="Fotografía oficial de {{ politico.nombre_completo }}"
+                 class="print-photo-img"
+                 referrerpolicy="no-referrer"
+                 data-avatar-name="{{ politico.nombre_completo }}"
+                 data-avatar-size="82">
+            {% else %}
+            <div class="print-photo-img d-flex align-items-center justify-content-center bg-light fw-bold">
+                {{ iniciales_politico }}
+            </div>
+            {% endif %}
+            <div class="print-camara-badge">{{ politico.camara }}</div>
+        </div>
+        <div class="print-hero-info-col">
+            <h2 class="print-pol-name">{{ politico.nombre_completo }}</h2>
+            <div class="print-badges-row">
+                <span class="print-tag-party">{{ politico.partido }}</span>
+                {% if politico.tiene_licencia %}
+                <span class="print-tag-status tag-warning">Con Licencia</span>
+                {% elif politico.tipo_cargo == 'Suplente' %}
+                <span class="print-tag-status tag-info">Suplente en Funciones</span>
+                {% else %}
+                <span class="print-tag-status tag-success">Titular Electo</span>
+                {% endif %}
+                <span class="print-tag-status">{{ meta_legislatura.romano }} Legislatura</span>
+                {% if politico.edad %}
+                <span class="print-tag-status">{{ politico.edad }} años</span>
+                {% endif %}
+            </div>
+
+            <div class="print-meta-grid">
+                <div><span class="print-label">Entidad Federativa:</span> {{ politico.entidad or 'República Mexicana' }}</div>
+                <div><span class="print-label">Principio de Elección:</span> {{ politico.principio_eleccion or 'Mayoría Relativa' }} {{ '(Distrito ' ~ politico.distrito ~ ')' if politico.distrito else '' }}</div>
+                <div><span class="print-label">Toma de Protesta:</span> {{ politico.fecha_toma_protesta or 'No especificada' }}</div>
+                <div><span class="print-label">Folio Oficial SEGOB:</span> SIL-{{ politico.referencia_sil or 'S/N' }}</div>
+                <div><span class="print-label">Máx. Grado de Estudios:</span> {{ politico.perfil_academico.grado_info.label if (politico.perfil_academico and politico.perfil_academico.grado_info) else 'No reportado / Sin registro' }}</div>
+                {% if politico.tipo_cargo == 'Suplente' and (politico.titular_politico or (politico.metadata and politico.metadata.titular_nombre)) %}
+                <div><span class="print-label">Titular Electo:</span> {{ politico.titular_politico.nombre_completo if politico.titular_politico else politico.metadata.titular_nombre }}</div>
+                {% elif politico.suplente_nombre %}
+                <div><span class="print-label">Suplente Oficial:</span> {{ politico.suplente_nombre }}</div>
+                {% endif %}
+                {% if politico.ubicacion_oficina %}
+                <div><span class="print-label">Oficina:</span> {{ politico.ubicacion_oficina }}</div>
+                {% endif %}
+                {% if politico.correo_institucional %}
+                <div><span class="print-label">Correo Institucional:</span> {{ politico.correo_institucional }}</div>
+                {% endif %}
+                {% if politico.asistencia_kpi and politico.asistencia_kpi.porcentaje is not none %}
+                <div><span class="print-label">Asistencia Nominal:</span> {{ "%.1f"|format(politico.asistencia_kpi.porcentaje) }}% ({{ politico.asistencia_kpi.asistencias or 0 }}/{{ politico.asistencia_kpi.total_sesiones or 0 }} sesiones)</div>
+                <div><span class="print-label">Cohesión de Bancada:</span> {{ "%.1f"|format(politico.disciplina_partidaria_pct) ~ '%' if politico.disciplina_partidaria_pct is not none else 'Sin datos' }}</div>
+                {% endif %}
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Comisiones Legislativas -->
+    {% if politico.comisiones %}
+    <section class="print-section">
+        <h3 class="print-section-title">Comisiones Legislativas ({{ politico.comisiones|length }})</h3>
+        <table class="print-table">
+            <thead>
+                <tr>
+                    <th style="width: 58%;">Comisión</th>
+                    <th style="width: 20%;">Cargo</th>
+                    <th style="width: 22%;">Periodo Registrado</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for com in politico.comisiones %}
+                {% set comNombre = com.comision or com.nombre or '' %}
+                {% set puesto = com.puesto or 'Integrante' %}
+                <tr>
+                    <td><strong>{{ comNombre }}</strong></td>
+                    <td>
+                        <span class="print-puesto-pill {{ 'puesto-presid' if 'PRESID' in puesto|upper else ('puesto-secret' if 'SECRET' in puesto|upper else '') }}">
+                            {{ puesto }}
+                        </span>
+                    </td>
+                    <td class="print-text-muted">{{ com.fecha_inicio or '' }} al {{ com.fecha_fin or '' }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </section>
+    {% endif %}
+
+    <!-- 4. Línea de Tiempo -->
+    {% if politico.linea_tiempo %}
+    <section class="print-section">
+        <div class="print-section-header-flex">
+            <h3 class="print-section-title" style="margin: 0; border: none; padding: 0;">Línea de Tiempo y Cargos Públicos ({{ politico.linea_tiempo|length }})</h3>
+            {% if unique_parties %}
+            <div class="print-parties-summary">
+                <span>Filiación partidista:</span>
+                {% for p_info in unique_parties %}
+                <span class="print-party-micro-pill">{{ p_info.nombre }}{{ ' (Actual)' if p_info.es_actual else '' }}</span>
+                {% endfor %}
+            </div>
+            {% endif %}
+        </div>
+
+        <div class="print-timeline-container">
+            {% for h in politico.linea_tiempo %}
+            <div class="print-timeline-row">
+                <div class="print-timeline-left">
+                    <span class="print-period-badge">{{ h.periodo }}</span>
+                    {% if h.partido %}
+                    <span class="print-party-micro-pill">{{ h.partido }}</span>
+                    {% endif %}
+                </div>
+                <div class="print-timeline-right">{{ h.experiencia }}</div>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+    {% endif %}
+
+    <!-- 5. Estudios -->
+    {% if politico.escolaridad_items %}
+    <section class="print-section">
+        <h3 class="print-section-title">Estudios y Formación Académica</h3>
+        <ul class="print-list-bullets">
+            {% for e in politico.escolaridad_items %}
+            <li>{{ e.experiencia }}</li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endif %}
+
+    <!-- 6. Iniciativas Parlamentarias -->
+    {% if politico.iniciativas and politico.iniciativas|length > 0 %}
+    <section class="print-section">
+        <h3 class="print-section-title">Iniciativas Parlamentarias Registradas ({{ politico.iniciativas|length }})</h3>
+        <table class="print-table">
+            <thead>
+                <tr>
+                    <th style="width: 14%;">Fecha</th>
+                    <th style="width: 56%;">Título del Asunto</th>
+                    <th style="width: 15%;">Estatus</th>
+                    <th style="width: 15%;">Carácter</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for ini in politico.iniciativas[:8] %}
+                <tr>
+                    <td class="print-text-muted">{{ ini.fecha or '' }}</td>
+                    <td><strong>{{ ini.titulo or '' }}</strong></td>
+                    <td><span class="print-tag-status">{{ ini.estatus or 'En Comisiones' }}</span></td>
+                    <td>{{ 'Autor Principal' if ini.es_autor_principal else 'Co-promovente' }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </section>
+    {% endif %}
+
+    <!-- 7. Footer de certificación -->
+    <footer class="print-footer">
+        <div class="print-footer-grid">
+            <div>
+                <strong>Trazabilidad y Fuentes Primarias:</strong> Sistema de Información Legislativa (SIL SEGOB), Diario Oficial de la Federación, Gaceta Parlamentaria e Instituto Nacional Electoral (INE).
+            </div>
+            <div class="text-end">
+                Documento público emitido por <strong>Proyecto Tlatoa</strong> para fines de transparencia y fiscalización ciudadana. Prohibido su uso con fines partidistas o electorales.
+            </div>
+        </div>
+    </footer>
+</div>

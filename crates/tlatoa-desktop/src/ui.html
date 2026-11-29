@@ -281,20 +281,22 @@
     <nav class="navbar-desktop">
         <a href="index.html" class="brand-container">
             <span class="mascot-icon">
-                <img src="assets/img/tecolote.svg" alt="Tecolote" style="width:34px;height:34px;image-rendering:pixelated;" onerror="this.outerHTML='<span>🦉</span>'">
+                <img src="assets/img/tecolote.svg" alt="Tecolote" style="width:34px;height:34px;image-rendering:pixelated;">
             </span>
             <div>
-                <strong style="font-size:1.15rem;display:block;line-height:1.2;">Proyecto Tlatoa</strong>
-                <span style="color:var(--text-muted);font-size:0.8rem;">La voz del pueblo</span>
+                <strong style="font-size:1.15rem;display:block;line-height:1.2;">Proyecto Tlatoa <span style="font-size:0.7rem;background:#FEF3C7;color:#92400E;padding:2px 7px;border-radius:10px;border:1px solid #FDE68A;">Alpha</span></strong>
+                <span style="color:var(--text-muted);font-size:0.8rem;">Cliente de Escritorio Offline</span>
             </div>
         </a>
+        <span id="statusBadge" class="badge-status">Iniciando...</span>
     </nav>
 
     <div class="container-main">
 
         <div class="search-wrapper">
-            <span class="search-icon">🔍</span>
-            <input type="text" id="searchInput" class="search-box" placeholder="Busca por nombre, estado, municipio, cargo o partido (ej. Claudia, Noroña, Puebla, Jalisco, Morena, PAN)..." autofocus autocomplete="off">
+            <label for="searchInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Buscar representante por nombre, estado o partido</label>
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input type="text" id="searchInput" class="search-box" placeholder="Busca por nombre, estado, municipio, cargo o partido..." autocomplete="off">
         </div>
 
         <div class="pill-bar" id="filterContainer">
@@ -308,6 +310,7 @@
 
         <div class="stats-bar">
             <span id="resultCount">Iniciando catálogo local...</span>
+            <span id="latencyStat"></span>
             <span id="dbCountStat">Motor: <strong>Rust Native / Client Offline</strong></span>
         </div>
 
@@ -315,11 +318,11 @@
     </div>
 
     <!-- Modal de Expediente -->
-    <div class="modal-backdrop-custom" id="detailModal" onclick="if(event.target===this)closeModal()">
+    <div class="modal-backdrop-custom" id="detailModal">
         <div class="modal-card">
             <div class="modal-header-custom">
                 <strong style="font-size:1.1rem;" id="modalPolName">Expediente Público</strong>
-                <button class="btn-close-custom" onclick="closeModal()" aria-label="Cerrar">✕</button>
+                <button type="button" class="btn-close-custom" id="btnCloseModal" aria-label="Cerrar">✕</button>
             </div>
             <div style="padding:20px 22px;" id="modalPolBody"></div>
         </div>
@@ -346,30 +349,51 @@
         let lastQuery = '';
         let isNativeServerOnline = false;
 
+        const HEX_RE = /^#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/;
+
+        function safeColor(c) {
+            return HEX_RE.test(String(c || '').trim()) ? String(c).trim() : '#59616B';
+        }
+
+        function safeUrl(u) {
+            const val = String(u || '').trim();
+            if (val.startsWith('/') || /^https?:\/\//i.test(val)) return val;
+            return 'https://sil.gobernacion.gob.mx';
+        }
+
         function closeModal() { detailModal.classList.remove('open'); }
         document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+        document.getElementById('btnCloseModal')?.addEventListener('click', closeModal);
+        detailModal?.addEventListener('click', (e) => { if (e.target === detailModal) closeModal(); });
 
-        // Detectar si el binario nativo ./tlatoa-desktop está corriendo en http://127.0.0.1:8080
+        // Detectar si el binario nativo ./tlatoa-desktop está corriendo con base SQLite completa
         async function checkNativeServer() {
             try {
                 const res = await fetch('/api/status', { signal: AbortSignal.timeout(600) });
                 if (res.ok) {
                     const st = await res.json();
-                    isNativeServerOnline = true;
+                    if (st.ok && !st.fallback_mode) {
+                        isNativeServerOnline = true;
+                        if (statusBadge) {
+                            statusBadge.textContent = `Motor Rust Alpha • ${Number(st.total_records || 0).toLocaleString()} registros`;
+                            statusBadge.style.background = '#EFF6FF';
+                            statusBadge.style.color = '#1D4ED8';
+                            statusBadge.style.borderColor = '#BFDBFE';
+                        }
+                        if (dbCountStat) {
+                            dbCountStat.innerHTML = `Base Completa: <strong>${Number(st.total_records || 0).toLocaleString()} registros FTS5</strong>`;
+                        }
+                        return;
+                    }
                     if (statusBadge) {
-                        statusBadge.innerHTML = '⚡ Motor Rust Activo &bull; 16,100 Registros';
-                        statusBadge.style.background = '#EFF6FF';
-                        statusBadge.style.color = '#1D4ED8';
-                        statusBadge.style.borderColor = '#BFDBFE';
+                        statusBadge.textContent = 'Modo Diagnóstico (Muestra)';
+                        statusBadge.style.background = '#FEF3C7';
+                        statusBadge.style.color = '#92400E';
+                        statusBadge.style.borderColor = '#FDE68A';
                     }
-                    if (dbCountStat) {
-                        dbCountStat.innerHTML = `Base Completa: <strong>${st.total_records.toLocaleString()} registros FTS5</strong>`;
-                    }
-                    return;
                 }
             } catch (_) {}
 
-            // Modo archivo local (file://)
             isNativeServerOnline = false;
         }
 
@@ -446,12 +470,14 @@
             }
 
             resultsGrid.innerHTML = items.map(p => {
-                const color = p.partido_color || '#6C757D';
-                const fotoHtml = p.foto_url 
-                    ? `<img src="${encodeURI(p.foto_url)}" style="width:40px;height:40px;border-radius:50%;object-fit:cover;margin-right:12px;flex-shrink:0;background:#E5E7EB;" onerror="this.style.display='none'">` 
+                const color = safeColor(p.partido_color);
+                const rawFoto = String(p.foto_url || '').trim();
+                const validFoto = (rawFoto.startsWith('/photos/') || /^https?:\/\//i.test(rawFoto)) ? rawFoto : '';
+                const fotoHtml = validFoto
+                    ? `<img src="${escapeHtml(validFoto)}" alt="" referrerpolicy="no-referrer" style="width:40px;height:40px;border-radius:50%;object-fit:cover;margin-right:12px;flex-shrink:0;background:#E5E7EB;">`
                     : '';
                 return `
-                <div class="card-pol" onclick="openDetails('${escapeHtml(p.slug)}')">
+                <div class="card-pol" tabindex="0" role="button" data-slug="${escapeHtml(p.slug)}">
                     <div>
                         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
                             <span class="badge-party" style="background-color:${color}18;color:${color};">${escapeHtml(p.partido)}</span>
@@ -469,6 +495,19 @@
             }).join('');
         }
 
+        resultsGrid?.addEventListener('click', (e) => {
+            const card = e.target.closest('.card-pol[data-slug]');
+            if (card) openDetails(card.getAttribute('data-slug'));
+        });
+        resultsGrid?.addEventListener('keydown', (e) => {
+            if (e.key !== 'Enter' && e.key !== ' ') return;
+            const card = e.target.closest('.card-pol[data-slug]');
+            if (card) {
+                e.preventDefault();
+                openDetails(card.getAttribute('data-slug'));
+            }
+        });
+
         async function openDetails(slug) {
             const fallbackItem = SAMPLE_DATA.find(p => p.slug === slug);
             let detailData = null;
@@ -476,7 +515,7 @@
             if (isNativeServerOnline) {
                 try {
                     const res = await fetch(`/api/politico?slug=${encodeURIComponent(slug)}`);
-                    detailData = await res.json();
+                    if (res.ok) detailData = await res.json();
                 } catch (_) {}
             }
 
@@ -484,11 +523,11 @@
             if (!p) return;
 
             document.getElementById('modalPolName').innerText = p.nombre_completo || p.nombre || 'Expediente Público';
-            const fuente = (p.metadata && p.metadata.fuente_url) || p.fuente_url || 'https://sil.gobernacion.gob.mx';
+            const fuente = safeUrl((p.metadata && p.metadata.fuente_url) || p.fuente_url);
             
             document.getElementById('modalPolBody').innerHTML = `
                 <div style="margin-bottom:14px;">
-                    <span class="badge-party" style="background:#EFF6FF;color:#2563EB;margin-bottom:6px;">${escapeHtml(p.partido || 'Sin Partido')}</span>
+                    <span class="badge-party" style="background:#EFF6FF;color:#2563EB;margin-bottom:6px;">${escapeHtml(p.partido || 'Sin datos')}</span>
                     <div style="font-weight:700;font-size:1.1rem;">${escapeHtml(p.cargo || p.cargo_oficial || 'Servidor Público')}</div>
                     <div style="color:var(--text-muted);font-size:0.88rem;">Entidad: ${escapeHtml(p.entidad || 'México')}</div>
                 </div>

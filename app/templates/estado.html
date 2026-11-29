@@ -1,4 +1,5 @@
 {% extends "layout/base.html" %}
+{% from "partials/macros.html" import avatar_ciudadano %}
 
 {% block content %}
 <!-- Breadcrumbs -->
@@ -17,7 +18,7 @@
             <div class="d-flex align-items-center gap-2 mb-2 flex-wrap">
                 <span class="badge bg-primary rounded-pill px-3 py-1">{{ estado.abbr or 'MEX' }}</span>
                 <span class="badge bg-light text-secondary border">{{ meta_legislatura.romano }} Legislatura</span>
-                <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-2 py-0" style="font-size: 0.72rem;" data-bs-toggle="modal" data-bs-target="#modalLegislaturas">
+                <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3 btn-touch" data-bs-toggle="modal" data-bs-target="#modalLegislaturas">
                     <i class="bi bi-clock-history me-1"></i>Cambiar legislatura
                 </button>
             </div>
@@ -42,7 +43,7 @@
                 {% for pNombre, pCount in estado.conteo_partidos.items() %}
                 {% set pct = ((pCount / estado.total_representantes) * 100) | round(1) %}
                 {% set color = party_color_func(pNombre) %}
-                <div class="progress-bar" role="progressbar" style="width: {{ pct }}%; background-color: {{ color }};" title="{{ pNombre }}: {{ pCount }} ({{ pct }}%)"></div>
+                <div class="progress-bar" role="progressbar" style="width: {{ pct }}%; background-color: {{ color }};" title="{{ pNombre }}: {{ pCount }} ({{ pct }}%)" aria-label="{{ pNombre }}: {{ pct }}%" aria-valuenow="{{ pct }}" aria-valuemin="0" aria-valuemax="100"></div>
                 {% endfor %}
             </div>
             <div class="d-flex flex-wrap gap-3 small text-muted mb-2">
@@ -165,14 +166,7 @@
                     {% set pRefSil = p.referencia_sil|string if p.referencia_sil else "" %}
                     {% set pFotoOficial = p.foto_oficial_url or "" %}
                     {% set pFoto = p.foto_url or (('/photos/' ~ pRefSil ~ '.jpg') if (p.tiene_foto_local and pRefSil) else (pFotoOficial or "")) %}
-                    {% set pFallback = 'https://ui-avatars.com/api/?name=' ~ (p.nombre_completo|urlencode) ~ '&background=F1F5F9&color=475569&size=150' %}
-                    {% if pFoto %}
-                    <img src="{{ pFoto }}" alt="{{ p.nombre_completo }}" class="avatar-img" loading="lazy" referrerpolicy="no-referrer" onerror="if (this.dataset.triedFallback !== '1' && '{{ pFotoOficial }}' && this.src.indexOf('{{ pFotoOficial }}') === -1) { this.dataset.triedFallback = '1'; this.src = '{{ pFotoOficial }}'; } else { this.onerror=null; this.src='{{ pFallback }}'; }">
-                    {% else %}
-                    <div class="avatar-img d-inline-flex align-items-center justify-content-center bg-light text-secondary fs-4">
-                        <i class="bi bi-person"></i>
-                    </div>
-                    {% endif %}
+                    {{ avatar_ciudadano(p.nombre_completo, pFoto, 76, 'avatar-img') }}
                 </div>
 
                 <h2 class="h6 fw-bold mb-1 text-dark name-clamp" title="{{ p.nombre_completo }}">
@@ -283,73 +277,6 @@
     </div>
 </div>
 
-<style>
-.card-apple {
-    background: #FFFFFF;
-    border-radius: 20px;
-    border: 1px solid rgba(0, 0, 0, 0.05);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-    min-height: 290px;
-}
-.card-apple:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-}
-.avatar-img {
-    width: 76px;
-    height: 76px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 3px solid #FFFFFF;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-}
-.name-clamp {
-    font-size: 0.92rem;
-    line-height: 1.25;
-    min-height: 2.3rem;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-}
-.chip-neutral {
-    background: #F2F2F7;
-    color: #1C1C1E;
-    font-size: 0.72rem;
-    font-weight: 600;
-    padding: 3px 8px;
-    border-radius: 8px;
-}
-.chip-titular {
-    background: #E8F5E9;
-    color: #2E7D32;
-    font-size: 0.70rem;
-    font-weight: 600;
-    padding: 2px 7px;
-    border-radius: 6px;
-}
-.chip-suplente {
-    background: #FFF3E0;
-    color: #E65100;
-    font-size: 0.70rem;
-    font-weight: 600;
-    padding: 2px 7px;
-    border-radius: 6px;
-}
-.chip-age {
-    background: #F3E8FF;
-    color: #6B21A8;
-    font-size: 0.70rem;
-    font-weight: 600;
-    padding: 2px 7px;
-    border-radius: 6px;
-}
-.shadow-2xs {
-    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
-}
-</style>
-
 <!-- Modal Cambiar Legislatura para la Entidad -->
 <div class="modal fade" id="modalLegislaturas" tabindex="-1" aria-labelledby="modalLegislaturasLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
@@ -359,9 +286,9 @@
                     <span class="badge bg-primary-subtle text-primary border border-primary-subtle px-2 py-1 small mb-1">
                         Archivo Histórico
                     </span>
-                    <h5 class="modal-title fw-bold text-dark" id="modalLegislaturasLabel">
+                    <h2 class="h5 modal-title fw-bold text-dark" id="modalLegislaturasLabel">
                         Consultar {{ estado.nombre }} por Periodo
-                    </h5>
+                    </h2>
                 </div>
                 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
             </div>

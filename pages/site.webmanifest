@@ -1,0 +1,26 @@
+{
+  "name": "Proyecto Tlatoa — Observatorio Cívico",
+  "short_name": "Tlatoa",
+  "description": "Buscador ciudadano offline-first de representantes públicos en México con fuentes oficiales.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2F2F7",
+  "theme_color": "#005FCC",
+  "lang": "es",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

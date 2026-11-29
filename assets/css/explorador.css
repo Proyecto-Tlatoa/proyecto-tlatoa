@@ -1,0 +1,79 @@
+/* Estilos específicos del Explorador de Datos (/explorador) */
+.kpi-chip {
+    background: var(--ios-surface);
+    border-radius: 14px;
+    padding: 10px 16px;
+    border: 1px solid var(--ios-separator);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+.kpi-chip .value {
+    font-size: 1.25rem;
+    font-weight: 800;
+    line-height: 1.1;
+}
+.kpi-chip .label {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--ios-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+.filter-badge-btn {
+    font-size: 0.78rem;
+    padding: 8px 14px;
+    min-height: 44px;
+    border-radius: 999px;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+}
+.table-explorador th {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--ios-secondary);
+    background: var(--ios-bg);
+    border-top: none;
+    white-space: nowrap;
+    padding: 12px 14px;
+}
+.table-explorador td {
+    font-size: 0.84rem;
+    padding: 12px 14px;
+    vertical-align: middle;
+}
+.col-toggle-panel {
+    max-height: 380px;
+    overflow-y: auto;
+}
+.col-hidden {
+    display: none !important;
+}
+.avatar-sm {
+    width: 36px;
+    height: 36px;
+    object-fit: cover;
+    border-radius: 50%;
+    background-color: var(--ios-bg);
+    overflow: hidden;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.party-tag-sm {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 8px;
+    line-height: 1.2;
+}
+.transition-chain {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+}

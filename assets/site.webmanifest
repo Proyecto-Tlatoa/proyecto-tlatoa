@@ -1,11 +1,11 @@
 {
   "name": "Proyecto Tlatoa",
   "short_name": "Tlatoa",
-  "description": "Observatorio ciudadano del Congreso Mexicano — Datos oficiales de legisladores, comisiones y municipios.",
+  "description": "Observatorio ciudadano de México — Datos oficiales de legisladores, comisiones, gobernadores y municipios.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#F2F2F7",
-  "theme_color": "#007AFF",
+  "theme_color": "#005FCC",
   "lang": "es",
   "dir": "ltr",
   "orientation": "portrait-primary",
@@ -14,34 +14,34 @@
       "src": "/assets/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "maskable any"
+      "purpose": "any maskable"
     },
     {
       "src": "/assets/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "maskable any"
+      "purpose": "any maskable"
     }
   ],
   "categories": ["government", "news", "politics"],
   "screenshots": [
     {
-      "src": "/assets/og-cover.png",
+      "src": "/assets/banner.png",
       "sizes": "1200x630",
       "type": "image/png",
-      "label": "Mapa político interactivo de México"
+      "label": "Observatorio Ciudadano Proyecto Tlatoa"
     }
   ],
   "shortcuts": [
     {
       "name": "Directorio de Políticos",
       "url": "/politicos",
-      "description": "Búscador de legisladores y representantes"
+      "description": "Buscador de legisladores y representantes"
     },
     {
-      "name": "Alcaldes y Municipios",
-      "url": "/alcaldes",
-      "description": "Directorio nacional de presidentes municipales"
+      "name": "Explorador de Datos",
+      "url": "/explorador",
+      "description": "Constructor de reportes ciudadanos y exportación CSV"
     },
     {
       "name": "Comisiones",

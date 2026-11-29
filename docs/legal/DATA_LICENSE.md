@@ -1,23 +1,17 @@
-# Licencia de los datos
+# Licencia de Datos Abiertos
 
-Los datasets generados por Proyecto Tlatoa (`storage/data/`) se publican bajo
-**Creative Commons Atribución 4.0 Internacional (CC BY 4.0)**:
+Los datasets compilados en [`storage/data/`](../../storage/data/) se publican bajo **Creative Commons Atribución 4.0 Internacional (CC BY 4.0)**:
 https://creativecommons.org/licenses/by/4.0/deed.es
 
-Puedes copiarlos, redistribuirlos y adaptarlos para cualquier fin, incluso comercial, **siempre que cites**:
+Puedes copiarlos, redistribuirlos y adaptarlos para cualquier fin, incluso comercial, **siempre que incluyas la atribución correspondiente**:
 
-> Fuente: Proyecto Tlatoa (https://github.com/Proyecto-Tlatoa/proyecto-tlatoa), con datos de [fuente oficial original].
+> Fuente: Proyecto Tlatoa (`https://github.com/Proyecto-Tlatoa/proyecto-tlatoa`), con base en registros públicos oficiales de [institución emisora].
 
-## Notas
-- Los datos originales provienen de portales públicos del Estado mexicano (SIL-SEGOB, Cámara de Diputados, Senado, etc.). Cada registro conserva su `fuente_url`.
-- Las fotografías oficiales pertenecen a sus respectivas instituciones; se reproducen con fines informativos citando la fuente.
-- Los datos se ofrecen "tal cual", sin garantía. Ante discrepancias, prevalece la fuente oficial. Reporta errores mediante un Issue.
-
+## Alcance y responsabilidades
+- Los datos originales provienen de portales públicos oficiales del Estado mexicano (SIL-SEGOB, Cámara de Diputados, Senado, INE, DOF y congresos estatales). Cada registro conserva su `fuente_url`.
+- Las fotografías oficiales pertenecen a sus respectivas instituciones públicas y se reproducen exclusivamente con fines informativos y de fiscalización ciudadana.
+- Los datasets se ofrecen "tal cual", sin garantía. Ante discrepancias, prevalece siempre la fuente oficial vigente. Para reportar errores utiliza un Issue en GitHub o el reporte web.
 
 ---
 
-## 🗺️ Navegación y Conexiones (Obsidian Graph)
-
-* [[README|Índice Principal de Proyecto Tlatoa]]
-* [[FUENTES|Catálogo de Fuentes Primarias Gubernamentales]]
-* [[DATA_SCHEMA|Contratos de Datos y Esquemas JSON]]
+**Documentos relacionados:** [`README.md`](../../README.md) · [`FUENTES.md`](../FUENTES.md) · [`DATA_SCHEMA.md`](../DATA_SCHEMA.md)

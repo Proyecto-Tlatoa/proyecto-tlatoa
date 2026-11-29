@@ -1,0 +1,227 @@
+{% from "partials/macros.html" import avatar_ciudadano %}
+<!-- Tabla Principal del Reporte (Explorador Multidimensional) -->
+<div class="card-civic overflow-hidden mb-4 shadow-sm">
+    <div class="table-responsive">
+        <table class="table table-hover align-middle mb-0 table-explorador" id="tablaExplorador">
+            <thead>
+                <tr>
+                    <th class="col-foto text-center" style="width: 48px;">Foto</th>
+                    <th class="col-nombre sticky-col-mobile">Político / Funcionario</th>
+                    <th class="col-nivel">Nivel</th>
+                    <th class="col-cargo">Cargo Oficial</th>
+                    <th class="col-entidad">Entidad</th>
+                    <th class="col-municipio">Municipio / Distrito</th>
+                    <th class="col-partido">Partido Actual</th>
+                    <th class="col-transicion">Transición Partidista</th>
+                    <th class="col-principio">Principio</th>
+                    <th class="col-licencia">Estatus / Suplente</th>
+                    <th class="col-reeleccion">Reelección</th>
+                    <th class="col-asistencia text-center">Asistencia</th>
+                    <th class="col-iniciativas text-center">Iniciativas</th>
+                    <th class="col-estudios col-hidden">Grado Académico</th>
+                    <th class="col-comisiones col-hidden">Comisiones</th>
+                    <th class="col-periodo col-hidden">Periodo</th>
+                </tr>
+            </thead>
+            <tbody id="tablaBody">
+                {% for it in items %}
+                <tr>
+                    <!-- Foto -->
+                    <td class="col-foto text-center">
+                        {{ avatar_ciudadano(it.nombre, it.foto_url, 36, 'avatar-sm border') }}
+                    </td>
+
+                    <!-- Nombre -->
+                    <td class="col-nombre sticky-col-mobile">
+                        <a href="{{ it.url }}" class="fw-bold text-dark text-decoration-none d-block lh-sm hover-primary">
+                            {{ it.nombre }}
+                        </a>
+                    </td>
+
+                    <!-- Nivel -->
+                    <td class="col-nivel">
+                        {% if it.nivel == 'Federal' %}
+                        <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill">Federal</span>
+                        {% elif it.nivel == 'Estatal' %}
+                        <span class="badge bg-info-subtle text-info-emphasis border border-info-subtle rounded-pill">Estatal</span>
+                        {% else %}
+                        <span class="badge bg-warning-subtle text-warning-emphasis border border-warning-subtle rounded-pill">Municipal</span>
+                        {% endif %}
+                    </td>
+
+                    <!-- Cargo -->
+                    <td class="col-cargo">
+                        <span class="fw-semibold text-secondary">{{ it.cargo }}</span>
+                    </td>
+
+                    <!-- Entidad -->
+                    <td class="col-entidad">
+                        <a href="/estados/{{ it.entidad_slug }}" class="text-decoration-none text-dark hover-primary">
+                            {{ it.entidad }}
+                        </a>
+                    </td>
+
+                    <!-- Municipio / Distrito -->
+                    <td class="col-municipio">
+                        <span class="text-muted small">{{ it.municipio or 'Representación Estatal' }}</span>
+                    </td>
+
+                    <!-- Partido Actual -->
+                    <td class="col-partido">
+                        <span class="party-tag-sm border" style="background-color: {{ it.partido_actual_color }}14; color: {{ it.partido_actual_color }}; border-color: {{ it.partido_actual_color }}40 !important;">
+                            {{ it.partido_actual }}
+                        </span>
+                    </td>
+
+                    <!-- Transición Partidista -->
+                    <td class="col-transicion">
+                        {% if it.tiene_transicion %}
+                        <div class="transition-chain">
+                            {% for b in it.transicion_badges %}
+                            <span class="party-tag-sm border" style="background-color: {{ b.color }}14; color: {{ b.color }}; border-color: {{ b.color }}40 !important;">
+                                {{ b.nombre }}
+                            </span>
+                            {% if not loop.last %}<i class="bi bi-arrow-right text-muted" style="font-size: 0.65rem;" aria-hidden="true"></i>{% endif %}
+                            {% endfor %}
+                        </div>
+                        <div class="small text-danger fw-semibold" style="font-size: 0.72rem;">
+                            <i class="bi bi-arrow-left-right me-1" aria-hidden="true"></i>{{ it.transicion_lista|length }} partidos
+                        </div>
+                        {% else %}
+                        <span class="text-muted small">
+                            <i class="bi bi-shield-check text-success me-1" aria-hidden="true"></i>{{ it.partido_actual }} (Fiel)
+                        </span>
+                        {% endif %}
+                    </td>
+
+                    <!-- Principio de Elección -->
+                    <td class="col-principio">
+                        {% if it.principio_tipo == 'mayoria' %}
+                        <span class="badge bg-success-subtle text-success border border-success-subtle rounded-pill" style="font-size: 0.72rem;">
+                            <i class="bi bi-check-circle me-1" aria-hidden="true"></i>Mayoría Relativa
+                        </span>
+                        {% elif it.principio_tipo == 'plurinominal' %}
+                        <span class="badge bg-info-subtle text-info-emphasis border border-info-subtle rounded-pill" style="font-size: 0.72rem;">
+                            <i class="bi bi-card-list me-1" aria-hidden="true"></i>Plurinominal
+                        </span>
+                        {% elif it.principio_tipo == 'primera_minoria' %}
+                        <span class="badge bg-secondary-subtle text-dark border border-secondary-subtle rounded-pill" style="font-size: 0.72rem;">
+                            Primera Minoría
+                        </span>
+                        {% else %}
+                        <span class="badge bg-light text-secondary border rounded-pill" style="font-size: 0.72rem;">
+                            {{ it.principio_eleccion }}
+                        </span>
+                        {% endif %}
+                    </td>
+
+                    <!-- Licencia / Suplente -->
+                    <td class="col-licencia">
+                        <span class="badge {{ it.licencia_badge }} rounded-pill mb-1 d-inline-block" style="font-size: 0.72rem;">
+                            {{ it.estatus_licencia }}
+                        </span>
+                        {% if it.tiene_licencia and it.suplente_nombre %}
+                        <div class="small" style="font-size: 0.72rem;">
+                            <span class="text-muted">Suplente:</span>
+                            {% if it.suplente_slug %}
+                            <a href="/politicos/{{ it.suplente_slug }}" class="fw-semibold text-primary text-decoration-none">
+                                {{ it.suplente_nombre }} ↗
+                            </a>
+                            {% else %}
+                            <span class="fw-semibold">{{ it.suplente_nombre }}</span>
+                            {% endif %}
+                        </div>
+                        {% elif it.es_suplente and it.titular_nombre %}
+                        <div class="small" style="font-size: 0.72rem;">
+                            <span class="text-muted">Cubre a:</span>
+                            {% if it.titular_slug %}
+                            <a href="/politicos/{{ it.titular_slug }}" class="fw-semibold text-primary text-decoration-none">
+                                {{ it.titular_nombre }} ↗
+                            </a>
+                            {% else %}
+                            <span class="fw-semibold">{{ it.titular_nombre }}</span>
+                            {% endif %}
+                        </div>
+                        {% endif %}
+                    </td>
+
+                    <!-- Reelección -->
+                    <td class="col-reeleccion">
+                        {% if it.es_reelecto %}
+                        <span class="badge bg-dark text-white rounded-pill" style="font-size: 0.72rem;">
+                            <i class="bi bi-arrow-repeat me-1" aria-hidden="true"></i>{{ it.reeleccion_texto }}
+                        </span>
+                        {% else %}
+                        <span class="text-muted small">Primer Periodo</span>
+                        {% endif %}
+                    </td>
+
+                    <!-- Asistencia -->
+                    <td class="col-asistencia text-center">
+                        {% if it.asistencia_pct is not none %}
+                        <a href="{{ it.url }}#asistencia" class="text-decoration-none">
+                            {% if it.asistencia_semaforo == 'verde' %}
+                            <span class="badge bg-success text-white rounded-pill px-2" style="font-size: 0.75rem;">
+                                {{ it.asistencia_pct_fmt }}
+                            </span>
+                            {% elif it.asistencia_semaforo == 'amarillo' %}
+                            <span class="badge bg-warning text-dark rounded-pill px-2" style="font-size: 0.75rem;">
+                                {{ it.asistencia_pct_fmt }}
+                            </span>
+                            {% else %}
+                            <span class="badge bg-danger text-white rounded-pill px-2" style="font-size: 0.75rem;">
+                                {{ it.asistencia_pct_fmt }}
+                            </span>
+                            {% endif %}
+                            <div class="text-muted" style="font-size: 0.7rem;">{{ it.asistencia_sesiones }}</div>
+                        </a>
+                        {% else %}
+                        <span class="text-muted small">-</span>
+                        {% endif %}
+                    </td>
+
+                    <!-- Iniciativas -->
+                    <td class="col-iniciativas text-center">
+                        {% if it.iniciativas_total > 0 %}
+                        <a href="{{ it.url }}#iniciativas" class="badge bg-light text-primary border rounded-pill px-2 text-decoration-none fw-bold" style="font-size: 0.75rem;">
+                            {{ it.iniciativas_total }} ↗
+                        </a>
+                        {% else %}
+                        <span class="text-muted small">0</span>
+                        {% endif %}
+                    </td>
+
+                    <!-- Grado Académico -->
+                    <td class="col-estudios col-hidden">
+                        <div class="fw-semibold">{{ it.grado_academico }}</div>
+                        <small class="text-muted">{{ it.disciplina }}</small>
+                    </td>
+
+                    <!-- Comisiones -->
+                    <td class="col-comisiones col-hidden">
+                        {% if it.preside_comision %}
+                        <span class="badge bg-warning-subtle text-dark border border-warning-subtle rounded-pill">
+                            Preside: {{ it.presidencias_str }}
+                        </span>
+                        {% else %}
+                        <span class="text-muted small">{{ it.comisiones_total }} comisiones</span>
+                        {% endif %}
+                    </td>
+
+                    <!-- Periodo -->
+                    <td class="col-periodo col-hidden">
+                        <span class="badge bg-light text-secondary border">{{ it.periodo }}</span>
+                    </td>
+                </tr>
+                {% else %}
+                <tr>
+                    <td colspan="16" class="text-center py-5 text-muted">
+                        <i class="bi bi-search display-6 d-block mb-2 text-secondary" aria-hidden="true"></i>
+                        No se encontraron figuras públicas con los filtros seleccionados.
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>

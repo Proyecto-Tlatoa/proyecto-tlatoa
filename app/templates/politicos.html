@@ -1,37 +1,33 @@
 {% extends "layout/base.html" %}
 
 {% block content %}
-<!-- Breadcrumbs -->
-<nav aria-label="breadcrumb" class="breadcrumb-ios">
+<nav aria-label="Ruta de navegación" class="breadcrumb-ios">
     <ol class="breadcrumb mb-3">
         <li class="breadcrumb-item"><a href="/">Inicio</a></li>
         <li class="breadcrumb-item active" aria-current="page">Directorio de Políticos</li>
     </ol>
 </nav>
 
-<!-- Hero del Directorio -->
 <div class="card-civic p-4 p-md-5 mb-4 position-relative overflow-hidden">
     <div class="row align-items-center">
         <div class="col-lg-8">
             <div class="d-flex align-items-center gap-2 mb-2 flex-wrap">
                 <span class="badge bg-primary rounded-pill">Directorio Ciudadano</span>
                 <span class="badge bg-light text-secondary border">
-                    <i class="bi bi-person-badge me-1"></i>{{ total_politicos }} Registros Auditados
+                    <i class="bi bi-person-badge me-1" aria-hidden="true"></i>{{ "{:,}".format(total_politicos) }} Registros Auditados
                 </span>
                 <span class="badge bg-success-subtle text-success border border-success-subtle rounded-pill">
-                    <i class="bi bi-shield-check me-1"></i>Fuentes Oficiales
+                    <i class="bi bi-shield-check me-1" aria-hidden="true"></i>Fuentes Oficiales
                 </span>
             </div>
-            <h1 class="display-6 fw-bold text-dark mb-2">
-                Directorio de Políticos y Representantes
-            </h1>
+            <h1 class="display-6 fw-bold text-dark mb-2">Directorio de Políticos y Representantes</h1>
             <p class="text-secondary mb-0">
-                Consulta el expediente público, cargos actuales y trayectoria acumulada de legisladores, gobernadores y ediles de la República Mexicana.
+                Consulta el expediente público, cargos actuales y trayectoria acumulada de legisladores, gobernadores y ediles de México.
             </p>
         </div>
         <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
             <div class="d-inline-flex flex-column align-items-lg-end gap-1 p-3 bg-light rounded-4 border">
-                <span class="text-muted small">Cargos históricos rastreados:</span>
+                <span class="text-muted small">Cargos rastreados:</span>
                 <div class="d-flex flex-wrap gap-1 justify-content-lg-end">
                     <span class="badge bg-info-subtle text-info-emphasis border border-info-subtle">Senadores</span>
                     <span class="badge bg-primary-subtle text-primary border border-primary-subtle">Dip. Federales</span>
@@ -44,145 +40,145 @@
     </div>
 </div>
 
-<!-- Barra de Búsqueda y Filtros Reactivos -->
 <div class="card-civic p-3 p-md-4 mb-4 bg-white shadow-sm border">
     <div class="row g-2 align-items-center">
-        <!-- Buscador de Texto Libre -->
         <div class="col-12 col-md-4">
+            <label for="filtroTexto" class="visually-hidden">Buscar por nombre, municipio o palabra clave</label>
             <div class="input-group">
                 <span class="input-group-text bg-light border-end-0 text-muted rounded-start-pill ps-3">
-                    <i class="bi bi-search"></i>
+                    <i class="bi bi-search" aria-hidden="true"></i>
                 </span>
-                <input type="text" id="filtroTexto" class="form-control bg-light border-start-0 rounded-end-pill py-2 shadow-none" placeholder="Buscar por nombre o apodo..." autocomplete="off">
+                <input type="text" id="filtroTexto" value="{{ filtros_iniciales.q if filtros_iniciales else '' }}" class="form-control bg-light border-start-0 rounded-end-pill py-2" placeholder="Buscar por nombre, municipio o estado..." autocomplete="off">
             </div>
         </div>
 
-        <!-- Filtro por Legislatura -->
         <div class="col-6 col-md-2">
-            <select id="filtroLegislatura" class="form-select bg-light rounded-pill py-2 shadow-none text-secondary">
+            <label for="filtroLegislatura" class="visually-hidden">Filtrar por Legislatura</label>
+            <select id="filtroLegislatura" class="form-select bg-light rounded-pill py-2 text-secondary">
                 <option value="todas">Todas las Legislaturas</option>
                 {% for numL, infoL in catalog_legislaturas.items() %}
                     <option value="{{ numL }}" {% if selected_leg == numL|string %}selected{% endif %}>
-                        {{ infoL.romano }} ({{ infoL.periodo }}) {% if numL == 66 %}• Actual{% endif %}
+                        {{ infoL.romano }} ({{ infoL.periodo }}){% if numL == 66 %} • Actual{% endif %}
                     </option>
                 {% endfor %}
             </select>
         </div>
 
-        <!-- Filtro por Cargo / Trayectoria Acumulada -->
         <div class="col-6 col-md-2">
-            <select id="filtroCargo" class="form-select bg-light rounded-pill py-2 shadow-none text-secondary">
-                <option value="todos">Todos los Cargos</option>
-                <option value="senador">🏛️ Senadores</option>
-                <option value="diputado_federal">🏛️ Diputados Federales</option>
-                <option value="diputado_local" {% if selected_leg != 'todas' %}disabled class="text-muted"{% endif %}>🏛️ Diputados Locales</option>
-                <option value="alcalde" {% if selected_leg != 'todas' %}disabled class="text-muted"{% endif %}>🏢 Alcaldes</option>
-                <option value="edil" {% if selected_leg != 'todas' %}disabled class="text-muted"{% endif %}>👥 Regidores / Síndicos (Cabildo)</option>
-                <option value="gobernador" {% if selected_leg != 'todas' %}disabled class="text-muted"{% endif %}>🏛️ Ex-Gobernadores (Trayectoria)</option>
-                <option value="cambio_partido" {% if selected_leg != 'todas' %}disabled class="text-muted"{% endif %}>🔀 Transición Partidista</option>
+            <label for="filtroCargo" class="visually-hidden">Filtrar por Cargo</label>
+            {% set c_init = filtros_iniciales.cargo if filtros_iniciales else 'todos' %}
+            <select id="filtroCargo" class="form-select bg-light rounded-pill py-2 text-secondary">
+                <option value="todos" {% if c_init == 'todos' %}selected{% endif %}>Todos los Cargos</option>
+                <option value="senador" {% if c_init == 'senador' %}selected{% endif %}>Senadores</option>
+                <option value="diputado_federal" {% if c_init == 'diputado_federal' %}selected{% endif %}>Diputados Federales</option>
+                <option value="diputado_local" {% if c_init == 'diputado_local' %}selected{% endif %}>Diputados Locales</option>
+                <option value="alcalde" {% if c_init == 'alcalde' %}selected{% endif %}>Alcaldes</option>
+                <option value="gobernador" {% if c_init == 'gobernador' %}selected{% endif %}>Gobernadores / Jefatura</option>
+                <option value="presidente" {% if c_init == 'presidente' %}selected{% endif %}>Presidencia</option>
             </select>
         </div>
 
-        <!-- Filtro por Entidad Federativa -->
         <div class="col-6 col-md-2">
-            <select id="filtroEstado" class="form-select bg-light rounded-pill py-2 shadow-none text-secondary">
-                <option value="todos">Todas las Entidades</option>
+            <label for="filtroEstado" class="visually-hidden">Filtrar por Entidad Federativa</label>
+            {% set e_init = filtros_iniciales.estado if filtros_iniciales else 'todos' %}
+            <select id="filtroEstado" class="form-select bg-light rounded-pill py-2 text-secondary">
+                <option value="todos" {% if e_init == 'todos' %}selected{% endif %}>Todas las Entidades</option>
                 {% for est in estados_catalog %}
-                    <option value="{{ est.slug }}">{{ est.nombre }}</option>
+                    <option value="{{ est.slug }}" {% if e_init == est.slug %}selected{% endif %}>{{ est.nombre }}</option>
                 {% endfor %}
             </select>
         </div>
 
-        <!-- Filtro por Partido Político -->
         <div class="col-6 col-md-2">
-            <select id="filtroPartido" class="form-select bg-light rounded-pill py-2 shadow-none text-secondary">
-                <option value="todos">Todos los Partidos</option>
-                <option value="morena">Morena</option>
-                <option value="pan">PAN</option>
-                <option value="pri">PRI</option>
-                <option value="pvem">PVEM (Verde)</option>
-                <option value="pt">PT (Trabajo)</option>
-                <option value="mc">Movimiento Ciudadano</option>
-                <option value="prd">PRD</option>
-                <option value="independiente">Independiente / Sin Partido</option>
+            <label for="filtroPartido" class="visually-hidden">Filtrar por Partido Político</label>
+            {% set p_init = filtros_iniciales.partido if filtros_iniciales else 'todos' %}
+            <select id="filtroPartido" class="form-select bg-light rounded-pill py-2 text-secondary">
+                <option value="todos" {% if p_init == 'todos' %}selected{% endif %}>Todos los Partidos</option>
+                <option value="morena" {% if p_init == 'morena' %}selected{% endif %}>Morena</option>
+                <option value="pan" {% if p_init == 'pan' %}selected{% endif %}>PAN</option>
+                <option value="pri" {% if p_init == 'pri' %}selected{% endif %}>PRI</option>
+                <option value="pvem" {% if p_init == 'pvem' %}selected{% endif %}>PVEM (Verde)</option>
+                <option value="pt" {% if p_init == 'pt' %}selected{% endif %}>PT (Trabajo)</option>
+                <option value="movimiento-ciudadano" {% if p_init in ('mc', 'movimiento-ciudadano') %}selected{% endif %}>Movimiento Ciudadano</option>
+                <option value="prd" {% if p_init == 'prd' %}selected{% endif %}>PRD</option>
+                <option value="independiente" {% if p_init == 'independiente' %}selected{% endif %}>Independiente</option>
             </select>
         </div>
     </div>
 
-    <!-- Barra Secundaria: Conmutador Solo Activos, Botón de Reporte Ciudadano y Contador de Resultados -->
     <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mt-3 pt-3 border-top">
         <div class="d-flex align-items-center gap-3 flex-wrap">
             <div class="form-check form-switch m-0">
-                <input class="form-check-input shadow-none" type="checkbox" role="switch" id="filtroSoloActivos">
+                <input class="form-check-input" type="checkbox" role="switch" id="filtroSoloActivos" {% if filtros_iniciales and filtros_iniciales.activo %}checked{% endif %}>
                 <label class="form-check-label small text-secondary fw-semibold" for="filtroSoloActivos">
                     Solo en funciones actualmente
                 </label>
             </div>
-            <button type="button" class="btn btn-sm btn-link text-decoration-none text-muted p-0 d-none" id="btnLimpiarFiltros">
-                <i class="bi bi-x-circle me-1"></i>Limpiar filtros
+            <button type="button" class="btn btn-sm btn-link text-decoration-none text-muted p-0 d-none btn-touch" id="btnLimpiarFiltros">
+                <i class="bi bi-x-circle me-1" aria-hidden="true"></i>Limpiar filtros
             </button>
         </div>
         <div class="d-flex align-items-center gap-3 flex-wrap">
-            <button type="button" class="btn btn-sm btn-outline-danger rounded-pill px-3 py-1 d-inline-flex align-items-center gap-1 shadow-xs" id="btnReportarFiltros" title="Reportar falso positivo o dato no verídico en este resultado">
-                <i class="bi bi-flag-fill text-danger"></i>
-                <span class="fw-semibold">¿Información no verídica?</span> <span class="d-none d-sm-inline">Reportar aquí</span>
+            <button type="button" class="btn btn-sm btn-outline-danger rounded-pill px-3 d-inline-flex align-items-center gap-1 btn-touch" id="btnReportarFiltros">
+                <i class="bi bi-flag-fill text-danger" aria-hidden="true"></i>
+                <span class="fw-semibold">¿Dato inconsistente?</span>
             </button>
-            <div class="text-secondary small fw-medium" id="contadorResultados">
-                Mostrando <strong class="text-dark" id="numMostrados">32</strong> de <span id="numTotales">{{ total_politicos }}</span> políticos
+            <div class="text-secondary small fw-medium" id="contadorResultados" aria-live="polite">
+                Mostrando <strong class="text-dark" id="numMostrados">{{ politicos|length }}</strong> de <span id="numTotales">{{ "{:,}".format(total_politicos) }}</span> políticos
             </div>
         </div>
     </div>
 </div>
 
-<!-- Grid de Políticos (Lote Inicial SSR de 32 para render instantáneo) -->
-<div class="row g-3" id="gridPoliticos" data-initial-has-more="{{ 'true' if total_politicos > 32 else 'false' }}">
+<div id="errorCargaPoliticos" class="alert alert-danger d-none align-items-center justify-content-between gap-2 my-3" role="alert">
+    <span>No fue posible cargar los resultados en este momento. Verifica tu conexión.</span>
+    <button type="button" class="btn btn-sm btn-outline-danger rounded-pill px-3 btn-touch" id="btnReintentarPoliticos">Reintentar</button>
+</div>
+
+<div class="row g-3" id="gridPoliticos" data-initial-has-more="{{ 'true' if total_politicos > politicos|length else 'false' }}">
     {% for pol in politicos %}
         {% include "partials/card_politico.html" %}
     {% endfor %}
 </div>
 
-<!-- Centinela y Loader de Lazy Load Progresivo -->
-<div id="infiniteScrollSentinel" class="text-center py-4 my-3 {{ 'd-none' if total_politicos <= 32 else '' }}">
+<div id="infiniteScrollSentinel" class="text-center py-4 my-3 {{ 'd-none' if total_politicos <= politicos|length else '' }}">
     <div id="loaderSpinner" class="d-none mb-2">
-        <div class="spinner-border text-primary spinner-border-sm me-2" role="status"></div>
+        <div class="spinner-border text-primary spinner-border-sm me-2" role="status" aria-hidden="true"></div>
         <span class="text-secondary small fw-medium">Cargando más representantes...</span>
     </div>
-    <button type="button" id="btnCargarMas" class="btn btn-outline-primary rounded-pill px-4 btn-sm fw-semibold shadow-xs">
-        <i class="bi bi-arrow-down-circle me-1"></i>Cargar más representantes
+    <button type="button" id="btnCargarMas" class="btn btn-outline-primary rounded-pill px-4 btn-sm fw-semibold btn-touch">
+        <i class="bi bi-arrow-down-circle me-1" aria-hidden="true"></i>Cargar más representantes
     </button>
 </div>
 
-<!-- Banner Ciudadano de Auditoría y Reporte de Inconsistencias -->
 <div class="card-civic p-3 my-4 bg-light text-center border shadow-2xs" id="bannerReporteTlatoa">
     <div class="d-flex align-items-center justify-content-center flex-wrap gap-2">
         <span class="text-secondary small">
-            <i class="bi bi-shield-check text-success me-1"></i>¿Detectas un cargo inexacto, un falso positivo o información no verídica en este listado?
+            <i class="bi bi-shield-check text-success me-1" aria-hidden="true"></i>¿Detectas un cargo inexacto o información inconsistente en este listado?
         </span>
-        <button type="button" class="btn btn-sm btn-outline-danger rounded-pill px-3 py-1 fw-semibold d-inline-flex align-items-center gap-1 shadow-xs" id="btnReportarBanner">
-            <i class="bi bi-flag-fill"></i>Reportar con filtros activos
+        <button type="button" class="btn btn-sm btn-outline-danger rounded-pill px-3 fw-semibold d-inline-flex align-items-center gap-1 btn-touch" id="btnReportarBanner">
+            <i class="bi bi-flag-fill" aria-hidden="true"></i>Reportar con filtros activos
         </button>
     </div>
 </div>
 
-<!-- Estado Vacío (Sin Resultados) -->
-<div id="noResultados" class="card-civic p-5 text-center my-4 d-none">
+<div id="noResultados" class="card-civic p-5 text-center my-4 {{ 'd-none' if politicos|length > 0 else '' }}">
     <div class="rounded-circle bg-light d-inline-flex align-items-center justify-content-center mb-3" style="width: 64px; height: 64px;">
-        <i class="bi bi-search text-muted fs-3"></i>
+        <i class="bi bi-search text-muted fs-3" aria-hidden="true"></i>
     </div>
-    <h3 class="h5 fw-bold text-dark mb-1">No se encontraron políticos</h3>
+    <h2 class="h5 fw-bold text-dark mb-1">No se encontraron políticos</h2>
     <p class="text-secondary small mb-3" style="max-width: 420px; margin: 0 auto;">
         No hay registros que coincidan con los filtros aplicados. Intenta restablecer los filtros o buscar con otro término.
     </p>
     <div class="d-flex align-items-center justify-content-center gap-2 flex-wrap">
-        <button type="button" class="btn btn-sm btn-primary rounded-pill px-4" id="btnResetTodos">
+        <button type="button" class="btn btn-sm btn-primary rounded-pill px-4 btn-touch" id="btnResetTodos">
             Restablecer todos los filtros
         </button>
-        <button type="button" class="btn btn-sm btn-outline-danger rounded-pill px-3" id="btnReportarSinResultados">
-            <i class="bi bi-flag-fill me-1"></i>Reportar inconsistencia
+        <button type="button" class="btn btn-sm btn-outline-danger rounded-pill px-3 btn-touch" id="btnReportarSinResultados">
+            <i class="bi bi-flag-fill me-1" aria-hidden="true"></i>Reportar inconsistencia
         </button>
     </div>
 </div>
-
 {% endblock %}
 
 {% block scripts %}

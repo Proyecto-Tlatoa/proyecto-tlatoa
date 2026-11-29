@@ -1,4 +1,5 @@
 {% extends "layout/base.html" %}
+{% from "partials/macros.html" import avatar_ciudadano %}
 
 {% block content %}
 <!-- Breadcrumbs -->
@@ -70,9 +71,10 @@
         <!-- Barra de progreso segmentada de partidos -->
         <div class="progress rounded-pill mb-3" style="height: 12px; background-color: #E5E5EA; overflow: hidden;">
             {% for p in comision.partidos_stats %}
-                <div class="progress-bar" role="progressbar" 
-                     style="width: {{ p.porcentaje }}%; background-color: {{ p.color }};" 
-                     title="{{ p.partido }}: {{ p.cantidad }} integrantes ({{ p.porcentaje }}%)" 
+                <div class="progress-bar" role="progressbar"
+                     style="width: {{ p.porcentaje }}%; background-color: {{ p.color }};"
+                     title="{{ p.partido }}: {{ p.cantidad }} integrantes ({{ p.porcentaje }}%)"
+                     aria-label="{{ p.partido }}: {{ p.porcentaje }}%"
                      aria-valuenow="{{ p.porcentaje }}" aria-valuemin="0" aria-valuemax="100">
                 </div>
             {% endfor %}
@@ -106,7 +108,7 @@
                 <div class="card-civic p-3 p-md-4 border border-warning border-opacity-50 shadow-sm" style="background: linear-gradient(135deg, #ffffff 0%, #fffdf5 100%);">
                     <div class="d-flex align-items-center gap-3">
                         <div class="position-relative flex-shrink-0">
-                            <img src="{{ pres.foto_url }}" alt="{{ pres.nombre_completo }}" class="rounded-circle border border-2 border-warning shadow-sm" style="width: 64px; height: 64px; object-fit: cover;" onerror="this.src='https://ui-avatars.com/api/?name={{ pres.nombre_completo|urlencode }}&background=E5E5EA&color=1C1C1E'">
+                            {{ avatar_ciudadano(pres.nombre_completo, pres.foto_url, 64, 'rounded-circle border border-2 border-warning shadow-sm object-fit-cover') }}
                             <span class="position-absolute bottom-0 end-0 badge bg-warning text-dark rounded-circle p-1 border shadow-sm" title="Presidencia" style="transform: translate(20%, 20%); font-size: 0.65rem;">
                                 <i class="bi bi-star-fill"></i>
                             </span>
@@ -153,7 +155,7 @@
             <a href="/politicos/{{ int.slug }}{{ polLegParam }}" class="text-decoration-none text-dark d-block h-100">
                 <div class="card-civic p-3 h-100 d-flex flex-column border-primary-subtle shadow-sm">
                     <div class="d-flex align-items-center gap-3 mb-2">
-                        <img src="{{ int.foto_url }}" alt="{{ int.nombre_completo }}" class="rounded-circle border flex-shrink-0" style="width: 48px; height: 48px; object-fit: cover;" onerror="this.src='https://ui-avatars.com/api/?name={{ int.nombre_completo|urlencode }}&background=E5E5EA&color=1C1C1E'">
+                        {{ avatar_ciudadano(int.nombre_completo, int.foto_url, 48, 'rounded-circle border flex-shrink-0 object-fit-cover') }}
                         <div class="min-w-0 flex-grow-1">
                             <div class="fw-semibold text-truncate small" title="{{ int.nombre_completo }}">
                                 {{ int.nombre_completo }}
@@ -197,7 +199,7 @@
             <a href="/politicos/{{ int.slug }}{{ polLegParam }}" class="text-decoration-none text-dark d-block h-100">
                 <div class="card-civic p-3 h-100 d-flex flex-column">
                     <div class="d-flex align-items-center gap-3 mb-2">
-                        <img src="{{ int.foto_url }}" alt="{{ int.nombre_completo }}" class="rounded-circle border flex-shrink-0" style="width: 48px; height: 48px; object-fit: cover;" onerror="this.src='https://ui-avatars.com/api/?name={{ int.nombre_completo|urlencode }}&background=E5E5EA&color=1C1C1E'">
+                        {{ avatar_ciudadano(int.nombre_completo, int.foto_url, 48, 'rounded-circle border flex-shrink-0 object-fit-cover') }}
                         <div class="min-w-0 flex-grow-1">
                             <div class="fw-semibold text-truncate small" title="{{ int.nombre_completo }}">
                                 {{ int.nombre_completo }}

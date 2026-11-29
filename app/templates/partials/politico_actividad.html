@@ -1,0 +1,295 @@
+<!-- SECCIÓN 3: PROPUESTAS DE LEY E INICIATIVAS -->
+{% if politico.iniciativas or (politico.nivel not in ['Municipal', 'Estatal'] and not ('Presidente' in (politico.cargo or '') or 'Gobernador' in (politico.cargo or ''))) %}
+<div class="card-civic p-4 mb-4 border" id="iniciativas">
+    <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+        <h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2 text-dark">
+            <i class="bi bi-file-earmark-text-fill text-primary" aria-hidden="true"></i>
+            Propuestas de Ley e Iniciativas ({{ politico.iniciativas|length if politico.iniciativas else 0 }})
+        </h2>
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+            {% set cronicaQuery = ('site:senado.gob.mx "Versión Estenográfica" ' if politico.camara == 'Senadores' else 'site:cronica.diputados.gob.mx "Diario de los Debates" ') ~ '("' ~ politico.nombre_completo ~ '")' %}
+            <a href="https://www.google.com/search?q={{ cronicaQuery|urlencode }}" target="_blank" rel="noopener noreferrer" class="badge bg-white text-secondary border text-decoration-none py-1 px-2 d-inline-flex align-items-center gap-1" title="Ver intervenciones en tribuna registradas en el Diario de los Debates">
+                <i class="bi bi-mic-fill text-danger" aria-hidden="true"></i>Diario de los Debates (Tribuna) ↗
+            </a>
+            <span class="badge bg-light text-secondary border small">{{ meta_legislatura.romano }} Legislatura</span>
+        </div>
+    </div>
+
+    <!-- Mini-Guía Ciudadana de Estatus -->
+    <div class="p-3 mb-3 bg-light rounded-3 border small text-secondary">
+        <div class="fw-bold text-dark mb-2" style="font-size: 0.78rem;">
+            <i class="bi bi-info-circle-fill text-primary me-1" aria-hidden="true"></i>¿Qué significa el estatus de una iniciativa?
+        </div>
+        <div class="d-flex flex-column gap-2" style="font-size: 0.76rem;">
+            <div>
+                <span class="badge bg-warning-subtle text-dark border">En Comisiones</span> 
+                <strong>Fase de Estudio:</strong> La mesa técnica temática está debatiendo y analizando a fondo los artículos.
+            </div>
+            <div>
+                <span class="badge bg-primary-subtle text-primary border">En Dictamen</span> 
+                <strong>Lista para el Pleno:</strong> La comisión ya aprobó el documento oficial; está en antesala de votación general.
+            </div>
+            <div>
+                <span class="badge bg-success-subtle text-success border">Aprobada</span> 
+                <strong>Decreto Vigente:</strong> Votada por ambas cámaras y promulgada en el Diario Oficial de la Federación.
+            </div>
+        </div>
+    </div>
+
+    {% if not politico.iniciativas %}
+        {% set googleIniciativasUrl = "https://www.google.com/search?q=" ~ ("iniciativas \"" ~ politico.nombre_completo ~ "\" " ~ meta_legislatura.romano ~ " Legislatura Gaceta Parlamentaria")|urlencode %}
+        <div class="p-4 bg-light rounded-4 text-center border">
+            <div class="d-inline-flex align-items-center justify-content-center p-3 rounded-circle bg-white border shadow-xs mb-3 text-primary">
+                <i class="bi bi-file-earmark-ruled-fill fs-3" aria-hidden="true"></i>
+            </div>
+            <h3 class="h6 fw-bold text-dark mb-1">Labor Legislativa y Registro de Asuntos</h3>
+            <p class="text-secondary small mb-3 mx-auto" style="max-width: 580px; font-size: 0.78rem;">
+                Este legislador participa en el desahogo de dictámenes en sus comisiones asignadas y en el voto de reformas constitucionales en el Pleno. Puedes consultar el histórico completo en los repositorios parlamentarios oficiales:
+            </p>
+            <div class="d-flex align-items-center justify-content-center gap-2 flex-wrap">
+                <a href="{{ googleIniciativasUrl }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary rounded-pill px-3 py-1 d-inline-flex align-items-center gap-1 shadow-xs btn-touch">
+                    <i class="bi bi-search" aria-hidden="true"></i>Buscar Iniciativas del Legislador ↗
+                </a>
+                <a href="https://gaceta.diputados.gob.mx/Gaceta/Iniciativas/iniciativas.html" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark rounded-pill px-3 py-1 d-inline-flex align-items-center gap-1 btn-touch">
+                    <i class="bi bi-file-earmark-text" aria-hidden="true"></i>Gaceta Parlamentaria ↗
+                </a>
+                <a href="http://sil.gobernacion.gob.mx/Librerias/pp_BusquedaAsuntos.php" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-secondary rounded-pill px-3 py-1 d-inline-flex align-items-center gap-1 btn-touch">
+                    <i class="bi bi-bank" aria-hidden="true"></i>SIL SEGOB ↗
+                </a>
+            </div>
+        </div>
+    {% else %}
+        <div class="d-flex flex-column gap-3" id="listaIniciativas">
+            {% for ini in politico.iniciativas %}
+            {% set estatus = ini.estatus or 'En Comisiones' %}
+            {% set badgeColor = 'bg-success-subtle text-success border' if 'aprobada' in estatus|lower else ('bg-primary-subtle text-primary border' if 'dictamen' in estatus|lower else 'bg-warning-subtle text-dark border') %}
+            <div class="p-3 bg-white border rounded-3 shadow-xs">
+                <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
+                    <div class="d-flex align-items-center gap-1 flex-wrap">
+                        <span class="badge bg-primary-subtle text-primary" style="font-size: 0.72rem;">{{ ini.tipo or 'Iniciativa' }}</span>
+                        <span class="badge bg-light text-secondary border" style="font-size: 0.72rem;">{{ ini.camara_origen or politico.camara }}</span>
+                        {% if ini.es_autor_principal %}
+                        <span class="badge bg-dark text-white" style="font-size: 0.72rem;">Autor Principal</span>
+                        {% else %}
+                        <span class="badge bg-light text-secondary border" style="font-size: 0.72rem;">Co-promovente</span>
+                        {% endif %}
+                    </div>
+                    <span class="badge {{ badgeColor }}" style="font-size: 0.72rem;">
+                        {{ estatus }}
+                    </span>
+                </div>
+
+                <div class="fw-semibold text-dark small mb-1">{{ ini.titulo or '' }}</div>
+                <p class="text-secondary small mb-2" style="font-size: 0.78rem; line-height: 1.45;">{{ ini.resumen or '' }}</p>
+
+                {% if ini.comision_turnada %}
+                <div class="p-2 rounded-2 bg-light mb-2 small text-secondary" style="font-size: 0.74rem;">
+                    <i class="bi bi-briefcase-fill text-primary me-1" aria-hidden="true"></i><strong>Turnada a:</strong> {{ ini.comision_turnada }}
+                </div>
+                {% endif %}
+
+                <div class="d-flex justify-content-between align-items-center pt-2 border-top flex-wrap gap-2">
+                    <span class="text-secondary small" style="font-size: 0.74rem;">
+                        <i class="bi bi-calendar3 me-1" aria-hidden="true"></i>{{ ini.fecha or '' }}
+                    </span>
+                    <div class="d-flex align-items-center gap-1">
+                        {% if ini.gaceta_url %}
+                        <a href="{{ ini.gaceta_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark rounded-pill py-1 px-2">
+                            Gaceta Oficial ↗
+                        </a>
+                        {% endif %}
+                        <a href="https://www.google.com/search?q={{ ('iniciativa ' ~ (ini.titulo or '') ~ ' ' ~ politico.nombre_completo)|urlencode }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary rounded-pill py-1 px-2">
+                            Buscar Expediente ↗
+                        </a>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    {% endif %}
+</div>
+{% endif %}
+
+<!-- SECCIÓN 4: INFORMACIÓN DE CONTACTO OFICIAL -->
+<div class="card-civic p-4 mb-4 border">
+    <h2 class="h5 fw-bold mb-3 d-flex align-items-center gap-2 text-dark">
+        <i class="bi bi-building text-dark" aria-hidden="true"></i> Información de Contacto Oficial
+    </h2>
+    <div class="row g-3">
+        <div class="col-sm-6">
+            <span class="text-muted small d-block">Ubicación de Oficina:</span>
+            <strong class="text-dark small">{{ politico.ubicacion_oficina or ("Palacio Municipal de " ~ (politico.municipio or politico.distrito) if (politico.nivel == "Municipal" or 'Presidente' in (politico.cargo or '')) else ("Palacio de Gobierno de " ~ politico.entidad if (politico.nivel == "Estatal" or 'Gobernador' in (politico.cargo or '')) else ("Palacio Legislativo de San Lázaro" if politico.camara == "Diputados" else "Senado de la República"))) }}</strong>
+        </div>
+        <div class="col-sm-6">
+            <span class="text-muted small d-block">Teléfono Oficial:</span>
+            <strong class="text-dark small">{{ politico.telefono or ("Conmutador Cámara de Diputados" if politico.camara == "Diputados" else ("Conmutador Senado" if politico.camara == "Senadores" else "No especificado")) }}</strong>
+        </div>
+        <div class="col-sm-6">
+            <span class="text-muted small d-block">Correo Institucional:</span>
+            <strong class="text-dark small">{{ politico.correo_institucional or "No especificado" }}</strong>
+        </div>
+        <div class="col-sm-6">
+            <span class="text-muted small d-block">Fecha de Toma de Protesta:</span>
+            <strong class="text-dark small">{{ politico.fecha_toma_protesta or "No especificada" }}</strong>
+        </div>
+    </div>
+</div>
+
+<!-- SECCIÓN 5: FUENTES OFICIALES Y TRAZABILIDAD DE DATOS -->
+<div class="card-civic p-4 mb-4 border border-primary-subtle shadow-sm bg-white">
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+        <h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2 text-dark">
+            <i class="bi bi-patch-check-fill text-primary" aria-hidden="true"></i>
+            Fuentes Oficiales y Trazabilidad de Datos
+        </h2>
+        <span class="badge bg-success-subtle text-success border border-success-subtle d-inline-flex align-items-center gap-1">
+            <i class="bi bi-shield-lock-fill" aria-hidden="true"></i> Registro Público Verificable
+        </span>
+    </div>
+
+    <div class="p-3 bg-light rounded-3 mb-4 border text-secondary" style="font-size: 0.88rem; line-height: 1.5;">
+        <p class="mb-0">
+            <strong>Garantía de fidelidad institucional:</strong> Los datos presentados en esta ficha provienen estrictamente de registros públicos y documentos oficiales emitidos por los Poderes de la Unión. 
+            <strong>{{ app_name }}</strong> no emite opiniones subjetivas, no califica el desempeño político ni inventa métricas. Cada dato puede ser contrastado directamente en las dependencias y gacetas correspondientes.
+        </p>
+    </div>
+
+    <div class="row g-3 mb-4">
+        {% if politico.referencia_sil %}
+        <div class="col-md-6">
+            <div class="border rounded-3 p-3 h-100 bg-white d-flex flex-column justify-content-between">
+                <div>
+                    <div class="d-flex align-items-center justify-content-between mb-1">
+                        <span class="fw-bold text-dark small">Perfil Curricular y Escolaridad</span>
+                        <span class="badge bg-light text-secondary border font-monospace" style="font-size: 0.7rem;">SEGOB</span>
+                    </div>
+                    <div class="text-muted small mb-2" style="font-size: 0.78rem;">
+                        Sistema de Información Legislativa (SIL). Folio oficial registrado: <strong class="text-dark font-monospace">SIL-{{ politico.referencia_sil }}</strong>.
+                    </div>
+                </div>
+                <a href="http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?Referencia={{ politico.referencia_sil }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary rounded-pill d-inline-flex align-items-center justify-content-center gap-1 w-100 btn-touch">
+                    <span>Verificar Ficha en SEGOB</span>
+                    <i class="bi bi-box-arrow-up-right" style="font-size: 0.72rem;" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+        {% endif %}
+
+        <div class="col-md-6">
+            <div class="border rounded-3 p-3 h-100 bg-white d-flex flex-column justify-content-between">
+                <div>
+                    <div class="d-flex align-items-center justify-content-between mb-1">
+                        <span class="fw-bold text-dark small">Órgano Legislativo y Pleno</span>
+                        <span class="badge bg-light text-secondary border" style="font-size: 0.7rem;">{{ politico.camara }}</span>
+                    </div>
+                    <div class="text-muted small mb-2" style="font-size: 0.78rem;">
+                        {% if politico.camara == 'Senadores' %}
+                            Directorio oficial del Senado de la República y mesa directiva de la {{ meta_legislatura.romano }} Legislatura.
+                        {% else %}
+                            Sistema de Información Técnica Legislativa (SITL) de la Cámara de Diputados.
+                        {% endif %}
+                    </div>
+                </div>
+                {% if politico.camara == 'Senadores' %}
+                <a href="https://www.senado.gob.mx" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-secondary rounded-pill d-inline-flex align-items-center justify-content-center gap-1 w-100 btn-touch">
+                    <span>Portal Oficial del Senado ↗</span>
+                </a>
+                {% else %}
+                <a href="https://sitl.diputados.gob.mx/LXVI_leg/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-secondary rounded-pill d-inline-flex align-items-center justify-content-center gap-1 w-100 btn-touch">
+                    <span>Portal SITL Diputados ↗</span>
+                </a>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="border rounded-3 p-3 h-100 bg-white d-flex flex-column justify-content-between">
+                <div>
+                    <div class="d-flex align-items-center justify-content-between mb-1">
+                        <span class="fw-bold text-dark small">Comisiones y Acuerdos</span>
+                        <span class="badge bg-light text-secondary border" style="font-size: 0.7rem;">JUCOPO</span>
+                    </div>
+                    <div class="text-muted small mb-2" style="font-size: 0.78rem;">
+                        Integración y presidencia de comisiones ordinarias, bicamerales y especiales según acuerdos publicados en Gaceta.
+                    </div>
+                </div>
+                <a href="{{ 'https://www.senado.gob.mx/66/gaceta_del_senado' if politico.camara == 'Senadores' else 'https://gaceta.diputados.gob.mx' }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-secondary rounded-pill d-inline-flex align-items-center justify-content-center gap-1 w-100 btn-touch">
+                    <span>Consultar Gaceta Parlamentaria ↗</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="border rounded-3 p-3 h-100 bg-white d-flex flex-column justify-content-between">
+                <div>
+                    <div class="d-flex align-items-center justify-content-between mb-1">
+                        <span class="fw-bold text-dark small">Constancia Electoral y Distrito</span>
+                        <span class="badge bg-light text-secondary border" style="font-size: 0.7rem;">INE</span>
+                    </div>
+                    <div class="text-muted small mb-2" style="font-size: 0.78rem;">
+                        Cómputos distritales, constancia de mayoría relativa o asignación de primera minoría / representación proporcional.
+                    </div>
+                </div>
+                <a href="https://computos2024.ine.mx" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-secondary rounded-pill d-inline-flex align-items-center justify-content-center gap-1 w-100 btn-touch">
+                    <span>Cómputos Oficiales INE ↗</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion accordion-flush mb-4 border rounded-3 overflow-hidden" id="faqTrazabilidad">
+        <div class="accordion-item">
+            <h3 class="accordion-header" id="headingFaq1">
+                <button class="accordion-button collapsed py-2 px-3 small fw-semibold text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFaq1" aria-expanded="false" aria-controls="collapseFaq1">
+                    <i class="bi bi-question-circle text-primary me-2" aria-hidden="true"></i>¿Por qué aparecen tantas comisiones legislativas?
+                </button>
+            </h3>
+            <div id="collapseFaq1" class="accordion-collapse collapse" aria-labelledby="headingFaq1" data-bs-parent="#faqTrazabilidad">
+                <div class="accordion-body small text-muted py-2 px-3" style="line-height: 1.5;">
+                    En el Congreso mexicano existen decenas de comisiones ordinarias, además de comisiones especiales y bicamerales creadas por acuerdo de los grupos parlamentarios. Cada legislador suele pertenecer formalmente a entre 3 y 6 comisiones a la vez, fungiendo como presidente, secretario o integrante.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h3 class="accordion-header" id="headingFaq2">
+                <button class="accordion-button collapsed py-2 px-3 small fw-semibold text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFaq2" aria-expanded="false" aria-controls="collapseFaq2">
+                    <i class="bi bi-question-circle text-primary me-2" aria-hidden="true"></i>¿Cómo se calculan la asistencia y la alineación partidaria?
+                </button>
+            </h3>
+            <div id="collapseFaq2" class="accordion-collapse collapse" aria-labelledby="headingFaq2" data-bs-parent="#faqTrazabilidad">
+                <div class="accordion-body small text-muted py-2 px-3" style="line-height: 1.5;">
+                    La asistencia se calcula sobre el total de sesiones registradas con lista nominal en la legislatura, distinguiendo presencias, inasistencias y justificaciones avaladas por la Mesa Directiva. La alineación mide el porcentaje de votos en el mismo sentido que la mayoría de su propio grupo parlamentario.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h3 class="accordion-header" id="headingFaq3">
+                <button class="accordion-button collapsed py-2 px-3 small fw-semibold text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFaq3" aria-expanded="false" aria-controls="collapseFaq3">
+                    <i class="bi bi-question-circle text-primary me-2" aria-hidden="true"></i>¿De dónde proviene la trayectoria política previa?
+                </button>
+            </h3>
+            <div id="collapseFaq3" class="accordion-collapse collapse" aria-labelledby="headingFaq3" data-bs-parent="#faqTrazabilidad">
+                <div class="accordion-body small text-muted py-2 px-3" style="line-height: 1.5;">
+                    Se extrae del currículum público registrado ante la Secretaría de Gobernación y se cruza con las bases históricas de periódicos oficiales estatales y congresos locales.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 pt-3 border-top">
+        <button type="button" class="btn btn-outline-primary btn-sm rounded-pill px-3 d-inline-flex align-items-center gap-1 btn-touch" data-bs-toggle="modal" data-bs-target="#modalManifiesto">
+            <i class="bi bi-shield-check" aria-hidden="true"></i>
+            <span>Conoce nuestro Manifiesto</span>
+        </button>
+        <button type="button"
+                class="btn btn-outline-secondary btn-sm rounded-pill px-3 d-inline-flex align-items-center gap-1 btn-reportar-anomalia btn-touch"
+                data-origen-tipo="politico"
+                data-origen-id="{{ politico.slug }}"
+                data-origen-nombre="{{ politico.nombre_completo }}"
+                data-origen-url="/politicos/{{ politico.slug }}"
+                title="Reportar inconsistencia o discrepancia">
+            <i class="bi bi-flag-fill text-danger" aria-hidden="true"></i>
+            <span>Reportar discrepancia con fuente oficial</span>
+        </button>
+    </div>
+</div>

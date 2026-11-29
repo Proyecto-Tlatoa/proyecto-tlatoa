@@ -57,12 +57,14 @@
             <figure class="figure w-100 mb-3 text-center">
                 <a href="/presidentes/{{ p.slug }}" class="d-block text-decoration-none">
                     <div class="mx-auto overflow-hidden rounded-4 border shadow-xs" style="width: 100%; max-width: 250px; aspect-ratio: 3 / 4; background-color: #f1f5f9;">
-                        <img src="{{ p.foto_url }}" 
-                             alt="Retrato oficial de {{ p.nombre_completo }}" 
-                             class="w-100 h-100" 
+                        <img src="{{ p.foto_url }}"
+                             alt="Retrato oficial de {{ p.nombre_completo }}"
+                             class="w-100 h-100"
                              style="object-fit: cover; object-position: top center;"
                              loading="lazy"
-                             onerror="this.src='/assets/img/tecolote.svg'">
+                             data-fallback-src="/assets/img/tecolote.svg"
+                             data-avatar-name="{{ p.nombre_completo }}"
+                             data-avatar-size="120">
                     </div>
                 </a>
                 <figcaption class="figure-caption text-center fw-semibold text-dark mt-2" style="font-size: 0.85rem;">
@@ -142,7 +144,7 @@
         <a href="/metodologia" class="btn btn-sm btn-outline-secondary rounded-pill px-3">
             <i class="bi bi-shield-check me-1"></i>Ver Metodología de Neutralidad
         </a>
-        <a href="https://dof.gob.mx" target="_blank" rel="noopener" class="btn btn-sm btn-outline-primary rounded-pill px-3">
+        <a href="https://dof.gob.mx" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary rounded-pill px-3 btn-touch">
             <i class="bi bi-box-arrow-up-right me-1"></i>Diario Oficial de la Federación
         </a>
     </div>

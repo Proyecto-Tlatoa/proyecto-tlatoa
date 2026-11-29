@@ -1,8 +1,8 @@
-<#
+﻿<#
 .SYNOPSIS
     Runner centralizado de desarrollo para Proyecto Tlatoa (PowerShell / Windows).
 .DESCRIPTION
-    Punto de entrada unificado para chequeos de salud, linting y comandos comunes.
+    Punto de entrada unificado para chequeos de salud, pruebas, compilación de catálogo y linting.
 #>
 param (
     [Parameter(Position = 0, Mandatory = $false)]
@@ -20,19 +20,27 @@ $rootDir = Split-Path -Parent $scriptDir
 
 switch ($Action) {
     "health" {
-        Write-Host "🔍 Verificando salud del proyecto Tlatoa..." -ForegroundColor Cyan
-        python -m py_compile "$rootDir\app\main.py"
+        Write-Host "Verificando salud de Proyecto Tlatoa..." -ForegroundColor Cyan
+        $pyFiles = Get-ChildItem -Path "$rootDir\app" -Filter "*.py" -Recurse | ForEach-Object { $_.FullName }
+        python -m py_compile $pyFiles
         python "$rootDir\tools\audit_encoding.py"
-        Write-Host "✅ Entorno saludable y verificado." -ForegroundColor Green
-        exit 0
+        python -m unittest discover -s "$rootDir\tests" -v
+        Write-Host "Entorno saludable y verificado." -ForegroundColor Green
+        exit $LASTEXITCODE
     }
     "lint" {
-        Write-Host "🔍 Validando sintaxis Python..." -ForegroundColor Cyan
+        Write-Host "Validando sintaxis Python..." -ForegroundColor Cyan
         if ($Target) {
             python -m py_compile $Target
         } else {
-            python -m py_compile "$rootDir\app\main.py"
+            $pyFiles = Get-ChildItem -Path "$rootDir\app" -Filter "*.py" -Recurse | ForEach-Object { $_.FullName }
+            python -m py_compile $pyFiles
         }
+        exit $LASTEXITCODE
+    }
+    "build:pages" {
+        python "$rootDir\tools\build_mobile_db.py"
+        python "$rootDir\tools\build_pages_site.py"
         exit $LASTEXITCODE
     }
     "git:status" {
@@ -49,9 +57,10 @@ switch ($Action) {
     }
     default {
         Write-Host "Comandos disponibles:" -ForegroundColor Yellow
-        Write-Host "  health      - Verifica sintaxis y codificación del proyecto"
-        Write-Host "  lint        - Valida sintaxis Python"
-        Write-Host "  git:status  - Muestra el estado del repositorio Git"
-        Write-Host "  python [args] - Ejecuta script de Python"
+        Write-Host "  health       - Compila app/*.py, audita codificación y corre tests"
+        Write-Host "  lint         - Valida sintaxis Python"
+        Write-Host "  build:pages  - Compila SQLite unificado y PWA estática"
+        Write-Host "  git:status   - Muestra el estado del repositorio Git"
+        Write-Host "  python [...] - Ejecuta script de Python"
     }
 }

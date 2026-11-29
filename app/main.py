@@ -1,50 +1,78 @@
-from fastapi import FastAPI
-from fastapi.staticfiles import StaticFiles
-from fastapi.middleware.cors import CORSMiddleware
-from app.core.config import settings
-from app.routers import web, api, electoral, presidentes
+"""Punto de entrada FastAPI de Proyecto Tlatoa."""
 
-# Candado 1: Ocultar documentación pública en producción (o si ENABLE_API_DOCS es False)
-docs_url = "/docs"
-openapi_url = "/openapi.json"
+import asyncio
+from contextlib import asynccontextmanager
+
+from fastapi import FastAPI, Request
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
+
+from app.core.config import settings
+from app.routers import api, electoral, presidentes, web, web_explorador, web_politicos
+from app.services.data_service import data_service
+
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    await asyncio.to_thread(data_service.ensure_ready)
+    yield
+
+
+docs_url = "/docs" if settings.ENABLE_API_DOCS else None
+openapi_url = "/openapi.json" if settings.ENABLE_API_DOCS else None
 
 app = FastAPI(
     title=settings.APP_NAME,
-    description="Observatorio del Congreso Mexicano y Auditoría Electoral Descentralizada (Fork Libre y Abierto)",
+    description="Observatorio cívico del Congreso Mexicano, Ejecutivos y Municipios",
     version="2.0.0",
     docs_url=docs_url,
     redoc_url=None,
-    openapi_url=openapi_url
+    openapi_url=openapi_url,
+    lifespan=lifespan,
 )
 
-# Acceso abierto y transparente para desarrollo local y red privada (CORS abierto)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
-    allow_methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"],
-    allow_headers=["*"],
+    allow_origins=settings.ALLOWED_ORIGINS,
+    allow_credentials=False,
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["Content-Type", "Accept"],
 )
 
-# 1. Montar directorio de fotos existente (sin mover archivos)
+
+@app.middleware("http")
+async def security_headers_middleware(request: Request, call_next):
+    response = await call_next(request)
+    response.headers.setdefault("X-Content-Type-Options", "nosniff")
+    response.headers.setdefault("X-Frame-Options", "DENY")
+    response.headers.setdefault("Referrer-Policy", "no-referrer")
+    response.headers.setdefault("Permissions-Policy", "geolocation=(), microphone=(), camera=()")
+    response.headers.setdefault(
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; "
+        "img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'",
+    )
+    return response
+
+
 if settings.STORAGE_RAW_PHOTOS.exists():
     app.mount("/photos", StaticFiles(directory=str(settings.STORAGE_RAW_PHOTOS)), name="photos")
     app.mount("/storage/raw/photos", StaticFiles(directory=str(settings.STORAGE_RAW_PHOTOS)), name="storage_photos")
 
-# 2. Montar directorio de actas electorales
 settings.STORAGE_ELECTORAL_DIR.mkdir(parents=True, exist_ok=True)
 app.mount("/electoral/actas", StaticFiles(directory=str(settings.STORAGE_ELECTORAL_DIR)), name="actas")
 
-# 3. Montar assets estáticos si existen
 if settings.ASSETS_DIR.exists():
     app.mount("/assets", StaticFiles(directory=str(settings.ASSETS_DIR)), name="assets")
 
-# 4. Registrar routers
-app.include_router(web.router)
-app.include_router(presidentes.router)
 app.include_router(api.router, prefix="/api")
 app.include_router(electoral.router, prefix="/api/electoral")
+app.include_router(presidentes.router)
+app.include_router(web_politicos.router)
+app.include_router(web_explorador.router)
+app.include_router(web.router)
 
 if __name__ == "__main__":
     import uvicorn
+
     uvicorn.run("app.main:app", host=settings.HOST, port=settings.PORT, reload=settings.DEBUG)

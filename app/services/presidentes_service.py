@@ -1,62 +1,65 @@
-"""
-Proyecto Tlatoa — Servicio de Datos Históricos de Presidentes de México
-Carga y consulta dossiers presidenciales, líneas de tiempo, chapulineo y semáforo de evidencias.
-"""
+"""Servicio de datos históricos de Presidentes de México (Ejecutivo Federal)."""
 
+import copy
 import json
-from pathlib import Path
-from typing import Any, Optional
+import logging
+import threading
+from typing import Any, Dict, List, Optional
 
-BASE_DIR = Path(__file__).resolve().parent.parent.parent
-PRESIDENTES_FILE = BASE_DIR / "storage" / "data" / "json" / "ejecutivo" / "presidentes_detalle.json"
+from app.core.config import settings
 
-_CACHE_DATA: Optional[dict[str, Any]] = None
+logger = logging.getLogger(__name__)
+_CACHE_LOCK = threading.Lock()
+_CACHE_DATA: Optional[Dict[str, Any]] = None
 _CACHE_MTIME: float = 0.0
 
 
-def _load_data() -> dict[str, Any]:
+def _load_data() -> Dict[str, Any]:
     global _CACHE_DATA, _CACHE_MTIME
-    if not PRESIDENTES_FILE.exists():
+    pres_file = settings.STORAGE_DATA_DIR / "ejecutivo" / "presidentes_detalle.json"
+    if not pres_file.exists():
         return {"total": 0, "presidentes": []}
 
-    try:
-        mtime = PRESIDENTES_FILE.stat().st_mtime
-        if _CACHE_DATA is not None and mtime <= _CACHE_MTIME:
+    with _CACHE_LOCK:
+        try:
+            mtime = pres_file.stat().st_mtime
+            if _CACHE_DATA is not None and mtime <= _CACHE_MTIME:
+                return _CACHE_DATA
+            loaded = json.loads(pres_file.read_text(encoding="utf-8"))
+            _CACHE_DATA = loaded if isinstance(loaded, dict) else {"total": 0, "presidentes": []}
+            _CACHE_MTIME = mtime
             return _CACHE_DATA
-        content = PRESIDENTES_FILE.read_text(encoding="utf-8")
-        _CACHE_DATA = json.loads(content)
-        _CACHE_MTIME = mtime
-        return _CACHE_DATA or {"total": 0, "presidentes": []}
-    except Exception as e:
-        print(f"Error cargando presidentes_detalle.json: {e}")
-        return _CACHE_DATA or {"total": 0, "presidentes": []}
+        except Exception as exc:
+            logger.warning("Error cargando presidentes_detalle.json: %s", exc)
+            return _CACHE_DATA or {"total": 0, "presidentes": []}
 
 
-def get_presidentes_list() -> list[dict[str, Any]]:
-    """Retorna el catálogo completo de presidentes ordenados cronológicamente."""
-    data = _load_data()
-    return data.get("presidentes", [])
+def get_presidentes_list() -> List[Dict[str, Any]]:
+    """Retorna una copia del catálogo completo de presidentes."""
+    return copy.deepcopy(_load_data().get("presidentes", []))
 
 
-def get_presidente_by_slug(slug: str) -> Optional[dict[str, Any]]:
-    """Busca y retorna un presidente por su slug único o coincidencia amigable."""
+def get_presidente_by_slug(slug: str) -> Optional[Dict[str, Any]]:
+    """Busca un presidente por coincidencia exacta de slug (sin falsos positivos)."""
     target_slug = (slug or "").lower().strip()
-    presidentes = get_presidentes_list()
-    for pres in presidentes:
-        if pres.get("slug", "").lower() == target_slug:
-            return pres
-    for pres in presidentes:
-        p_slug = pres.get("slug", "").lower()
-        if target_slug in p_slug or p_slug.startswith(target_slug):
-            return pres
+    if not target_slug:
+        return None
+    for pres in _load_data().get("presidentes", []):
+        if str(pres.get("slug", "")).lower() == target_slug:
+            return copy.deepcopy(pres)
     return None
 
 
-def get_semaforo_definiciones() -> dict[str, str]:
-    """Retorna las descripciones oficiales del semáforo de verificación de evidencias."""
+def get_semaforo_definiciones() -> Dict[str, str]:
+    """Retorna las descripciones oficiales del semáforo de verificación."""
     data = _load_data()
-    return data.get("semaforo_definicion", {
-        "verde": "Información 100% oficial verificable en el DOF, Gob.mx y fuentes primarias.",
-        "amarillo": "Citación periodística e independiente con múltiples fuentes coincidentes (neutralidad informativa).",
-        "rojo": "Afirmación sin respaldo probatorio documental o señalamiento no acreditado judicialmente."
-    })
+    return dict(
+        data.get(
+            "semaforo_definicion",
+            {
+                "verde": "Información 100% oficial verificable en el DOF, Gob.mx y fuentes primarias.",
+                "amarillo": "Citación periodística e independiente con múltiples fuentes coincidentes.",
+                "rojo": "Afirmación sin respaldo probatorio documental o señalamiento no acreditado.",
+            },
+        )
+    )

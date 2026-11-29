@@ -5,25 +5,27 @@
     <div class="col-lg-7">
         <div class="text-center mb-4">
             <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2 mb-2">
-                <i class="bi bi-shield-lock-fill me-1"></i>Auditoría P2P Descentralizada
+                <i class="bi bi-shield-lock-fill me-1" aria-hidden="true"></i>Auditoría Ciudadana Privada
             </span>
-            <h2 class="fw-bold">Registro Ciudadano de Actas de Casilla</h2>
+            <h1 class="h2 fw-bold">Registro Ciudadano de Actas de Casilla</h1>
             <p class="text-secondary small">
-                Toma una fotografía clara de la sábana o acta colocada afuera de tu casilla electoral. 
-                Los metadatos personales y GPS serán eliminados automáticamente para proteger tu privacidad.
+                Toma una fotografía clara de la sábana o acta colocada afuera de tu casilla electoral.
+                Los metadatos personales y ubicación GPS se eliminan antes de guardarla; formatos no decodificables (como HEIC sin convertir) se rechazan por seguridad.
             </p>
         </div>
 
-        <div class="ios-card p-4">
+        <div class="card-civic p-4">
+            <div id="errorActaBox" class="alert alert-danger d-none mb-3" role="alert" tabindex="-1"></div>
+
             <form id="formActa" enctype="multipart/form-data">
                 <div class="row g-3 mb-3">
                     <div class="col-sm-6">
-                        <label class="form-label fw-semibold small">Sección Electoral (4 dígitos)</label>
-                        <input type="text" class="form-control rounded-3" name="seccion" placeholder="Ej. 0450" required maxlength="6">
+                        <label for="actaSeccion" class="form-label fw-semibold small">Sección Electoral (4 dígitos)</label>
+                        <input type="text" id="actaSeccion" class="form-control rounded-3" name="seccion" placeholder="Ej. 0450" required maxlength="6">
                     </div>
                     <div class="col-sm-6">
-                        <label class="form-label fw-semibold small">Tipo de Casilla</label>
-                        <select class="form-select rounded-3" name="casilla" required>
+                        <label for="actaCasilla" class="form-label fw-semibold small">Tipo de Casilla</label>
+                        <select id="actaCasilla" class="form-select rounded-3" name="casilla" required>
                             <option value="B">Básica (B)</option>
                             <option value="C1">Contigua 1 (C1)</option>
                             <option value="C2">Contigua 2 (C2)</option>
@@ -35,23 +37,23 @@
                 </div>
 
                 <div class="mb-4">
-                    <label class="form-label fw-semibold small">Fotografía del Acta / Sábana</label>
-                    <input type="file" class="form-control rounded-3" name="foto" accept="image/*" required id="fileInput">
-                    <div class="form-text" style="font-size: 0.75rem;">Formatos aceptados: JPG, PNG, WEBP. Máximo 15 MB.</div>
+                    <label for="fileInput" class="form-label fw-semibold small">Fotografía del Acta / Sábana</label>
+                    <input type="file" class="form-control rounded-3" name="foto" accept="image/jpeg,image/png,image/webp" required id="fileInput">
+                    <div class="form-text" style="font-size: 0.78rem;">Formatos aceptados para limpieza EXIF/GPS: JPG, PNG o WebP. Máximo 15 MB.</div>
                 </div>
 
                 <div id="previewContainer" class="mb-3 d-none text-center">
-                    <img id="imgPreview" class="img-fluid rounded-3 border shadow-sm" style="max-height: 250px;">
+                    <img id="imgPreview" alt="Vista previa del acta electoral seleccionada" class="img-fluid rounded-3 border shadow-sm" style="max-height: 250px;">
                 </div>
 
-                <button type="submit" class="btn btn-primary w-100 rounded-pill py-2 fw-semibold" id="btnSubmit">
-                    <i class="bi bi-cloud-arrow-up-fill me-1"></i>Subir y Asegurar Criptográficamente
+                <button type="submit" class="btn btn-primary w-100 rounded-pill py-2 fw-semibold btn-touch" id="btnSubmit">
+                    <i class="bi bi-cloud-arrow-up-fill me-1" aria-hidden="true"></i>Subir y Sanitizar Acta
                 </button>
             </form>
 
-            <div id="resultadoBox" class="mt-4 d-none alert alert-success rounded-3 border-0">
+            <div id="resultadoBox" class="mt-4 d-none alert alert-success rounded-3 border-0" role="status">
                 <div class="d-flex align-items-center gap-2 mb-2">
-                    <i class="bi bi-check-circle-fill fs-5 text-success"></i>
+                    <i class="bi bi-check-circle-fill fs-5 text-success" aria-hidden="true"></i>
                     <strong id="resMensaje">Acta recibida con éxito</strong>
                 </div>
                 <div class="small text-muted mb-1">Hash SHA-256 de Inmutabilidad:</div>
@@ -63,51 +65,5 @@
 {% endblock %}
 
 {% block scripts %}
-<script>
-const form = document.getElementById('formActa');
-const fileInput = document.getElementById('fileInput');
-const previewContainer = document.getElementById('previewContainer');
-const imgPreview = document.getElementById('imgPreview');
-const btnSubmit = document.getElementById('btnSubmit');
-const resultadoBox = document.getElementById('resultadoBox');
-const resHash = document.getElementById('resHash');
-const resMensaje = document.getElementById('resMensaje');
-
-fileInput.addEventListener('change', function() {
-    const file = this.files[0];
-    if (file) {
-        imgPreview.src = URL.createObjectURL(file);
-        previewContainer.classList.remove('d-none');
-    }
-});
-
-form.addEventListener('submit', async function(e) {
-    e.preventDefault();
-    btnSubmit.disabled = true;
-    btnSubmit.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Procesando y eliminando metadatos EXIF...';
-
-    const formData = new FormData(form);
-    try {
-        const res = await fetch('/api/electoral/actas', {
-            method: 'POST',
-            body: formData
-        });
-        const data = await res.json();
-        if (res.ok) {
-            resultadoBox.classList.remove('d-none');
-            resHash.textContent = data.hash_sha256;
-            resMensaje.textContent = data.mensaje;
-            form.reset();
-            previewContainer.classList.add('d-none');
-        } else {
-            alert('Error: ' + (data.detail || 'No se pudo subir el archivo'));
-        }
-    } catch (err) {
-        alert('Error de conexión con el nodo receptor.');
-    } finally {
-        btnSubmit.disabled = false;
-        btnSubmit.innerHTML = '<i class="bi bi-cloud-arrow-up-fill me-1"></i>Subir y Asegurar Criptográficamente';
-    }
-});
-</script>
+<script src="/assets/js/electoral.js"></script>
 {% endblock %}

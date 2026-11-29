@@ -1,0 +1,171 @@
+<!-- SECCIÓN 1: COMISIONES LEGISLATIVAS O GOBIERNO MUNICIPAL -->
+{% if politico.comisiones or (politico.nivel not in ['Municipal', 'Estatal'] and not ('Presidente' in (politico.cargo or '') or 'Gobernador' in (politico.cargo or ''))) %}
+<div class="card-civic p-4 mb-4 border">
+    <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+        <h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2 text-dark">
+            <i class="bi bi-briefcase-fill text-primary" aria-hidden="true"></i>
+            Comisiones Legislativas ({{ politico.comisiones|length if politico.comisiones else 0 }})
+        </h2>
+        <span class="badge bg-light text-secondary border small">Toca para explorar</span>
+    </div>
+
+    {% if not politico.comisiones %}
+        <p class="text-muted small mb-0">Sin asignación de comisiones reportada en el SIL para el periodo consultado.</p>
+    {% else %}
+        <div class="list-group list-group-flush">
+            {% for com in politico.comisiones %}
+            {% set comNombre = com.comision or com.nombre or '' %}
+            {% set comSlug = com.slug or comNombre|lower|replace(' ', '-')|replace('.', '')|replace('(', '')|replace(')', '') %}
+            {% set puesto = com.puesto or 'Integrante' %}
+            {% set esPresid = 'PRESID' in puesto|upper %}
+            {% set esSecret = 'SECRET' in puesto|upper %}
+            {% set badgeClass = 'bg-warning-subtle text-dark border border-warning-subtle' if esPresid else ('bg-primary-subtle text-primary border border-primary-subtle' if esSecret else 'bg-light text-secondary border') %}
+            {% set comLegParam = ('?leg=' ~ legislatura) if legislatura and legislatura != 66 else '' %}
+            <a href="/comisiones/{{ comSlug }}{{ comLegParam }}" class="list-group-item px-0 py-3 d-flex align-items-center justify-content-between text-decoration-none hover-bg-subtle">
+                <div class="min-w-0 pe-2">
+                    <div class="fw-semibold text-dark small mb-1">{{ comNombre }}</div>
+                    <div class="text-secondary" style="font-size: 0.74rem;">
+                        Cargo: <strong>{{ puesto }}</strong> &bull; Periodo: {{ com.fecha_inicio or 'Inicio' }} al {{ com.fecha_fin or 'Fin' }}
+                    </div>
+                </div>
+                <div class="d-flex align-items-center gap-2 flex-shrink-0">
+                    <span class="badge rounded-pill px-3 py-2 {{ badgeClass }} small">
+                        {{ puesto }}
+                    </span>
+                    <i class="bi bi-chevron-right text-muted small" aria-hidden="true"></i>
+                </div>
+            </a>
+            {% endfor %}
+        </div>
+    {% endif %}
+</div>
+{% elif politico.nivel == 'Municipal' or (politico.cargo and 'Presidente' in politico.cargo) %}
+<!-- GESTIÓN Y CABILDO MUNICIPAL -->
+<div class="card-civic p-4 mb-4 border bg-white shadow-xs">
+    <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+        <h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2 text-dark">
+            <i class="bi bi-bank text-primary" aria-hidden="true"></i>
+            Gobierno y Cabildo Municipal
+        </h2>
+        <span class="badge bg-success-subtle text-success border border-success-subtle small">
+            <i class="bi bi-circle-fill me-1" style="font-size: 0.45rem;" aria-hidden="true"></i>Poder Ejecutivo Local
+        </span>
+    </div>
+    <div class="p-3 bg-light rounded-3 border">
+        <div class="row g-3">
+            <div class="col-sm-6">
+                <span class="text-secondary small d-block">Municipio / Demarcación:</span>
+                <strong class="text-dark fs-6">{{ politico.municipio or politico.distrito or 'Municipio' }}</strong>
+            </div>
+            <div class="col-sm-6">
+                <span class="text-secondary small d-block">Entidad Federativa:</span>
+                <strong class="text-dark fs-6">{{ politico.entidad }}</strong>
+            </div>
+            <div class="col-sm-6">
+                <span class="text-secondary small d-block">Periodo Constitucional:</span>
+                <strong class="text-dark">{{ politico.periodo or 'Sin especificar' }}</strong>
+            </div>
+            <div class="col-sm-6">
+                <span class="text-secondary small d-block">Principio de Elección:</span>
+                <strong class="text-dark">{{ politico.principio_eleccion or 'Mayoría Relativa (Voto Popular Directo)' }}</strong>
+            </div>
+        </div>
+        <div class="mt-3 pt-3 border-top text-secondary small" style="font-size: 0.77rem; line-height: 1.45;">
+            <i class="bi bi-shield-check text-primary me-1" aria-hidden="true"></i>
+            Conforme al <strong>Artículo 115 Constitucional</strong>, como titular del Poder Ejecutivo Municipal encabeza la administración pública local, la prestación de servicios municipales y la presidencia del H. Cabildo del Ayuntamiento.
+        </div>
+    </div>
+</div>
+{% endif %}
+
+<!-- SECCIÓN 2: LÍNEA DE TIEMPO Y CARGOS + ESTUDIOS -->
+<div class="card-civic p-4 mb-4 border">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2 text-dark">
+            <i class="bi bi-clock-history text-primary" aria-hidden="true"></i>
+            Línea de Tiempo y Cargos ({{ politico.linea_tiempo|length if politico.linea_tiempo else 0 }})
+        </h2>
+    </div>
+
+    {% if unique_parties %}
+    <div class="p-2 px-3 mb-3 bg-light rounded-3 border d-flex align-items-center flex-wrap gap-2">
+        <span class="text-secondary fw-semibold d-inline-flex align-items-center gap-1" style="font-size: 0.74rem;">
+            <i class="bi bi-diagram-3-fill text-primary" aria-hidden="true"></i>
+            {{ 'Partidos en su trayectoria:' if unique_parties|length > 1 else 'Filiación partidista:' }}
+        </span>
+        <div class="d-flex align-items-center gap-1 flex-wrap">
+            {% for p_info in unique_parties %}
+                {{ party_timeline_badge_func(p_info.nombre, p_info.es_actual)|safe }}
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+
+    {% if not politico.linea_tiempo %}
+        <p class="text-secondary small mb-0">Sin cargos o trayectoria previa reportada en la ficha oficial.</p>
+    {% else %}
+        <div class="timeline-track mt-2">
+            {% for h in politico.linea_tiempo %}
+            {% set p_cargo = h.partido or (politico.partido if h.es_cargo_actual else none) %}
+            {% set p_color = party_color_func(p_cargo) if p_cargo else none %}
+            {% set node_style = "--node-color: " ~ p_color ~ "; --node-ring: " ~ p_color ~ "33;" if p_color else "--node-color: #94A3B8; --node-ring: #E2E8F0;" %}
+            <div class="timeline-node {{ 'reciente' if h.es_cargo_actual or h.es_reciente else '' }}" style="{{ node_style }}">
+                <div class="d-flex align-items-center gap-2 mb-1 flex-wrap">
+                    <span class="text-secondary fw-bold" style="font-size: 0.76rem;">
+                        {{ h.periodo }}
+                    </span>
+
+                    {% if p_cargo %}
+                        {{ party_timeline_badge_func(p_cargo, h.es_cargo_actual)|safe }}
+                    {% endif %}
+
+                    {% if h.es_cargo_actual %}
+                        {% if h.en_licencia or politico.tiene_licencia %}
+                        <span class="badge bg-warning text-dark py-1 px-2 border border-warning shadow-sm d-inline-flex align-items-center gap-1" style="font-size: 0.72rem;">
+                            <i class="bi bi-pause-circle-fill text-dark" style="font-size: 0.55rem;" aria-hidden="true"></i> En Licencia (Separación)
+                        </span>
+                        {% elif politico.tipo_cargo == 'Suplente' %}
+                        <span class="badge bg-success-subtle text-success py-1 px-2 border border-success-subtle d-inline-flex align-items-center gap-1" style="font-size: 0.72rem;">
+                            <i class="bi bi-circle-fill text-success" style="font-size: 0.45rem;" aria-hidden="true"></i> Suplente en Funciones
+                        </span>
+                        {% else %}
+                        <span class="badge bg-success-subtle text-success py-1 px-2 border border-success-subtle d-inline-flex align-items-center gap-1" style="font-size: 0.72rem;">
+                            <i class="bi bi-circle-fill text-success" style="font-size: 0.45rem;" aria-hidden="true"></i> Cargo Actual
+                        </span>
+                        {% endif %}
+                    {% endif %}
+                </div>
+                <div class="small text-dark fw-medium">{{ h.experiencia }}</div>
+            </div>
+            {% endfor %}
+        </div>
+    {% endif %}
+
+    <!-- Estudios y Formación Académica -->
+    {% if politico.escolaridad_items %}
+    <div class="mt-4 pt-3 border-top">
+        <h3 class="h6 fw-bold text-dark mb-2 d-flex align-items-center gap-2">
+            <i class="bi bi-mortarboard-fill text-primary" aria-hidden="true"></i>
+            Estudios y Formación Académica:
+        </h3>
+        <ul class="list-unstyled mb-0">
+            {% for e in politico.escolaridad_items %}
+            {% set exp = e.experiencia or '' %}
+            {% set normExp = exp|lower %}
+            {% set esTruncaItem = 'trunca' in normExp or 'trunco' in normExp or 'pasante' in normExp or 'inconcluso' in normExp %}
+            <li class="small text-dark mb-2 d-flex align-items-start gap-2">
+                <i class="bi bi-dot text-primary fs-5 lh-1" aria-hidden="true"></i>
+                <div>
+                    <span>{{ exp }}</span>
+                    {% if esTruncaItem %}
+                    <span class="badge bg-warning-subtle text-dark border border-warning-subtle ms-1" style="font-size: 0.72rem;">
+                        <i class="bi bi-exclamation-triangle" aria-hidden="true"></i> Trunca / Pasante
+                    </span>
+                    {% endif %}
+                </div>
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+    {% endif %}
+</div>

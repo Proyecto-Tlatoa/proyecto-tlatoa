@@ -1,4 +1,4 @@
-use std::path::PathBuf;
+use std::path::{Component, Path, PathBuf};
 use std::sync::Arc;
 use std::thread;
 use std::time::Duration;
@@ -6,6 +6,55 @@ use tiny_http::{Header, Response, Server, StatusCode};
 use tlatoa_core::TlatoaEngine;
 
 const UI_HTML: &str = include_str!("ui.html");
+
+fn collect_static_dirs(rel_dir: &str) -> Vec<PathBuf> {
+    let mut dirs = Vec::new();
+    if let Ok(exe_path) = std::env::current_exe() {
+        if let Some(exe_dir) = exe_path.parent() {
+            dirs.push(exe_dir.join(rel_dir));
+            dirs.push(exe_dir.join("..").join(rel_dir));
+            dirs.push(exe_dir.join("../..").join(rel_dir));
+        }
+    }
+    dirs.push(PathBuf::from(rel_dir));
+    dirs
+}
+
+fn resolve_safe_static_file(base_dirs: &[PathBuf], raw_sub: &str) -> Option<PathBuf> {
+    let clean_sub = raw_sub.split('?').next().unwrap_or("");
+    if clean_sub.is_empty()
+        || clean_sub.starts_with('/')
+        || clean_sub.starts_with('\\')
+        || clean_sub.contains("..")
+        || clean_sub.contains('\\')
+    {
+        return None;
+    }
+
+    let rel_path = Path::new(clean_sub);
+    if rel_path.is_absolute() {
+        return None;
+    }
+    for comp in rel_path.components() {
+        if !matches!(comp, Component::Normal(_)) {
+            return None;
+        }
+    }
+
+    for base in base_dirs {
+        let Ok(canon_base) = std::fs::canonicalize(base) else {
+            continue;
+        };
+        let candidate = canon_base.join(rel_path);
+        let Ok(canon_file) = std::fs::canonicalize(&candidate) else {
+            continue;
+        };
+        if canon_file.starts_with(&canon_base) && canon_file.is_file() {
+            return Some(canon_file);
+        }
+    }
+    None
+}
 
 fn find_database_path() -> PathBuf {
     // 1. Argumento CLI --db <ruta>
@@ -215,7 +264,7 @@ fn main() {
                 "ok": !engine.is_fallback(),
                 "fallback_mode": engine.is_fallback(),
                 "total_records": engine.total_records(),
-                "db_path": db_path.display().to_string()
+                "version": "1.0.0-alpha"
             });
             let response =
                 Response::from_string(status_body.to_string()).with_header(header_json.clone());
@@ -227,7 +276,8 @@ fn main() {
             let query = parse_query_param(&url, "q").unwrap_or_default();
             let limit = parse_query_param(&url, "limit")
                 .and_then(|l| l.parse::<usize>().ok())
-                .unwrap_or(40);
+                .unwrap_or(40)
+                .clamp(1, 100);
 
             let results = engine.search(&query, limit).unwrap_or_default();
             let json_body = serde_json::json!({
@@ -252,22 +302,18 @@ fn main() {
         }
 
         if url.starts_with("/photos/") || url.starts_with("/storage/raw/photos/") {
-            let sub = if let Some(stripped) = url.strip_prefix("/photos/") {
-                stripped
-            } else if let Some(stripped) = url.strip_prefix("/storage/raw/photos/") {
-                stripped
-            } else {
-                ""
-            };
-            let photo_path = PathBuf::from("storage/raw/photos").join(sub.split('?').next().unwrap_or(""));
-            if photo_path.exists() {
+            let sub = url
+                .strip_prefix("/photos/")
+                .or_else(|| url.strip_prefix("/storage/raw/photos/"))
+                .unwrap_or("");
+            let photo_dirs = collect_static_dirs("storage/raw/photos");
+            if let Some(photo_path) = resolve_safe_static_file(&photo_dirs, sub) {
                 if let Ok(bytes) = std::fs::read(&photo_path) {
-                    let mime = if photo_path.extension().map_or(false, |ext| ext == "png") {
-                        "image/png"
-                    } else if photo_path.extension().map_or(false, |ext| ext == "svg") {
-                        "image/svg+xml"
-                    } else {
-                        "image/jpeg"
+                    let mime = match photo_path.extension().and_then(|e| e.to_str()) {
+                        Some("png") => "image/png",
+                        Some("svg") => "image/svg+xml",
+                        Some("webp") => "image/webp",
+                        _ => "image/jpeg",
                     };
                     if let Ok(header_img) = Header::from_bytes(&b"Content-Type"[..], mime.as_bytes()) {
                         let response = Response::from_data(bytes).with_header(header_img);
@@ -279,16 +325,16 @@ fn main() {
         }
 
         if url.starts_with("/assets/") {
-            let sub = url.trim_start_matches("/assets/").split('?').next().unwrap_or("");
-            let asset_path = PathBuf::from("assets").join(sub);
-            if asset_path.exists() {
+            let sub = url.strip_prefix("/assets/").unwrap_or("");
+            let asset_dirs = collect_static_dirs("assets");
+            if let Some(asset_path) = resolve_safe_static_file(&asset_dirs, sub) {
                 if let Ok(bytes) = std::fs::read(&asset_path) {
-                    let mime = if asset_path.extension().map_or(false, |ext| ext == "png") {
-                        "image/png"
-                    } else if asset_path.extension().map_or(false, |ext| ext == "svg") {
-                        "image/svg+xml"
-                    } else {
-                        "application/octet-stream"
+                    let mime = match asset_path.extension().and_then(|e| e.to_str()) {
+                        Some("png") => "image/png",
+                        Some("svg") => "image/svg+xml",
+                        Some("css") => "text/css; charset=utf-8",
+                        Some("js") => "application/javascript; charset=utf-8",
+                        _ => "application/octet-stream",
                     };
                     if let Ok(header_asset) = Header::from_bytes(&b"Content-Type"[..], mime.as_bytes()) {
                         let response = Response::from_data(bytes).with_header(header_asset);

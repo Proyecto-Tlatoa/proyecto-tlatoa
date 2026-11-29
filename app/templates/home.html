@@ -5,35 +5,30 @@
 {% endblock %}
 
 {% block content %}
-<!-- Hero Section Renovado: Comunidad Cívica + Alcance Multinivel + Datos Oficiales -->
 <div class="text-center py-4 py-md-5 mb-4">
     <div class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill bg-primary-subtle text-primary small fw-semibold mb-3 shadow-2xs">
-        <i class="bi bi-people-fill"></i> Iniciativa cívica mantenida por la comunidad &bull; Datos 100% oficiales y verificables
+        <i class="bi bi-people-fill" aria-hidden="true"></i> Iniciativa cívica abierta &bull; Datos 100% oficiales y verificables
     </div>
-    <h1 class="display-5 fw-bold text-dark mb-2">
-        {{ app_name }}
-    </h1>
+    <h1 class="display-5 fw-bold text-dark mb-2">{{ app_name }}</h1>
     <p class="fs-4 text-dark fw-semibold mb-2" style="letter-spacing: -0.02em;">
         Radiografía ciudadana de Gobernadores, Alcaldes, Diputados y Senadores
     </p>
     <p class="lead text-secondary mx-auto mb-3" style="max-width: 760px; font-size: 1.05rem;">
-        Plataforma independiente de datos abiertos mantenida por la comunidad cívica. Monitorea y audita la trayectoria, bancadas y escolaridad de más de <strong>{{ total_politicos_master if total_politicos_master else 4386 }} servidores públicos</strong> en los 32 estados. Toda la información es extraída de fuentes oficiales primarias y comprobable registro por registro.
+        Plataforma independiente de datos abiertos. Monitorea trayectoria, bancadas y escolaridad de <strong>{{ "{:,}".format(total_politicos_master) }} servidores públicos</strong> en los 32 estados con fuentes oficiales verificables.
     </p>
 
-    <!-- Llamado a la Comunidad de Desarrolladores -->
     <div class="mb-4">
-        <a href="https://github.com/Proyecto-Tlatoa/proyecto-tlatoa" target="_blank" rel="noopener" class="d-inline-flex align-items-center gap-2 text-decoration-none bg-white border rounded-pill px-3 py-1 text-secondary small shadow-2xs hover-text-primary">
-            <i class="bi bi-github text-dark"></i>
-            <span>¿Eres desarrollador y quieres contribuir?</span>
+        <a href="https://github.com/Proyecto-Tlatoa/proyecto-tlatoa" target="_blank" rel="noopener noreferrer" class="d-inline-flex align-items-center gap-2 text-decoration-none bg-white border rounded-pill px-3 py-2 text-secondary small shadow-2xs btn-touch">
+            <i class="bi bi-github text-dark" aria-hidden="true"></i>
+            <span>¿Quieres auditar el código o contribuir?</span>
             <span class="text-primary fw-semibold d-inline-flex align-items-center gap-1">
-                Repositorio en GitHub <i class="bi bi-box-arrow-up-right" style="font-size: 0.72rem;"></i>
+                Repositorio en GitHub <i class="bi bi-box-arrow-up-right" style="font-size: 0.72rem;" aria-hidden="true"></i>
             </span>
         </a>
     </div>
 
-    <!-- Barra de Búsqueda Spotlight Front & Center (Accesible WCAG) -->
     <div class="mx-auto" style="max-width: 620px;">
-        <button type="button" class="btn w-100 card-civic p-2 d-flex align-items-center gap-2 shadow-sm border text-start" onclick="document.getElementById('btnOpenSpotlight').click();" aria-label="Abrir buscador rápido universal">
+        <button type="button" class="btn w-100 card-civic p-2 d-flex align-items-center gap-2 shadow-sm border text-start btn-touch" data-open-spotlight="1" aria-label="Abrir buscador rápido universal">
             <i class="bi bi-search text-primary fs-5 ms-2" aria-hidden="true"></i>
             <span class="text-secondary small flex-grow-1 text-start">
                 Buscar por político, municipio, alcaldía, estado o partido...
@@ -41,54 +36,51 @@
             <kbd class="bg-light border text-muted px-2 py-1 small me-2">Ctrl+K</kbd>
         </button>
 
-        <!-- Tira de Fuentes Verificables (Trust Strip) -->
-        <div class="d-flex align-items-center justify-content-center gap-2 gap-md-3 flex-wrap text-muted small mt-2" style="font-size: 0.76rem;">
-            <span class="d-inline-flex align-items-center gap-1"><i class="bi bi-patch-check-fill text-success"></i> <strong>SIL / SEGOB</strong></span>
-            <span class="text-muted opacity-50">&bull;</span>
-            <span class="d-inline-flex align-items-center gap-1"><i class="bi bi-bank text-primary"></i> <strong>Congreso de la Unión</strong></span>
-            <span class="text-muted opacity-50">&bull;</span>
-            <span class="d-inline-flex align-items-center gap-1"><i class="bi bi-building text-info"></i> <strong>INE</strong></span>
-            <span class="text-muted opacity-50">&bull;</span>
-            <a href="/metodologia" class="text-primary text-decoration-none small d-inline-flex align-items-center gap-1" style="font-size: 0.76rem;">
-                <i class="bi bi-shield-check"></i> Metodología y Fuentes ↗
+        <div class="d-flex align-items-center justify-content-center gap-2 gap-md-3 flex-wrap text-muted small mt-2" style="font-size: 0.78rem;">
+            <span class="d-inline-flex align-items-center gap-1"><i class="bi bi-patch-check-fill text-success" aria-hidden="true"></i> <strong>SIL / SEGOB</strong></span>
+            <span class="text-muted opacity-50" aria-hidden="true">&bull;</span>
+            <span class="d-inline-flex align-items-center gap-1"><i class="bi bi-bank text-primary" aria-hidden="true"></i> <strong>Congreso de la Unión</strong></span>
+            <span class="text-muted opacity-50" aria-hidden="true">&bull;</span>
+            <span class="d-inline-flex align-items-center gap-1"><i class="bi bi-building text-accessible-info" aria-hidden="true"></i> <strong>INE</strong></span>
+            <span class="text-muted opacity-50" aria-hidden="true">&bull;</span>
+            <a href="/metodologia" class="text-primary text-decoration-none small d-inline-flex align-items-center gap-1">
+                <i class="bi bi-shield-check" aria-hidden="true"></i> Metodología y Fuentes ↗
             </a>
         </div>
 
-        <!-- Accesos Rápidos Populares y Multinivel -->
-        <div class="d-flex align-items-center justify-content-center gap-2 flex-wrap mt-3" style="font-size: 0.8rem;">
+        <div class="d-flex align-items-center justify-content-center gap-2 flex-wrap mt-3" style="font-size: 0.82rem;">
             <span class="text-muted small">Explorar directo:</span>
-            <a href="/politicos" class="badge bg-primary text-white text-decoration-none py-1 px-2 shadow-xs">
-                <i class="bi bi-people-fill me-1"></i>Directorio (+{{ total_politicos_master if total_politicos_master else 4386 }})
+            <a href="/politicos" class="badge bg-primary text-white text-decoration-none py-2 px-3 rounded-pill shadow-xs">
+                <i class="bi bi-people-fill me-1" aria-hidden="true"></i>Directorio ({{ "{:,}".format(total_politicos_master) }})
             </a>
-            <a href="/presidentes" class="badge bg-white text-secondary border text-decoration-none py-1 px-2">
-                <i class="bi bi-person-badge text-dark me-1"></i>Presidentes
+            <a href="/presidentes" class="badge bg-white text-dark border text-decoration-none py-2 px-3 rounded-pill">
+                <i class="bi bi-person-badge me-1" aria-hidden="true"></i>Presidentes
             </a>
-            <a href="/politicos?cargo=gobernador" class="badge bg-white text-secondary border text-decoration-none py-1 px-2">
-                <i class="bi bi-shield-shaded text-danger me-1"></i>Gobernadores
+            <a href="/politicos?cargo=gobernador" class="badge bg-white text-dark border text-decoration-none py-2 px-3 rounded-pill">
+                <i class="bi bi-shield-shaded text-danger me-1" aria-hidden="true"></i>Gobernadores
             </a>
-            <a href="/politicos?cargo=alcalde" class="badge bg-white text-secondary border text-decoration-none py-1 px-2">
-                <i class="bi bi-houses text-warning-emphasis me-1"></i>Alcaldes y Cabildos
+            <a href="/politicos?cargo=alcalde" class="badge bg-white text-dark border text-decoration-none py-2 px-3 rounded-pill">
+                <i class="bi bi-houses text-accessible-warning me-1" aria-hidden="true"></i>Alcaldes y Cabildos
             </a>
-            <a href="/politicos?cargo=diputado_federal" class="badge bg-white text-secondary border text-decoration-none py-1 px-2">
-                <i class="bi bi-bank text-primary me-1"></i>Congreso Federal
+            <a href="/politicos?cargo=diputado_federal" class="badge bg-white text-dark border text-decoration-none py-2 px-3 rounded-pill">
+                <i class="bi bi-bank text-primary me-1" aria-hidden="true"></i>Congreso Federal
             </a>
-            <a href="/estudios" class="badge bg-white text-secondary border text-decoration-none py-1 px-2">
-                <i class="bi bi-mortarboard text-secondary me-1"></i>Escolaridad
+            <a href="/estudios" class="badge bg-white text-dark border text-decoration-none py-2 px-3 rounded-pill">
+                <i class="bi bi-mortarboard text-secondary me-1" aria-hidden="true"></i>Escolaridad
             </a>
         </div>
     </div>
 </div>
 
-<!-- Métricas Rápidas del Observatorio (+4,380 / 32 / 790+ / 628) -->
 <div class="row g-3 mb-5 text-center">
     <div class="col-6 col-md-3">
         <a href="/politicos" class="text-decoration-none text-dark">
             <div class="card-civic p-3 h-100">
-                <div class="h3 fw-bold text-dark mb-0">+{{ total_politicos_master if total_politicos_master else 4386 }}</div>
+                <div class="h3 fw-bold text-dark mb-0">{{ "{:,}".format(total_politicos_master) }}</div>
                 <div class="text-muted small">Servidores Auditados</div>
-                <div class="text-secondary mt-1 d-flex align-items-center justify-content-center gap-1" style="font-size: 0.72rem;">
+                <div class="text-secondary mt-1 d-flex align-items-center justify-content-center gap-1" style="font-size: 0.74rem;">
                     <span>Historial y en funciones</span>
-                    <i class="bi bi-arrow-right-short text-primary"></i>
+                    <i class="bi bi-arrow-right-short text-primary" aria-hidden="true"></i>
                 </div>
             </div>
         </a>
@@ -98,20 +90,18 @@
             <div class="card-civic p-3 h-100">
                 <div class="h3 fw-bold text-dark mb-0">32</div>
                 <div class="text-muted small">Estados y Gobiernos</div>
-                <div class="text-secondary mt-1 d-flex align-items-center justify-content-center gap-1" style="font-size: 0.72rem;">
-                    <span>Gobernadores y Congresos &darr;</span>
-                </div>
+                <div class="text-secondary mt-1" style="font-size: 0.74rem;">Gobernadores y Congresos &darr;</div>
             </div>
         </a>
     </div>
     <div class="col-6 col-md-3">
         <a href="/politicos?cargo=alcalde" class="text-decoration-none text-dark">
             <div class="card-civic p-3 h-100">
-                <div class="h3 fw-bold text-dark mb-0">790+</div>
-                <div class="text-muted small">Alcaldías y Cabildos</div>
-                <div class="text-secondary mt-1 d-flex align-items-center justify-content-center gap-1" style="font-size: 0.72rem;">
-                    <span>Presidencias y ediles</span>
-                    <i class="bi bi-arrow-right-short text-primary"></i>
+                <div class="h3 fw-bold text-dark mb-0">2,474</div>
+                <div class="text-muted small">Alcaldías y Municipios</div>
+                <div class="text-secondary mt-1 d-flex align-items-center justify-content-center gap-1" style="font-size: 0.74rem;">
+                    <span>Presidencias municipales</span>
+                    <i class="bi bi-arrow-right-short text-primary" aria-hidden="true"></i>
                 </div>
             </div>
         </a>
@@ -121,34 +111,29 @@
             <div class="card-civic p-3 h-100">
                 <div class="h3 fw-bold text-dark mb-0">628</div>
                 <div class="text-muted small">Congreso de la Unión</div>
-                <div class="text-secondary mt-1 d-flex align-items-center justify-content-center gap-1" style="font-size: 0.72rem;">
-                    <span>500 Diputados &bull; 128 Senadores</span>
-                </div>
+                <div class="text-secondary mt-1" style="font-size: 0.74rem;">500 Diputados &bull; 128 Senadores</div>
             </div>
         </a>
     </div>
 </div>
 
-<!-- Mapa Político de México (32 Estados Interactivos SVG) -->
-<!-- Mapa Político de México Multinivel (32 Estados Interactivos SVG) -->
 <div class="mapa-mexico-container card-civic p-3 p-md-4 mb-5 position-relative" id="seccion-mapa">
-    <!-- Barra de Píldoras Táctiles Mobile-First -->
     <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3 pb-2 border-bottom">
-        <div class="mapa-capas-nav d-flex align-items-center gap-2 overflow-x-auto py-1 w-100 w-md-auto" style="scrollbar-width: none; -webkit-overflow-scrolling: touch;">
-            <button type="button" class="btn btn-sm rounded-pill px-3 py-2 fw-semibold d-inline-flex align-items-center gap-2 text-nowrap capa-pill btn-primary shadow-xs" data-capa="gobernadores">
-                <i class="bi bi-person-badge-fill"></i>
+        <div class="mapa-capas-nav d-flex align-items-center gap-2 overflow-x-auto py-1 w-100 w-md-auto" role="group" aria-label="Capas de poder político">
+            <button type="button" class="btn btn-sm rounded-pill px-3 py-2 fw-semibold d-inline-flex align-items-center gap-2 text-nowrap capa-pill btn-primary btn-touch" data-capa="gobernadores" aria-pressed="true">
+                <i class="bi bi-person-badge-fill" aria-hidden="true"></i>
                 <span>Gobernadores</span>
             </button>
-            <button type="button" class="btn btn-sm rounded-pill px-3 py-2 fw-semibold d-inline-flex align-items-center gap-2 text-nowrap capa-pill btn-light text-dark border" data-capa="alcaldias">
-                <i class="bi bi-building"></i>
+            <button type="button" class="btn btn-sm rounded-pill px-3 py-2 fw-semibold d-inline-flex align-items-center gap-2 text-nowrap capa-pill btn-light text-dark border btn-touch" data-capa="alcaldias" aria-pressed="false">
+                <i class="bi bi-building" aria-hidden="true"></i>
                 <span>Alcaldías</span>
             </button>
-            <button type="button" class="btn btn-sm rounded-pill px-3 py-2 fw-semibold d-inline-flex align-items-center gap-2 text-nowrap capa-pill btn-light text-dark border" data-capa="congresos_locales">
-                <i class="bi bi-journal-bookmark-fill"></i>
+            <button type="button" class="btn btn-sm rounded-pill px-3 py-2 fw-semibold d-inline-flex align-items-center gap-2 text-nowrap capa-pill btn-light text-dark border btn-touch" data-capa="congresos_locales" aria-pressed="false">
+                <i class="bi bi-journal-bookmark-fill" aria-hidden="true"></i>
                 <span>Congresos Locales</span>
             </button>
-            <button type="button" class="btn btn-sm rounded-pill px-3 py-2 fw-semibold d-inline-flex align-items-center gap-2 text-nowrap capa-pill btn-light text-dark border" data-capa="federal">
-                <i class="bi bi-bank"></i>
+            <button type="button" class="btn btn-sm rounded-pill px-3 py-2 fw-semibold d-inline-flex align-items-center gap-2 text-nowrap capa-pill btn-light text-dark border btn-touch" data-capa="federal" aria-pressed="false">
+                <i class="bi bi-bank" aria-hidden="true"></i>
                 <span>Congreso Federal</span>
             </button>
         </div>
@@ -158,45 +143,47 @@
                 Poder Ejecutivo Estatal (32)
             </span>
             <span class="badge bg-success-subtle text-success border border-success-subtle px-2 py-1 d-inline-flex align-items-center gap-1">
-                <i class="bi bi-patch-check-fill"></i> 100% Verificado
+                <i class="bi bi-patch-check-fill" aria-hidden="true"></i> Fuentes Oficiales
             </span>
         </div>
     </div>
 
-    <!-- Encabezado del Mapa Dinámico -->
     <div class="mb-3 text-start">
         <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
             <div>
                 <h2 class="h5 fw-bold mb-1 d-flex align-items-center gap-2" id="mapaTitulo">
-                    <i class="bi bi-geo-alt-fill text-danger"></i>
+                    <i class="bi bi-geo-alt-fill text-danger" aria-hidden="true"></i>
                     <span>Gobernadores y Jefatura de Gobierno</span>
                 </h2>
                 <p class="text-secondary small mb-0" id="mapaDescripcion">
-                    Titulares del Poder Ejecutivo Estatal electos democráticamente en las 32 entidades federativas de México.
+                    Titulares del Poder Ejecutivo Estatal en las 32 entidades federativas de México.
                 </p>
-            </div>
-            <div class="d-none d-md-flex align-items-center gap-2 small">
-                <span class="badge bg-light text-secondary border px-2 py-1" id="badgeCapaActiva">
-                    Poder Ejecutivo Estatal (32)
-                </span>
-                <span class="badge bg-success-subtle text-success border border-success-subtle px-2 py-1 d-inline-flex align-items-center gap-1">
-                    <i class="bi bi-patch-check-fill"></i> 100% Verificado
-                </span>
             </div>
         </div>
 
-        <!-- Barra de Distribución Partidista (Chips Interactivos) -->
+        <!-- Selector accesible de estado (ideal para móvil y teclado) -->
+        <div class="d-lg-none mb-2">
+            <label for="selectorEstadoMovil" class="form-label small fw-semibold text-secondary mb-1">
+                Seleccionar entidad federativa directamente:
+            </label>
+            <select id="selectorEstadoMovil" class="form-select form-select-sm" aria-label="Seleccionar entidad federativa">
+                {% for st in mexico_paths %}
+                    <option value="{{ st.slug }}" {% if st.slug == default_estado.slug %}selected{% endif %}>{{ st.name }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
         <div class="party-distribution-bar p-2 px-3 rounded-3 border d-flex align-items-center justify-content-between flex-wrap gap-2" id="fuerzaMayoritariaWrapper">
             <div class="d-flex align-items-center gap-2 flex-wrap">
                 <span class="text-secondary fw-semibold small d-flex align-items-center gap-1 me-1" style="font-size: 0.78rem;" id="labelFuerzaMayoritaria">
-                    <i class="bi bi-pie-chart-fill text-primary"></i>
+                    <i class="bi bi-pie-chart-fill text-primary" aria-hidden="true"></i>
                     <span>Fuerza gobernante:</span>
                 </span>
                 <div class="d-flex align-items-center gap-2 flex-wrap" id="fuerzaMayoritariaContainer">
                     {% if capas_mapa and capas_mapa.gobernadores %}
                         {% for pName, stCount in capas_mapa.gobernadores.fuerza_nacional %}
                         {% set shortName = "MC" if "Ciudadano" in pName else ("PVEM" if "Verde" in pName else ("PT" if "Trabajo" in pName else pName)) %}
-                        <button type="button" class="party-kpi-chip" data-party="{{ pName }}" title="Filtrar por {{ pName }} en el mapa">
+                        <button type="button" class="party-kpi-chip" data-party="{{ pName }}" aria-pressed="false" aria-label="Filtrar por {{ pName }} en el mapa">
                             <span class="party-kpi-dot" style="background-color: {{ party_color_func(pName) }};"></span>
                             <span class="party-kpi-name">{{ shortName }}</span>
                             <span class="party-kpi-count">{{ stCount }}</span>
@@ -206,19 +193,22 @@
                 </div>
             </div>
             <div class="d-flex align-items-center gap-2">
-                <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill py-0 px-2 d-none align-items-center gap-1 shadow-none" id="btnLimpiarFiltroPartidos" style="font-size: 0.72rem;" title="Restaurar todas las entidades">
-                    <i class="bi bi-arrow-counterclockwise"></i>
+                <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3 d-none align-items-center gap-1 btn-touch" id="btnLimpiarFiltroPartidos">
+                    <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i>
                     <span>Limpiar filtro</span>
                 </button>
-                <div class="small text-muted d-none d-lg-flex align-items-center gap-1" id="hintFiltroPartidos" style="font-size: 0.73rem;">
-                    <i class="bi bi-hand-index-thumb text-primary"></i>
+                <div class="small text-muted d-none d-lg-flex align-items-center gap-1" id="hintFiltroPartidos" style="font-size: 0.75rem;">
+                    <i class="bi bi-hand-index-thumb text-primary" aria-hidden="true"></i>
                     <span>Haz clic en un partido para aislar sus entidades</span>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- Layout Split-View: Mapa SVG (Izq) + Overview Card Adaptativa (Der) -->
+    {% set gov_default = capas_mapa.gobernadores.estados.get(default_estado.slug, {}) if capas_mapa and capas_mapa.gobernadores else {} %}
+    {% set def_party = gov_default.get('partido_mayoria', 'Sin datos') %}
+    {% set def_meta = party_meta_func(def_party) %}
+
     <div class="row g-4 align-items-center">
         <div class="col-lg-8">
             <div class="map-svg-wrapper position-relative mx-auto">
@@ -228,73 +218,63 @@
         </div>
 
         <div class="col-lg-4">
-            <div class="card-civic p-4 border bg-white shadow-xs text-start" id="estadoOverviewCard" style="border-radius: 18px;">
-                <div class="d-flex align-items-center justify-content-between mb-2">
+            <div class="card-civic p-4 border bg-white shadow-xs text-start" id="estadoOverviewCard" aria-live="polite" style="border-radius: 18px;">
+                <div class="d-flex align-items-center justify-content-between mb-2 gap-2">
                     <span class="badge bg-light text-secondary border small" id="cardCapaBadge">Poder Ejecutivo Estatal</span>
-                    <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill py-0 px-2 d-inline-flex align-items-center gap-1 shadow-none" id="btnLimpiarFiltro" style="font-size: 0.72rem;" title="Restaurar mapa y limpiar filtros">
-                        <i class="bi bi-arrow-counterclockwise"></i>
-                        <span>Limpiar filtro</span>
+                    <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3 d-inline-flex align-items-center gap-1 btn-touch" id="btnLimpiarFiltro">
+                        <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i>
+                        <span>Restaurar</span>
                     </button>
                 </div>
 
-                <h3 class="h5 fw-bold text-dark mb-1" id="cardEstadoNombre">
-                    Baja California
-                </h3>
-                <div class="text-secondary small mb-3" id="cardEstadoSubtitulo">
-                    Poder Ejecutivo Estatal
-                </div>
+                <h3 class="h5 fw-bold text-dark mb-1" id="cardEstadoNombre">{{ default_estado.nombre }}</h3>
+                <div class="text-secondary small mb-3" id="cardEstadoSubtitulo">Poder Ejecutivo Estatal</div>
 
-                <!-- Sección Principal de Fuerza Mayoritaria o Titular -->
                 <div class="p-3 bg-light rounded-3 mb-3 border">
                     <div class="text-secondary small mb-1 fw-semibold" id="cardMayoriaTitulo" style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.03em;">
                         Titular en Funciones:
                     </div>
                     <div id="cardEstadoMayoriaBadge">
                         <div class="d-flex align-items-center mb-1">
-                            {{ party_badge_func("Morena")|safe }}
+                            <span class="badge rounded-pill px-3 py-1" style="background-color: {{ def_meta.bg }}; color: {{ def_meta.fg }};">{{ def_party }}</span>
                         </div>
-                        <div class="text-secondary small d-flex align-items-center gap-1" style="font-size: 0.74rem;">
-                            <i class="bi bi-calendar3 text-muted"></i>
-                            <span id="cardEstadoMayoriaCurules">Periodo 2021–2027</span>
+                        <div class="text-secondary small d-flex align-items-center gap-1" style="font-size: 0.75rem;">
+                            <i class="bi bi-calendar3 text-muted" aria-hidden="true"></i>
+                            <span id="cardEstadoMayoriaCurules">{{ gov_default.get('mayoria_label', 'Sin datos registrados') }}</span>
                         </div>
                     </div>
                     <div class="fw-bold text-dark mt-2" id="cardTitularNombre" style="font-size: 0.95rem;">
-                        Marina del Pilar Ávila Olmeda
+                        {{ gov_default.get('titular', 'Sin registro') }}
                     </div>
                     <div class="text-muted small" id="cardTitularCargo" style="font-size: 0.75rem;">
-                        Gobernadora Constitucional
+                        {{ gov_default.get('cargo', 'Titular del Poder Ejecutivo') }}
                     </div>
                 </div>
 
-                <!-- Sección Desglose / Composición Partidista -->
                 <div class="mb-3" id="cardSeccionDesglose">
                     <div class="d-flex justify-content-between align-items-center small text-secondary mb-1">
                         <span class="fw-semibold text-dark" id="cardDesgloseTitulo" style="font-size: 0.75rem;">Filiación Institucional:</span>
                     </div>
-
                     <div class="progress mb-2" style="height: 8px; border-radius: 6px;" id="cardEstadoProgressBar">
-                        <div class="progress-bar" style="width: 100%; background-color: #8B1C3F;" title="Morena: 1"></div>
+                        <div class="progress-bar" style="width: 100%; background-color: {{ def_meta.bg }};" title="{{ def_party }}"></div>
                     </div>
-
                     <div class="d-flex flex-column gap-2 small text-secondary" id="cardEstadoPartidosList">
                         <div class="d-flex justify-content-between align-items-center py-1 border-bottom border-light">
                             <span class="d-flex align-items-center gap-2">
-                                <span class="rounded-circle d-inline-block" style="width: 8px; height: 8px; background-color: #8B1C3F;"></span>
-                                <span class="text-dark fw-medium">Morena</span>
+                                <span class="rounded-circle d-inline-block" style="width: 8px; height: 8px; background-color: {{ def_meta.bg }};"></span>
+                                <span class="text-dark fw-medium">{{ def_party }}</span>
                             </span>
-                            <span class="badge bg-light text-dark border font-monospace">
-                                <strong>Vigente</strong>
-                            </span>
+                            <span class="badge bg-light text-dark border font-monospace"><strong>Vigente</strong></span>
                         </div>
                     </div>
                 </div>
 
                 <div class="pt-2">
-                    <a href="/politicos?q=Marina+del+Pilar"
-                       class="btn btn-primary rounded-pill w-100 py-2 d-flex align-items-center justify-content-center gap-2 fw-semibold shadow-xs"
+                    <a href="{{ gov_default.get('boton_url', '/estados/' ~ default_estado.slug) }}"
+                       class="btn btn-primary rounded-pill w-100 py-2 d-flex align-items-center justify-content-center gap-2 fw-semibold btn-touch"
                        id="btnExplorarEstado">
-                        <span id="btnExplorarText">Ver perfil en el directorio</span>
-                        <i class="bi bi-arrow-right"></i>
+                        <span id="btnExplorarText">{{ gov_default.get('boton_text', 'Explorar entidad') }}</span>
+                        <i class="bi bi-arrow-right" aria-hidden="true"></i>
                     </a>
                 </div>
             </div>
@@ -302,7 +282,6 @@
     </div>
 </div>
 
-<!-- JSON incrustado para reactividad instantánea sin latencia de red -->
 <script id="capasMapaJson" type="application/json">
 {{ capas_mapa|tojson|safe }}
 </script>
@@ -310,13 +289,12 @@
 {{ resumen_estados_360|tojson|safe }}
 </script>
 
-<!-- Comisiones Destacadas y Accesos Directos -->
 <div class="row g-4 mb-5">
     <div class="col-lg-6">
         <div class="card-civic p-4 h-100 d-flex flex-column">
             <div class="d-flex justify-content-between align-items-center mb-3">
                 <h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2">
-                    <i class="bi bi-briefcase-fill text-primary"></i>
+                    <i class="bi bi-briefcase-fill text-primary" aria-hidden="true"></i>
                     Comisiones Clave del Congreso
                 </h2>
                 <a href="/comisiones" class="badge bg-light text-primary border text-decoration-none small">Ver todas ({{ total_comisiones }})</a>
@@ -333,17 +311,15 @@
                 {% endfor %}
             </div>
             <div class="mt-auto pt-2 text-end border-top">
-                <a href="/comisiones" class="btn btn-sm btn-outline-primary rounded-pill px-3 fw-medium">
+                <a href="/comisiones" class="btn btn-sm btn-outline-primary rounded-pill px-3 fw-medium btn-touch">
                     Explorar todas las comisiones &rarr;
                 </a>
             </div>
         </div>
     </div>
 
-    <!-- Radiografía Estatal 360° (Multinivel, Estudios y Transparencia) -->
     {% include "partials/home_radiografia360.html" %}
 </div>
-
 {% endblock %}
 
 {% block scripts %}

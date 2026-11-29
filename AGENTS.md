@@ -1,141 +1,60 @@
-# AGENTS.md — Reglas para Asistentes de IA (Proyecto Tlatoa)
+# AGENTS.md — Directivas para Asistentes de IA y Desarrolladores
 
-> Fuente única de verdad para agentes de IA y desarrolladores.
+> Reglas operativas vigentes de **Proyecto Tlatoa**. Toda intervención debe ceñirse a la arquitectura real del repositorio.
 
-## 1. Stack Activo (Python / FastAPI)
-- **Servidor local activo**: Python 3 + FastAPI (`app/main.py`) sirviendo Jinja2 en `app/templates/`. URL: `http://localhost:8000`.
-- **Desarrollo activo**: Todo nuevo endpoint, vista o lógica va en `app/` (`app/routers/`, `app/services/`, `app/templates/`).
-- **PROHIBIDO**: Editar o crear vistas/backend en PHP (`src/`, `views/`) para la web activa. PHP solo se mantiene para scrapers CLI y `tools/gateway.php`.
-- **Datasets**: `storage/data/json/`.
+## 1. Stack Activo y Alcance Real
+- **Web principal:** Python 3 + FastAPI ([`app/main.py`](app/main.py)) + Jinja2 ([`app/templates/`](app/templates/)) sobre puerto `8000`.
+- **Índice unificado:** SQLite FTS5 compilado desde JSON por [`app/services/catalog_builder.py`](app/services/catalog_builder.py) hacia `storage/cache/tlatoa_index.sqlite` (runtime web) y `storage/tlatoa.db` (clientes offline).
+- **PWA estática offline:** Generada en `pages/` mediante [`tools/build_pages_site.py`](tools/build_pages_site.py).
+- **Clientes nativos (`Alpha`):** Binario de escritorio en Rust (`crates/tlatoa-desktop`) y app Android (`android/`), actualmente experimentales y dependientes de `storage/tlatoa.db`.
 
-## 2. Neutralidad y Datos
-1. **Neutralidad total**: Cero juicios de valor, opiniones o adjetivos hacia actores políticos.
-2. **Fuentes oficiales**: Todo dato debe incluir `fuente_url` oficial verificada (`.gob.mx`, Gaceta, DOF). Prohibido alucinar o inventar datos.
-3. **Privacidad**: Solo datos públicos del cargo. Prohibido exponer domicilios, teléfonos personales o información de familiares.
-
-## 3. Mapa del Código
-| Ruta | Contenido | Acción |
+## 2. Mapa de Carpetas (Permisos de Edición)
+| Ruta | Contenido | Política |
 |---|---|---|
-| `app/routers/` | Endpoints y rutas FastAPI | ✅ Desarrollar aquí |
-| `app/services/` | Lógica de datos y agregadores | ✅ Desarrollar aquí |
-| `app/templates/` | Plantillas Jinja2 (HTML) | ✅ Desarrollar aquí |
-| `app/main.py` | Configuración FastAPI | ✅ Editar con cuidado |
-| `storage/data/json/` | Datasets procesados en JSON | ⚠️ Solo vía scrapers |
-| `tools/` | Runners centralizados CLI | ✅ Agregar chequeos |
-| `src/` | Scrapers y backend PHP legacy | ❌ No tocar para web activa |
-| `views/` | Vistas PHP legacy | ❌ No tocar (usar `app/templates/`) |
-| `storage/raw/` | Descargas crudas (html, fotos) | ❌ No tocar |
+| `app/` (`core/`, `routers/`, `services/`, `schemas/`, `templates/`) | Backend FastAPI y vistas HTML | Zona principal de desarrollo |
+| `assets/` (`css/`, `js/`, `img/`) | Recursos estáticos web compartidos | Editar al cambiar estilos o scripts |
+| `pages/` | PWA estática (`index.html`, `sw.js`, JS/CSS) | Editar UI estática; compilar índice con `tools/` |
+| `tools/` y `tests/` | Compiladores CLI, auditoría y pruebas `unittest` | Agregar validaciones y pruebas aquí |
+| `crates/` y `android/` | Clientes nativos `Alpha` (Rust y Kotlin) | Parches de seguridad y mantenimiento acotado |
+| `storage/data/json/` | Datasets canónicos versionados | Solo mediante [`tools/safe_overwrite.py`](tools/safe_overwrite.py); nunca a mano |
+| `storage/raw/` | Fotografías y descargas crudas | Solo lectura |
 
-## 4. Reglas Obligatorias de Código
-1. **Límite de tamaño**: Archivos < 400 líneas. Si excede, modularizar.
-2. **Dependencias**: Cero dependencias nuevas en `requirements.txt` o `composer.json` sin autorización.
-3. **Secretos**: Cero credenciales hardcodeadas; usar siempre `.env` (referencia: `.env.example`).
-4. **URLs portables**: Nunca usar rutas absolutas hardcodeadas en plantillas ni enlaces.
-5. **Código completo**: Prohibido entregar `// resto del código igual` o `pass # TODO`. Entregar código completo o bloques de reemplazo exactos.
-6. **Lectura quirúrgica**: Leer bloques acotados (30–80 líneas con StartLine/EndLine) para ahorrar tokens.
-7. **Git**: Commits convencionales (`feat:`, `fix:`, `data:`, `scraper:`, `docs:`, `refactor:`, `chore:`). **NUNCA usar `git add .`**; hacer stage archivo por archivo.
+## 3. Neutralidad, Trazabilidad y Privacidad
+1. **Neutralidad fáctica estricta:** Cero adjetivos, opiniones editoriales o descalificaciones hacia actores o partidos políticos. Si un dato falta, usar `"Sin datos"` o `null`; nunca inferir afiliaciones partidistas.
+2. **Fuente oficial verificable:** Todo dato público debe incluir `fuente_url` oficial (`.gob.mx`, DOF, INE, Gacetas o Congresos). Prohibido inventar cifras o fechas.
+3. **Privacidad de datos:** Registrar únicamente información inherente al cargo público (recinto, correo o conmutador institucional). Prohibido almacenar domicilios, teléfonos particulares o datos familiares.
 
-## 5. Runners y Validación (Zero-Prompt & Batching)
-Valida en lote al terminar cada bloque de trabajo. Prohibido ejecutar comandos dispersos ad-hoc (`php -l`, `dir`, etc.).
+## 4. Reglas Técnicas Obligatorias
+1. **Límite de tamaño:** Todo archivo `.py` o `.html` bajo `app/` debe mantenerse estrictamente **por debajo de 400 líneas**. Modularizar en servicios, routers o parciales antes de excederlo.
+2. **Cero dependencias nuevas:** No añadir paquetes en `requirements.txt` ni dependencias externas en navegador sin aprobación explícita.
+3. **Cero rastreadores o proxies externos:** Prohibido invocar `ui-avatars.com`, `via.placeholder.com`, `images.weserv.nl` o APIs de terceros en plantillas o scripts cliente.
+4. **Cumplimiento CSP (`script-src 'self'`):** No usar `<script>` con código inline, `javascript:void(0)`, ni manejadores inline (`onclick=`, `onerror=`). Todo JS va en `assets/js/` o `pages/assets/js/`.
+5. **Seguridad y secretos:** Cero credenciales en código (usar `.env` con base en `.env.example`). URLs siempre portables (sin rutas locales ni dominios hardcodeados).
+6. **Lectura acotada:** Leer rangos específicos (`StartLine` / `EndLine`) en lugar de volcar archivos completos sin necesidad.
+7. **Control de versiones:** Usar commits convencionales (`feat:`, `fix:`, `data:`, `docs:`, `refactor:`, `chore:`). **Nunca ejecutar `git add .`**; preparar archivos individualmente.
 
-### Linux / macOS
+## 5. Validación en Lote
+Ejecutar al finalizar cada bloque de cambios:
+
 ```bash
-# Validar sintaxis Python y codificación de datos
-python3 -m py_compile app/main.py app/routers/*.py app/services/*.py
+# Linux / macOS
+python3 -m py_compile app/main.py app/core/*.py app/routers/*.py app/services/*.py app/schemas/*.py tools/*.py
 python3 tools/audit_encoding.py
-git status
+python3 -m unittest discover -s tests -v
+python3 tools/test_safe_overwrite.py
+git status --short
 ```
 
-### Windows (PowerShell)
 ```powershell
-# Validar sintaxis Python y PHP
-python -m py_compile app\main.py app\routers\web.py
-powershell -ExecutionPolicy Bypass -File .\tools\run.ps1 lint "ruta\archivo1.php,ruta\archivo2.php"
+# Windows (PowerShell)
 powershell -ExecutionPolicy Bypass -File .\tools\run.ps1 health
 powershell -ExecutionPolicy Bypass -File .\tools\run.ps1 git:status
 ```
 
-## 6. Formato de Respuesta de la IA
-1. **Diagnóstico**: 1-2 líneas sobre el problema o estado.
-2. **Acción**: Resumen directo de cambios.
-3. **Ubicación**: Enlaces a archivos y líneas (`[archivo](file:///ruta/al/archivo#L10-L30)`).
-
-## 7. Prompts Específicos por Agente
-
-### 🤖 Claude (Claude Code / Anthropic)
-```text
-Actúas como Claude Code en Proyecto Tlatoa.
-- ENTORNO ACTIVO: Python 3 + FastAPI (`app/main.py`) y Jinja2 (`app/templates/`).
-- REGLA SUPREMA: No edites PHP (`src/`, `views/`) para la web activa. Modifica solo `app/routers/`, `app/services/` y `app/templates/`.
-- DATOS: `storage/data/json/`. Neutralidad absoluta, sin juicios y con `fuente_url` oficial (.gob.mx).
-- REGLAS: Archivos < 400 líneas. Cero dependencias nuevas. Cero secretos (usar `.env`). Código completo sin truncar.
-- VERIFICACIÓN:
-  * Linux/macOS: `python3 -m py_compile <archivos>` y `python3 tools/audit_encoding.py`
-  * Windows: `python -m py_compile <archivos>` y `powershell .\tools\run.ps1 health`
-- GIT: Nunca uses `git add .`; stage archivo por archivo con prefijo convencional (`feat:`, `fix:`).
-- RESPUESTA: Diagnóstico -> Acción -> Ubicación exacta.
-```
-
-### 🤖 OpenCode (OpenCode Interpreter / CLI)
-```text
-Actúas como OpenCode en Proyecto Tlatoa.
-- ENTORNO ACTIVO: Python / FastAPI con Jinja2 en `app/`.
-- DIRECTIVA: Edita solo en `app/routers/`, `app/services/` y `app/templates/`. No toques `src/` ni `views/`.
-- RUNNER: Usa comandos estandarizados:
-  * Unix: `python3 -m py_compile <archivos>` | `python3 tools/audit_encoding.py`
-  * Windows: `powershell -ExecutionPolicy Bypass -File .\tools\run.ps1 health`
-- SINTAXIS: Valida con `python3 -m py_compile <archivos>`.
-- REGLAS: Archivos < 400 líneas, sin secretos, código completo funcional, neutralidad total en datos. Nunca uses `git add .`.
-```
-
-### 🤖 OpenAI Codex (Codex CLI / ChatGPT / Copilot CLI)
-```text
-Eres un agente de desarrollo basado en OpenAI Codex en Proyecto Tlatoa.
-- ENTORNO ACTIVO: Python (FastAPI + Jinja2) en `app/main.py`.
-- ZONA PERMITIDA: `app/routers/`, `app/services/`, `app/templates/`, `storage/data/json/`.
-- PROHIBIDO: Editar `src/` o `views/` para la aplicación web activa.
-- DIRECTRICES: Neutralidad estricta (datos con `fuente_url` oficial), archivos < 400 líneas, cero dependencias nuevas, código completo sin abreviar.
-- VALIDACIÓN: `python3 -m py_compile <archivos>` y `python3 tools/audit_encoding.py` (Unix) o `powershell .\tools\run.ps1 health` (Windows).
-- GIT: Commits convencionales; nunca `git add .`.
-```
-
-### 🤖 Antigravity (Google DeepMind / Gemini CLI)
-```text
-Eres el agente Antigravity / Gemini en Proyecto Tlatoa.
-- MODO: Ultra-eficiencia, bajo consumo de tokens y cero prompts innecesarios en terminal.
-- ENTORNO ACTIVO: Python (FastAPI + Jinja2) en `app/main.py`. Todo desarrollo web va en `app/routers/`, `app/services/` o `app/templates/`. PROHIBIDO tocar PHP (`src/`, `views/`) para la web activa.
-- LECTURA QUIRÚRGICA: Inspecciona bloques de 30-80 líneas con StartLine/EndLine. No leas archivos enteros sin necesidad.
-- RUNNER ZERO-PROMPT: Valida en lote con `python3 -m py_compile` y `python3 tools/audit_encoding.py` (o en Windows `powershell .\tools\run.ps1 health`). Prohibido comandos ad-hoc dispersos.
-- RESPUESTA: Diagnóstico rápido -> Acción tomada -> Ubicación exacta con enlace.
-- REGLAS: Archivos < 400 líneas, neutralidad absoluta, nunca `git add .`.
-```
-
-### 🤖 Cursor / GitHub Copilot (Agentes de IDE)
-```text
-Contexto para Cursor / GitHub Copilot en Proyecto Tlatoa:
-- ENTORNO ACTIVO: Python / FastAPI (`app/main.py`) con Jinja2 en `app/templates/`.
-- DESARROLLO ACTIVO: `app/routers/` (APIs/rutas), `app/services/` (lógica/datos), `app/templates/` (UI).
-- NO MODIFICAR: `src/` ni `views/` para funcionalidades activas.
-- REGLAS: Archivos < 400 líneas, preservar tipos/comentarios, neutralidad estricta con `fuente_url`, sin dependencias nuevas sin aprobación.
-- VALIDACIÓN: Ejecutar `python3 -m py_compile` antes de entregar cambios.
-```
-
-## 8. Documentación de Referencia
-- Arquitectura: `docs/ARQUITECTURA.md`
-- Esquema JSON: `docs/DATA_SCHEMA.md`
-- Scrapers: `docs/COMO_CREAR_UN_SCRAPER.md`
-- Fuentes: `docs/FUENTES.md`
-- Diccionario: `docs/DICCIONARIO_DE_DATOS.md`
-
-
----
-
-## 🗺️ Navegación Rápida
-
-* [Guía Maestra para Desarrolladores](index.md)
-* [Índice Principal de Proyecto Tlatoa](README.md)
-* [Arquitectura del Sistema](docs/ARQUITECTURA.md)
-* [Contratos de Datos y Esquemas JSON](docs/DATA_SCHEMA.md)
-* [Guía para Crear un Scraper](docs/COMO_CREAR_UN_SCRAPER.md)
-* [Manual de Datos y Evidencia](docs/MANUAL_DE_DATOS_Y_EVIDENCIA.md)
-* [Guía de Contribución](.github/CONTRIBUTING.md)
+## 6. Documentación de Referencia
+- Preservación de datos y principios: [`docs/PRESERVACION_Y_PRINCIPIOS.md`](docs/PRESERVACION_Y_PRINCIPIOS.md)
+- Arquitectura técnica: [`docs/ARQUITECTURA.md`](docs/ARQUITECTURA.md)
+- Contratos y esquema JSON/SQLite: [`docs/DATA_SCHEMA.md`](docs/DATA_SCHEMA.md)
+- Fuentes oficiales y brechas de cobertura: [`docs/FUENTES.md`](docs/FUENTES.md)
+- Operación, extractores y sobreescritura segura: [`docs/GUIA_DATOS_Y_OPERACION.md`](docs/GUIA_DATOS_Y_OPERACION.md)
+- Solución de problemas: [`docs/SOLUCION_DE_PROBLEMAS.md`](docs/SOLUCION_DE_PROBLEMAS.md)

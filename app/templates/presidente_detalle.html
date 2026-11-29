@@ -20,7 +20,8 @@
                          alt="Retrato oficial de {{ pres.nombre_completo }}" 
                          class="w-100 h-100" 
                          style="object-fit: cover; object-position: top center;"
-                         onerror="this.src='/assets/img/tecolote.svg'">
+                         data-avatar-name="{{ pres.nombre_completo }}"
+                         data-avatar-size="220">
                 </div>
                 <figcaption class="figure-caption text-center fw-semibold text-dark mt-2" style="font-size: 0.85rem;">
                     {{ pres.nombre_completo }}. {{ pres.periodo }}
@@ -121,23 +122,23 @@
 <!-- Pestañas de Navegación por Secciones -->
 <ul class="nav nav-pills nav-fill gap-2 p-1 bg-light rounded-4 border mb-4" id="presidentTabs" role="tablist">
     <li class="nav-item" role="presentation">
-        <button class="nav-link active rounded-pill fw-semibold py-2" id="tab-logros" data-bs-toggle="pill" data-bs-target="#content-logros" type="button" role="tab">
-            <i class="bi bi-award-fill me-1 text-success"></i> Logros y Obras ({{ pres.logros|length }})
+        <button class="nav-link active rounded-pill fw-semibold py-2 btn-touch" id="tab-logros" data-bs-toggle="pill" data-bs-target="#content-logros" type="button" role="tab" aria-controls="content-logros" aria-selected="true">
+            <i class="bi bi-award-fill me-1 text-success" aria-hidden="true"></i> Logros y Obras ({{ pres.logros|length }})
         </button>
     </li>
     <li class="nav-item" role="presentation">
-        <button class="nav-link rounded-pill fw-semibold py-2" id="tab-polemicas" data-bs-toggle="pill" data-bs-target="#content-polemicas" type="button" role="tab">
-            <i class="bi bi-exclamation-triangle-fill me-1 text-warning"></i> Polémicas y Reclamos ({{ pres.polemicas|length }})
+        <button class="nav-link rounded-pill fw-semibold py-2 btn-touch" id="tab-polemicas" data-bs-toggle="pill" data-bs-target="#content-polemicas" type="button" role="tab" aria-controls="content-polemicas" aria-selected="false">
+            <i class="bi bi-exclamation-triangle-fill me-1 text-accessible-warning" aria-hidden="true"></i> Polémicas y Reclamos ({{ pres.polemicas|length }})
         </button>
     </li>
     <li class="nav-item" role="presentation">
-        <button class="nav-link rounded-pill fw-semibold py-2" id="tab-timeline" data-bs-toggle="pill" data-bs-target="#content-timeline" type="button" role="tab">
-            <i class="bi bi-clock-history me-1 text-primary"></i> Línea de Vida y Actualidad
+        <button class="nav-link rounded-pill fw-semibold py-2 btn-touch" id="tab-timeline" data-bs-toggle="pill" data-bs-target="#content-timeline" type="button" role="tab" aria-controls="content-timeline" aria-selected="false">
+            <i class="bi bi-clock-history me-1 text-primary" aria-hidden="true"></i> Línea de Vida y Actualidad
         </button>
     </li>
     <li class="nav-item" role="presentation">
-        <button class="nav-link rounded-pill fw-semibold py-2" id="tab-chapulineo" data-bs-toggle="pill" data-bs-target="#content-chapulineo" type="button" role="tab">
-            <i class="bi bi-diagram-3-fill me-1 text-danger"></i> Trayectoria Partidista
+        <button class="nav-link rounded-pill fw-semibold py-2 btn-touch" id="tab-chapulineo" data-bs-toggle="pill" data-bs-target="#content-chapulineo" type="button" role="tab" aria-controls="content-chapulineo" aria-selected="false">
+            <i class="bi bi-diagram-3-fill me-1 text-danger" aria-hidden="true"></i> Trayectoria Partidista
         </button>
     </li>
 </ul>
@@ -146,13 +147,11 @@
 <div class="tab-content mb-5" id="presidentTabsContent">
 
     <!-- 1. Pestaña: Logros y Obras de Gobierno -->
-    <div class="tab-pane fade show active" id="content-logros" role="tabpanel">
+    <div class="tab-pane fade show active" id="content-logros" role="tabpanel" aria-labelledby="tab-logros">
         <div class="row g-3">
             {% for l in pres.logros %}
             <div class="col-12 col-md-6 claim-card" data-tipo-fuente="{{ l.fuente_tipo }}">
-                <div class="card-civic p-4 h-100 border bg-white shadow-2xs position-relative card-noticia-interactiva cursor-pointer"
-                     role="button"
-                     tabindex="0"
+                <div class="card-civic p-4 h-100 border bg-white shadow-2xs position-relative card-noticia-interactiva d-flex flex-column"
                      data-titulo="{{ l.titulo }}"
                      data-categoria="Logro de Gobierno"
                      data-fuente-tipo="{{ l.fuente_tipo }}"
@@ -162,22 +161,21 @@
                      data-descripcion="{{ l.descripcion }}">
                     <div class="d-flex align-items-center justify-content-between mb-2 flex-wrap gap-2">
                         <span class="badge bg-success-subtle text-success border border-success-subtle rounded-pill px-2 py-1 small">
-                            🟢 Verificado Oficial
+                            Verificado Oficial
                         </span>
-                        <!-- Hipervínculo directo a la noticia o decreto citado -->
-                        <a href="{{ l.fuente_url }}" target="_blank" rel="noopener" class="badge bg-light text-primary border text-decoration-none rounded-pill px-2 py-1 hover-underline" onclick="event.stopPropagation();" title="Abrir noticia o decreto citado en pestaña nueva">
-                            <i class="bi bi-box-arrow-up-right me-1"></i>{{ l.fuente_nombre }}
+                        <a href="{{ l.fuente_url }}" target="_blank" rel="noopener noreferrer" class="badge bg-light text-primary border text-decoration-none rounded-pill px-2 py-1 hover-underline">
+                            <i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i>{{ l.fuente_nombre }}
                         </a>
                     </div>
                     <h2 class="h6 fw-bold text-dark mb-2">{{ l.titulo }}</h2>
                     <p class="text-secondary small mb-3 flex-grow-1" style="line-height: 1.55;">
                         {{ l.descripcion }}
                     </p>
-                    <div class="pt-2 border-top d-flex align-items-center justify-content-between small text-muted">
-                        <span class="badge bg-light text-secondary border rounded-pill" style="font-size: 0.7rem;">
-                            <i class="bi bi-arrows-angle-expand me-1 text-primary"></i>Clic para ampliar noticia
-                        </span>
-                        <i class="bi bi-chevron-right text-muted"></i>
+                    <div class="pt-2 border-top d-flex align-items-center justify-content-end">
+                        <button type="button" class="btn btn-sm btn-outline-primary rounded-pill px-3 btn-abrir-noticia btn-touch">
+                            <span>Ampliar detalle</span>
+                            <i class="bi bi-arrows-angle-expand ms-1" aria-hidden="true"></i>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -186,13 +184,11 @@
     </div>
 
     <!-- 2. Pestaña: Polémicas, Reclamos y Auditoría de Sexenio -->
-    <div class="tab-pane fade" id="content-polemicas" role="tabpanel">
+    <div class="tab-pane fade" id="content-polemicas" role="tabpanel" aria-labelledby="tab-polemicas">
         <div class="row g-3">
             {% for p in pres.polemicas %}
             <div class="col-12 col-md-6 claim-card" data-tipo-fuente="{{ p.fuente_tipo }}">
-                <div class="card-civic p-4 h-100 border bg-white shadow-2xs position-relative card-noticia-interactiva cursor-pointer"
-                     role="button"
-                     tabindex="0"
+                <div class="card-civic p-4 h-100 border bg-white shadow-2xs position-relative card-noticia-interactiva d-flex flex-column"
                      data-titulo="{{ p.titulo }}"
                      data-categoria="Polémica / Reclamo de Sexenio"
                      data-fuente-tipo="{{ p.fuente_tipo }}"
@@ -203,17 +199,16 @@
                     <div class="d-flex align-items-center justify-content-between mb-2 flex-wrap gap-2">
                         {% if p.fuente_tipo == 'amarillo' %}
                             <span class="badge bg-warning-subtle text-dark border border-warning-subtle rounded-pill px-2 py-1 small">
-                                🟡 Citación a Medios
+                                Citación a Medios
                             </span>
                         {% else %}
                             <span class="badge bg-danger-subtle text-danger border border-danger-subtle rounded-pill px-2 py-1 small">
-                                🔴 Sin Respaldo Sólido
+                                Sin Respaldo Sólido
                             </span>
                         {% endif %}
-                        <!-- Hipervínculo directo a la noticia o reporte citado -->
                         {% if p.fuente_url and p.fuente_url != '#' %}
-                        <a href="{{ p.fuente_url }}" target="_blank" rel="noopener" class="badge bg-light text-primary border text-decoration-none rounded-pill px-2 py-1 hover-underline" onclick="event.stopPropagation();" title="Abrir noticia o reporte citado en pestaña nueva">
-                            <i class="bi bi-box-arrow-up-right me-1"></i>{{ p.fuente_nombre }}
+                        <a href="{{ p.fuente_url }}" target="_blank" rel="noopener noreferrer" class="badge bg-light text-primary border text-decoration-none rounded-pill px-2 py-1 hover-underline">
+                            <i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i>{{ p.fuente_nombre }}
                         </a>
                         {% else %}
                         <span class="badge bg-light text-muted border rounded-pill px-2 py-1">
@@ -227,19 +222,18 @@
                         {{ p.descripcion }}
                     </p>
 
-                    <!-- Aviso de Veracidad y Citación Neutral -->
                     <div class="p-2 bg-light rounded-3 border mb-3">
-                        <div class="text-muted small" style="font-size: 0.72rem; line-height: 1.35;">
-                            <i class="bi bi-info-circle me-1 text-secondary"></i>
+                        <div class="text-muted small" style="font-size: 0.75rem; line-height: 1.35;">
+                            <i class="bi bi-info-circle me-1 text-secondary" aria-hidden="true"></i>
                             <strong>Aviso de veracidad:</strong> {{ p.cita_medio }}
                         </div>
                     </div>
 
-                    <div class="pt-2 border-top d-flex align-items-center justify-content-between small text-muted">
-                        <span class="badge bg-light text-secondary border rounded-pill" style="font-size: 0.7rem;">
-                            <i class="bi bi-arrows-angle-expand me-1 text-primary"></i>Clic para ampliar noticia
-                        </span>
-                        <i class="bi bi-chevron-right text-muted"></i>
+                    <div class="pt-2 border-top d-flex align-items-center justify-content-end">
+                        <button type="button" class="btn btn-sm btn-outline-primary rounded-pill px-3 btn-abrir-noticia btn-touch">
+                            <span>Ampliar detalle</span>
+                            <i class="bi bi-arrows-angle-expand ms-1" aria-hidden="true"></i>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -248,7 +242,7 @@
     </div>
 
     <!-- 3. Pestaña: Línea de Tiempo Completa + Qué han hecho actualmente -->
-    <div class="tab-pane fade" id="content-timeline" role="tabpanel">
+    <div class="tab-pane fade" id="content-timeline" role="tabpanel" aria-labelledby="tab-timeline">
         <div class="card-civic p-4 p-md-5 border bg-white shadow-2xs mb-4">
             <h2 class="h5 fw-bold text-dark mb-4 d-flex align-items-center gap-2">
                 <i class="bi bi-timeline text-primary"></i>
@@ -285,7 +279,7 @@
     </div>
 
     <!-- 4. Pestaña: Diagrama de Militancia y Afiliación ("Chapulineo") -->
-    <div class="tab-pane fade" id="content-chapulineo" role="tabpanel">
+    <div class="tab-pane fade" id="content-chapulineo" role="tabpanel" aria-labelledby="tab-chapulineo">
         <div class="card-civic p-4 p-md-5 border bg-white shadow-2xs">
             <h2 class="h5 fw-bold text-dark mb-2 d-flex align-items-center gap-2">
                 <i class="bi bi-diagram-3 text-primary"></i>
@@ -327,6 +321,8 @@
 </div>
 
 {% include "partials/modal_noticia_presidente.html" %}
+{% endblock %}
 
+{% block scripts %}
 <script src="/assets/js/presidente_detalle.js"></script>
 {% endblock %}
