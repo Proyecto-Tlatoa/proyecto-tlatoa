@@ -1,0 +1,965 @@
+{
+ "metadata": {
+  "titulo": "H. Congreso del Estado de Veracruz - LXI Legislatura (2007-2010)",
+  "entidad": "Veracruz",
+  "camara": "Congreso del Estado de Veracruz",
+  "legislatura": 61,
+  "periodo": "2007-2010",
+  "total_legisladores": 50,
+  "legislatura_romano": "LXI",
+  "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+  "generado_en": "2026-11-08T20:30:00+00:00"
+ },
+ "legisladores": [
+  {
+   "referencia_sil": "ver_leg61_01",
+   "nombre_completo": "Patricio Chirinos del Angel",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 1,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "5e1b5a9f2be191e9e5b45a4d500c9f53f35065fee92e9a0210672e73c17d2cf1"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_02",
+   "nombre_completo": "Jorge Morales Trinidad",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 2,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "34633afe18cf7c7266342297e355bc26b3fd4149122f1f9da28fb9075fad91e6"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_03",
+   "nombre_completo": "Elías Benítez Hernández",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 3,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "48365047ac0496e5171639264a4194643a41f2194673bf60caa13f666394640b"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_04",
+   "nombre_completo": "Balfren González Montalvo",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 4,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "91c7b83e0e8141b93a3efca2754a84fd84a9d2af32cbe51cd255f461a4b1b58e"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_05",
+   "nombre_completo": "Martín Cristobal Cruz",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 5,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "5be5186dbef895f565cd1238e54ee94cddae76b3114f7797825cc94e7c221e26"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_06",
+   "nombre_completo": "Clara Celina Medina Sagahón",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 6,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "b7abcc9f88fb4442d03108f73973d915b208e140c28952c70b9f80d23b147b31"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_07",
+   "nombre_completo": "Jesús Cuauhtémoc Cienfuegos Meraz",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 7,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e1619c7bbf067b43dfdeae03c40a3fa5a63e66acddee052225625e835811eb89"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_08",
+   "nombre_completo": "Fernando González Arroyo",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 8,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "289c7eb16920b6678f2f52b645abddfd1e2a37897589b23ca0b0c7c3bd27e9bf"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_09",
+   "nombre_completo": "Marilda Elisa Rodríguez Aguirre",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 9,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "909d5f635baf62cef6cfb8174d806b2281f2f688aad61c42829db774ad9b203d"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_10",
+   "nombre_completo": "Joel Arcos Roldán",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 10,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "88981dfcfba4a24bbd0492e7df2e57120bf4b11361851d3b0c49083ad6bfbb79"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_11",
+   "nombre_completo": "Dalia Edith Pérez Castañeda",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 11,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "613baf8623ac3bb43ff292606aa356438dadff1af6b062b9db8b96c6473e1d7a"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_12",
+   "nombre_completo": "Dalos Ulises Rodríguez Vargas",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 12,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "5990ff6e1aa63288fac32a207117d2037b04d2a312aea9c7ca00828264135d4e"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_13",
+   "nombre_completo": "Julio Hernández Ramírez",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 13,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "20e2c0a4d91022f6e8da03b5d1ac0eea0eaf4578acc68f86f632242987db726a"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_14",
+   "nombre_completo": "Carlos Nolasco Velázquez",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 14,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "78332184b5e9d0387f83812a8e490794285442fa95d4c97e398d659815336827"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_15",
+   "nombre_completo": "Elvia Ruiz Cesáreo",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 15,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "2ad666a57f407cb2a46c19976132abb6361225c0089d5135499f73c1862ff074"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_16",
+   "nombre_completo": "Francisco Portilla Bonilla",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 16,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "bc4486fb2e0a3be1be264d6a1c456d1818da8215c05a0301958b8b7d1a52ee23"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_17",
+   "nombre_completo": "Tomás Rubio Martínez",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 17,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "c11b2a28b4535284facae1fe79e1c204f18a539c3f883a9b577d0410626ad1c7"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_18",
+   "nombre_completo": "María Bernardina Tequiliquihua Ajactle",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 18,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "0f524f76607d990ba4e7e32f776842442cb0f4eb8cf4becce28c2c6983e1a74c"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_19",
+   "nombre_completo": "Héctor Yunes Landa",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 19,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "1607888b1e1ebb41b145bb69b1365d18914db4d4f31a1d620c320c14a617b28d"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_20",
+   "nombre_completo": "Luz Carolina Gudiño Corro",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 20,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "867fdb7cc928ab7e3691ab5c783ef480c0163e57594f378556049f9a66f329be"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_21",
+   "nombre_completo": "José Ricardo Ruiz Carmona",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 21,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "891a29539e3cce690706ca7b7ffacb36ba046084202e65fd53fdab60119e8eba"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_22",
+   "nombre_completo": "Raúl Zarrabal Ferat",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 22,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "0b40bf513304f42345f2d7265fe3989a944ff5000624c51bf379316f950e5297"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_23",
+   "nombre_completo": "Eliseo Bravo Gracián",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 23,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f3692a16ffa41ead68d7d62cd8d5cf3cd27e51e88d8ba8452b9bf794fd05fc58"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_24",
+   "nombre_completo": "Erick Alejandro Lagos Hernández",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 24,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "140af5914683bac34bb7d0478510c7a46eba1fb47cdd6149f125fd2577f9e722"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_25",
+   "nombre_completo": "Manuel Rosendo Pelayo",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 25,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "8cf2132152980664909570beaeda66a4248b634d5578bc068cb9fe317b9ad308"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_26",
+   "nombre_completo": "Mario González Figueroa",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 26,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "a057b95749abd0df6034411d1f6339a9dff8986e0c9da455d9d3387f6babfab3"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_27",
+   "nombre_completo": "Cirilo Vázquez Parissi",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 27,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "5123f9a3f7ff4719cf38af57669c5ec38dc3de86904b2043f34ad54492cbcede"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_28",
+   "nombre_completo": "Leopoldo Torres García",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 28,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "184873a0d37c22dea1cfd7ccfdd24d480c1ab74a5aa38a3a04aafc0ddf22f595"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_29",
+   "nombre_completo": "Gonzálo Guízar Valladares",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 29,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "5d01a376d2acaeade772deedcd9e83ab70dacd02e5d666faef2cf66c39a2a815"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_30",
+   "nombre_completo": "Renato Tronco Gómez",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "Ind.",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Veracruz",
+   "distrito": 30,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "4dd68446fd1239f48c84937d0995d1c78b665d9c1e17e24ddfbd2ad7a0edcb1a"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_31",
+   "nombre_completo": "Tito Delfín Cano",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "6892b025df538025bbc221ee7d1c671f3720d2efb0578d25ee531cb4eabee72f"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_32",
+   "nombre_completo": "Víctor Alejandro Vázquez Cuevas",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "a7de8ccf4f818e09631d481dbe121d327fa15ea5443389b9681f6af1cf0ac322"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_33",
+   "nombre_completo": "Alba Leonila Méndez Herrera",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "64de66db883b97d6852125db0895be90691c61ead6fe9fd50e436d925e30675d"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_34",
+   "nombre_completo": "María del Rosario Guzmán Avilés",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "d4c897106a94b8cb85bd7813870204e5a252ffd7d48e8281c32015ac4f089b3a"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_35",
+   "nombre_completo": "José de Jesús Mancha Alarcón",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "16e72f0332d44a5468340b38a87be37dc4f0fe6d0bce753dc95b52508f780fca"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_36",
+   "nombre_completo": "Federico Salomón Molina",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "355b1886edc33584c9ab8d754cfc16c7de51c0de88678f063132a84ab736a775"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_37",
+   "nombre_completo": "Antonio de Jesús Remes Ojeda",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "006b7542bc45d3362ddba443663647f65135a320f613977e8de01186783cc7f4"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_38",
+   "nombre_completo": "María de los Angeles Sahagún Morales",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "878de24caa1382e496e69e5a98228bd6b05778afb857606eae14bf5e73399596"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_39",
+   "nombre_completo": "Joel Alejandro Cebada Bernal",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e5897359094d8b843aec7bb4dce0a4228c4ef95e1048cf9bac10558c4f0ea366"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_40",
+   "nombre_completo": "Marco Antonio Núñez López",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "28dfac0cfa4f0d0fc789c692f58b147d7e752be1d116b54eb5a3857d5bdd25c8"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_41",
+   "nombre_completo": "Fredy Ayala González",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "111bfe1c17f97c997b7006c5151b90c0eff575279242b9e4ca034cb87f02ba07"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_42",
+   "nombre_completo": "Margarita Guillaumin Romero",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "772b5c9fc8c90ee554d5f2feb2ab8b3c01db2fcb555e8cd793f40e6aaca0e5d1"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_43",
+   "nombre_completo": "Celestino Rivera Hernández",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "1a13bd14bcde8c8943c1db08ee1b7452fb00da233844edfd7dcea3f19737e1b6"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_44",
+   "nombre_completo": "Manuel Bernal Rivera",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "bc9e5b815c47930534a964716c83138167997b13ef5957f35a42ba8941adef74"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_45",
+   "nombre_completo": "Sergio Lorenzo Quiroz Cruz",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "aea0ae6d24aad3f951acc02d8fd06488790abd269fd9fd17f53aa4270bf760e8"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_46",
+   "nombre_completo": "Hugo Alberto Vázquez Zárate",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "6200746db890989976fc5ff02b220fafa7224e7570af878aeef7e18087f5da44"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_47",
+   "nombre_completo": "Sergio Rodolfo Vaca Betancourt Bretón",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "CONV",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "c46a0d00235c0ddede267acdadeb4b3382eaf2a5104450e39d140d43393009b5"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_48",
+   "nombre_completo": "Eusebio Alfredo Tress Jiménez",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "CONV",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "41aea938f529d055bf4303ced57babcf0297da016f06f70a2c058db76db0a700"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_49",
+   "nombre_completo": "Julio Chávez Hernández",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PT",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "4539f38b7a543d417c706dbca53703086ea7d15a936ec6b84e9008446ff4e15a"
+   }
+  },
+  {
+   "referencia_sil": "ver_leg61_50",
+   "nombre_completo": "Manuel Laborde Cruz",
+   "camara": "Congreso del Estado de Veracruz",
+   "legislatura": 61,
+   "partido": "PRV",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Veracruz",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/VER_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "40ea373c6e08e09987a91484b714fe3a3bf19ff24692f223d82a5f1fbd3b2736"
+   }
+  }
+ ]
+}

@@ -1,0 +1,464 @@
+{
+ "periodo_id": 10,
+ "legislatura": 66,
+ "total_votaciones": 5,
+ "fecha_extraccion": "2026-11-08",
+ "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/votaciones_por_pernplxvi.php?iddipt=1&pert=10",
+ "votaciones": [
+  {
+   "id_votacion_origen": 291,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "26-Mayo-2026",
+   "titulo": "DECRETO QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN MATERIA DE REFORMA DEL PODER JUDICIAL (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": "Reforma Judicial",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 243,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 60,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 70
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 56,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 42,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 36,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 27,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 28
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 341,
+    "contra": 124,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 35,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=291",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 292,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "26-Mayo-2026",
+   "titulo": "DECRETO QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN MATERIA DE REFORMA DEL PODER JUDICIAL (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS EN TÉRMINOS DEL DICTAMEN Y CON LAS MODIFICACIONES ACEPTADAS POR LA ASAMBLEA)",
+   "tema_clave": "Reforma Judicial",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 223,
+     "en_contra": 0,
+     "abstencion": 22,
+     "solo_asistencia": 0,
+     "ausente": 8,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 67,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 70
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 56,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 43,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 37,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 27,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 28
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 322,
+    "contra": 132,
+    "abstencion": 22,
+    "asistencia_sin_voto": 0,
+    "ausente": 24,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=292",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 293,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "26-Mayo-2026",
+   "titulo": "DECRETO QUE REFORMA EL ARTÍCULO 41, FRACCIÓN VI, DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS ADICIONANDO UN INCISO D), E INTRODUCIENDO UNA NUEVA CAUSAL DE NULIDAD DE ELECCIONES POR INTERVENCIÓN EXTRANJERA (EN LO GENERAL Y EN LO PARTICULAR CON LAS MODIFICACIONES ACEPTADAS POR LA ASAMBLEA)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 234,
+     "en_contra": 0,
+     "abstencion": 1,
+     "solo_asistencia": 0,
+     "ausente": 18,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 64,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 70
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 32,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 29,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 41,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 8,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 37,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 26,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 28
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 307,
+    "contra": 128,
+    "abstencion": 1,
+    "asistencia_sin_voto": 0,
+    "ausente": 64,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=293",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 294,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "28-Mayo-2026",
+   "titulo": "DECRETO QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES, EN MATERIA DE INTEGRIDAD EN CANDIDATURAS (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 239,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 14,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 63,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 7,
+     "total": 70
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 37,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 25,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 40,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 37,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 23,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 28
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 316,
+    "contra": 123,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 61,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=294",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 295,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "28-Mayo-2026",
+   "titulo": "DECRETO QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES, EN MATERIA DE INTEGRIDAD EN CANDIDATURAS (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS EN TERMINOS DEL DICTAMEN Y CON LAS MODIFICACIONES ACEPTADAS)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 203,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 50,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 40,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 30,
+     "total": 70
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 38,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 24,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 30,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 19,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 33,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 19,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 28
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 271,
+    "contra": 92,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 137,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=295",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  }
+ ]
+}

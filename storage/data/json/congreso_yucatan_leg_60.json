@@ -1,0 +1,489 @@
+{
+ "metadata": {
+  "titulo": "H. Congreso del Estado de Yucatán - LX Legislatura (2012-2015)",
+  "entidad": "Yucatán",
+  "camara": "Congreso del Estado de Yucatán",
+  "legislatura": 60,
+  "periodo": "2012-2015",
+  "total_legisladores": 25,
+  "generado_en": "2026-11-08T20:30:00+00:00",
+  "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm"
+ },
+ "legisladores": [
+  {
+   "referencia_sil": "yuc_leg60_01",
+   "nombre_completo": "Francisco Alberto Torres Rivas",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Yucatán",
+   "distrito": "Distrito I",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "c70feb84f8c2e839dd33bb5cbb4bf4266f20098df13ccc47e1ce84d0cad221c9"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_02",
+   "nombre_completo": "Judith Virginia Malta y Monforte",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Yucatán",
+   "distrito": "Distrito II",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "229e20712b0542ccb6b93d36e5429cc0774723be6f8fa6e11ae7dc855a6c79be"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_03",
+   "nombre_completo": "Flor Isabel Díaz Castillo",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Yucatán",
+   "distrito": "Distrito III",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "3e4ed773578922aabc10ce3ac48327a334a9534ee1d4b0ca011aa3cb2485abae"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_04",
+   "nombre_completo": "Mauricio Vila Dosal",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Yucatán",
+   "distrito": "Distrito IV",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "7f57518d7bc2deb4cfc9da06e5b78c0882dc70e9f5fd089beff5a7e1c8f45460"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_05",
+   "nombre_completo": "María Yolanda Valencia Vales",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Yucatán",
+   "distrito": "Distrito V",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "41a8ed2aed4e4008a291abc9409cb391438e6a900a2bdfb26e991b978e399fb9"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_06",
+   "nombre_completo": "Alvar Iván Rubio Rodríguez",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Yucatán",
+   "distrito": "Distrito VI",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "b980bb771ed8a50adad6e21aae174ed7f2316c497b8caf585b35745ff6ee73f4"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_07",
+   "nombre_completo": "Jorge Augusto Sobrino Argáez",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Yucatán",
+   "distrito": "Distrito VII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "fc7fb6f90d6da2ddaf83f0d1c04217977dcf363d4d6687d1c2763262ab840ab0"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_08",
+   "nombre_completo": "José Javier Castillo Ruz",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Yucatán",
+   "distrito": "Distrito VIII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "fc0395b4a5ec54c51abb814415d46829d2ef11a84e274a596eabcee1bf1e70bc"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_09",
+   "nombre_completo": "Luis Ernesto Martínez Ordaz",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Yucatán",
+   "distrito": "Distrito IX",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "97a59e93497f2556f88632854c11fd5373497c5adfb9700c36a81ab6b4d64eef"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_10",
+   "nombre_completo": "Leandra Moguel Lizama",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Yucatán",
+   "distrito": "Distrito X",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "24e4b1f37abb4555b49fe9865b0003c622bec4928b42ba27945f36a65f0f0e7b"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_11",
+   "nombre_completo": "Gonzalo José Escalante Alcocer",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Yucatán",
+   "distrito": "Distrito XI",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "61f6b3ba370a447c48f32f8096a1f16a2803dd16a46c317e19c3fb5932d506e6"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_12",
+   "nombre_completo": "Fernando Romero Ávila",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Yucatán",
+   "distrito": "Distrito XII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "2cec876825bfbba96ce6a8480142995dc714fd7b1d375f654e3405cd4e1ead60"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_13",
+   "nombre_completo": "Rafael Chan Magaña",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Yucatán",
+   "distrito": "Distrito XIII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "fc886fceba44f0414d8108e56c89f076a5646e3af0b18f666247d9acf4c858a5"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_14",
+   "nombre_completo": "Dafne David López Martínez",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Yucatán",
+   "distrito": "Distrito XIV",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "01b8c07312d9a852bb6f74472e5a4e5ea9724bdc0fc9cff87217d188b34f916f"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_15",
+   "nombre_completo": "Elsa Virginia Sarabia Cruz",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Yucatán",
+   "distrito": "Distrito XV",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "0b83f97ef0dcfe41af992c0809fa96815dc090e9e10737a314f7ecd6871a3902"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_16",
+   "nombre_completo": "Harry Gerardo Rodríguez Botello Fierro",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PVEM",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Yucatán",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "030ef9fef56f9d1677f8e5c9342ec1389b7c30ef236ace8dedb76ace54cc8075"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_17",
+   "nombre_completo": "Luis Antonio Hevia Jiménez",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Yucatán",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "49f0ca5257d8b960dd393f513a7989f0f70b96cf75c1dc2892df45b1c1999a7c"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_18",
+   "nombre_completo": "Pedro Oxté Conrrado",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Yucatán",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "3c2ab8ebb13ab8f91c6bd635057c4f76a0bd348ab168ba964a8ebf0ded3e6ba4"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_19",
+   "nombre_completo": "Luis Alberto Echeverría Navarro",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Yucatán",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "926fd5d4743a68251ba7152d1752a1f4e3ac75362d4b40600d9e269b08cc9f1a"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_20",
+   "nombre_completo": "María Sofía del Perpetuo Socorro castro Romero",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Yucatán",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "8ec35e14a161021b7f605cbce7d06f21c318ae8be14ff15af039853e97a85617"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_21",
+   "nombre_completo": "Edgardo Gilberto Medina Rodríguez",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Yucatán",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e55bde6488091ba34c4ed0cdafe46d6ba9b8532b702885f87b1c142d2c723a35"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_22",
+   "nombre_completo": "Víctor Hugo Lozano Poveda",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Yucatán",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "227ddc8d7e392bc186d7794aa578f3ccc68b8586accc61cce1631b263a4bccc7"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_23",
+   "nombre_completo": "Francisco Javier Chimal KuK",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Yucatán",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "7121a826141633951d7dd5dd983c5a1edc26c29b739e32b406e366323fa5216f"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_24",
+   "nombre_completo": "Bayardo Ojeda Marrufo",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Yucatán",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "a6f7495945a9d6ee77407727fa7dcb7e1e8d625819b41d4bc2e80654b7c99ca8"
+   }
+  },
+  {
+   "referencia_sil": "yuc_leg60_25",
+   "nombre_completo": "Luis Jesús Manzanero Villamueva",
+   "camara": "Congreso del Estado de Yucatán",
+   "legislatura": 60,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Yucatán",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/YUC_60.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f75b6b4e7b50821cf5ad791a6b6159cf9f754c5a3e652c1c3b7f97568a006dbc"
+   }
+  }
+ ]
+}

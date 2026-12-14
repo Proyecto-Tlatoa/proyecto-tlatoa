@@ -1,0 +1,1920 @@
+{
+ "periodo_id": 5,
+ "legislatura": 66,
+ "total_votaciones": 21,
+ "fecha_extraccion": "2026-11-08",
+ "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/votaciones_por_pernplxvi.php?iddipt=1&pert=5",
+ "votaciones": [
+  {
+   "id_votacion_origen": 114,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "23-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE DESARROLLO SOCIAL, DE LA LEY FEDERAL DE PRESUPUESTO Y RESPONSABILIDAD HACENDARIA Y DE LA LEY GENERAL DE CONTABILIDAD GUBERNAMENTAL (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": "Presupuesto y Hacienda",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 243,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 67,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 60,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 48,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 35,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 24,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 352,
+    "contra": 126,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 22,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=114",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 115,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "23-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE DESARROLLO SOCIAL, DE LA LEY FEDERAL DE PRESUPUESTO Y RESPONSABILIDAD HACENDARIA Y DE LA LEY GENERAL DE CONTABILIDAD GUBERNAMENTAL (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS EN TÉRMINOS DEL DICTAMEN)",
+   "tema_clave": "Presupuesto y Hacienda",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 240,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 13,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 69,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 61,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 47,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 36,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 27,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 349,
+    "contra": 132,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 19,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=115",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 116,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "23-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 191 DE LA LEY DEL SEGURO SOCIAL, EN MATERIA DE SEGURO POR DESEMPLEO (EN LO GENERAL Y EN LO PARTICULAR)",
+   "tema_clave": "Trabajo y Salarios",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 235,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 18,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 69,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 62,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 47,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 36,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 26,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 476,
+    "contra": 0,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 24,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=116",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 117,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "23-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE ADICIONAN DOS INCISOS AL ARTÍCULO 113 DE LA LEY ORGÁNICA DEL CONGRESO GENERAL DE LOS ESTADOS UNIDOS MEXICANOS (EN LO GENERAL Y EN LO PARTICULAR)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 211,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 42,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 63,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 8,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 62,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 45,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 36,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 24,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 442,
+    "contra": 0,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 58,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=117",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 118,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "24-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE EXPIDE LA LEY DE LA GUARDIA NACIONAL Y SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA FEDERAL; DE LA LEY ORGÁNICA DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS; DE LA LEY DE EDUCACIÓN MILITAR DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS; DE LA LEY DE ASCENSOS Y RECOMPENSAS DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS; DE LA LEY DEL INSTITUTO DE SEGURIDAD SOCIAL PARA LAS FUERZAS ARMADAS MEXICANAS; DE LA LEY DE DISCIPLINA DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS; DEL CÓDIGO DE JUSTICIA MILITAR; Y DEL CÓDIGO MILITAR DE PROCEDIMIENTOS PENALES (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": "Seguridad y Guardia Nacional",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 241,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 11,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 67,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 62,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 45,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 37,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 27,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 349,
+    "contra": 132,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 19,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=118",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 119,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "24-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE EXPIDE LA LEY DE LA GUARDIA NACIONAL Y SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA FEDERAL; DE LA LEY ORGÁNICA DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS; DE LA LEY DE EDUCACIÓN MILITAR DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS; DE LA LEY DE ASCENSOS Y RECOMPENSAS DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS; DE LA LEY DEL INSTITUTO DE SEGURIDAD SOCIAL PARA LAS FUERZAS ARMADAS MEXICANAS; DE LA LEY DE DISCIPLINA DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS; DEL CÓDIGO DE JUSTICIA MILITAR; Y DEL CÓDIGO MILITAR DE PROCEDIMIENTOS PENALES (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS EN TERMINOS DE DICTAMEN Y CON LAS MODIFICACIONES ACEPTADAS POR LA ASAMBLEA)",
+   "tema_clave": "Seguridad y Guardia Nacional",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 243,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 61,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 60,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 47,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 36,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 27,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 351,
+    "contra": 124,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 25,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=119",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 120,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "25-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE EXPIDE LA LEY GENERAL DEL SISTEMA NACIONAL DE SEGURIDAD PÚBLICA (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": "Seguridad y Guardia Nacional",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 242,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 11,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 69,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 61,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 45,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 37,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 27,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 445,
+    "contra": 37,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 18,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=120",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 121,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "25-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE EXPIDE LA LEY GENERAL DEL SISTEMA NACIONAL DE SEGURIDAD PÚBLICA (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS EN TERMINOS DEL DICTAMEN)",
+   "tema_clave": "Seguridad y Guardia Nacional",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 246,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 7,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 69,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 61,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 46,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 36,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 27,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 423,
+    "contra": 63,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 14,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=121",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 122,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "25-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE EXPIDE LA LEY DEL SISTEMA NACIONAL DE INVESTIGACIÓN E INTELIGENCIA EN MATERIA DE SEGURIDAD PÚBLICA (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": "Seguridad y Guardia Nacional",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 239,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 14,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 65,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 58,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 43,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 36,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 27,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 368,
+    "contra": 101,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 31,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=122",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 123,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "25-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE EXPIDE LA LEY DEL SISTEMA NACIONAL DE INVESTIGACIÓN E INTELIGENCIA EN MATERIA DE SEGURIDAD PÚBLICA (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS EN TERMINOS DEL DICTAMEN)",
+   "tema_clave": "Seguridad y Guardia Nacional",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 225,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 28,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 56,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 15,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 55,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 7,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 43,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 36,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 25,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 324,
+    "contra": 117,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 59,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=123",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 124,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "25-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 47 BIS 4; 60 BIS; 122 Y 127 DE LA LEY GENERAL DE VIDA SILVESTRE, PARA LOS EFECTOS DE LO DISPUESTO POR EL INCISO E) DEL ARTÍCULO 72 CONSTITUCIONAL (EN LO GENERAL Y EN LO PARTICULAR)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 213,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 40,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 50,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 21,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 55,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 7,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 41,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 8,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 35,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 22,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 416,
+    "contra": 0,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 84,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=124",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 125,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "30-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY FEDERAL PARA LA PREVENCIÓN E IDENTIFICACIÓN DE OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA, Y SE REFORMA EL ARTÍCULO 400 BIS DEL CÓDIGO PENAL FEDERAL (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": "Justicia y Prisión Preventiva",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 248,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 67,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 58,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 47,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 37,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 24,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 354,
+    "contra": 37,
+    "abstencion": 91,
+    "asistencia_sin_voto": 0,
+    "ausente": 18,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=125",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 126,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "30-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY FEDERAL PARA LA PREVENCIÓN E IDENTIFICACIÓN DE OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA, Y SE REFORMA EL ARTÍCULO 400 BIS DEL CÓDIGO PENAL FEDERAL (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS EN TERMINOS DEL DICTAMEN)",
+   "tema_clave": "Justicia y Prisión Preventiva",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 245,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 8,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 66,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 59,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 44,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 37,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 1,
+     "abstencion": 25,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 349,
+    "contra": 38,
+    "abstencion": 91,
+    "asistencia_sin_voto": 0,
+    "ausente": 22,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=126",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 127,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "30-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL EN MATERIA DE DESAPARICIÓN FORZADA DE PERSONAS, DESAPARICIÓN COMETIDA POR PARTICULARES Y DEL SISTEMA NACIONAL DE BÚSQUEDA DE PERSONAS, EN MATERIA DE FORTALECIMIENTO DE BÚSQUEDA, LOCALIZACIÓN E IDENTIFICACIÓN DE PERSONAS DESAPARECIDAS (EN LO GENERAL Y EN LO PARTICULAR LOS ARTICULOS NO RESERVADOS)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 240,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 13,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 66,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 58,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 48,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 37,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 25,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 438,
+    "contra": 38,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 24,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=127",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 128,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "30-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE POBLACIÓN, EN MATERIA DE FORTALECIMIENTO DE BÚSQUEDA, LOCALIZACIÓN E IDENTIFICACIÓN DE PERSONAS DESAPARECIDAS (EN LO GENERAL Y EN LO PARTICULAR LOS ARTICULOS NO RESERVADOS)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 234,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 19,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 67,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 57,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 48,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 37,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 24,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 340,
+    "contra": 104,
+    "abstencion": 24,
+    "asistencia_sin_voto": 0,
+    "ausente": 32,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=128",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 129,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "30-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL EN MATERIA DE DESAPARICIÓN FORZADA DE PERSONAS, DESAPARICIÓN COMETIDA POR PARTICULARES Y DEL SISTEMA NACIONAL DE BÚSQUEDA DE PERSONAS, EN MATERIA DE FORTALECIMIENTO DE BÚSQUEDA, LOCALIZACIÓN E IDENTIFICACIÓN DE PERSONAS DESAPARECIDAS (EN LO PARTICULAR LOS ARTICULOS RESERVADOS EN TERMINOS DEL DICTAMEN)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 245,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 8,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 67,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 57,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 47,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 37,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 23,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 417,
+    "contra": 60,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 23,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=129",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 130,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "30-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE POBLACIÓN, EN MATERIA DE FORTALECIMIENTO DE BÚSQUEDA, LOCALIZACIÓN E IDENTIFICACIÓN DE PERSONAS DESAPARECIDAS (EN LO PARTICULAR LOS ARTICULOS RESERVADOS EN TERMINOS DEL DICTAMEN)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 238,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 15,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 70,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 58,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 48,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 37,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 22,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 345,
+    "contra": 129,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 26,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=130",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 131,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "30-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY FEDERAL DE COMPETENCIA ECONÓMICA Y DE LA LEY FEDERAL DE ENTIDADES PARAESTATALES (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 221,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 32,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 67,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 56,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 45,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 34,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 24,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 323,
+    "contra": 125,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 52,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=131",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 132,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "30-Junio-2025",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY FEDERAL DE COMPETENCIA ECONÓMICA Y DE LA LEY FEDERAL DE ENTIDADES PARAESTATALES (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS EN TERMINOS DEL DICTAMEN)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 210,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 43,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 57,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 14,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 52,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 40,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 33,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 23,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 302,
+    "contra": 113,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 85,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=132",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 133,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "1-Julio-2025",
+   "titulo": "DECRETO POR EL QUE SE EXPIDE LA LEY EN MATERIA DE TELECOMUNICACIONES Y RADIODIFUSIÓN Y SE ABROGA LA LEY FEDERAL DE TELECOMUNICACIONES Y RADIODIFUSIÓN (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 241,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 12,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 69,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 57,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 47,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 35,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 23,
+     "en_contra": 0,
+     "abstencion": 3,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 369,
+    "contra": 104,
+    "abstencion": 3,
+    "asistencia_sin_voto": 0,
+    "ausente": 24,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=133",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 134,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "1-Julio-2025",
+   "titulo": "DECRETO POR EL QUE SE EXPIDE LA LEY EN MATERIA DE TELECOMUNICACIONES Y RADIODIFUSIÓN Y SE ABROGA LA LEY FEDERAL DE TELECOMUNICACIONES Y RADIODIFUSIÓN ( EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS EN TERMINOS DEL DICTAMEN)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 238,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 15,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 67,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 71
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 57,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 47,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 37,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 25,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 27
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 343,
+    "contra": 129,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 28,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=134",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  }
+ ]
+}

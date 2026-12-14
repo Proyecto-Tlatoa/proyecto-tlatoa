@@ -1,0 +1,2648 @@
+{
+ "periodo_id": 11,
+ "legislatura": 66,
+ "total_votaciones": 29,
+ "fecha_extraccion": "2026-11-30",
+ "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/votaciones_por_pernplxvi.php?iddipt=1&pert=11",
+ "votaciones": [
+  {
+   "id_votacion_origen": 308,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "13-Octubre-2026",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY FEDERAL DE DERECHOS (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": "Presupuesto y Hacienda",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 231,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 23,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 63,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 51,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 47,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 28,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 8,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 25,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 30
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 329,
+    "contra": 117,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 54,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=308",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 309,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "13-Octubre-2026",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY FEDERAL DE DERECHOS (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS EN TÉRMINOS DEL DICTAMEN)",
+   "tema_clave": "Presupuesto y Hacienda",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 237,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 17,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 56,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 13,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 57,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 45,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 32,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 24,
+     "abstencion": 2,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 30
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 339,
+    "contra": 113,
+    "abstencion": 2,
+    "asistencia_sin_voto": 0,
+    "ausente": 46,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=309",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 310,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "13-Octubre-2026",
+   "titulo": "DECRETO POR EL QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DEL IMPUESTO SOBRE LA RENTA, Y EXPIDE DISPOSICIONES DE VIGENCIA TRANSITORIA (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": "Presupuesto y Hacienda",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 241,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 13,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 62,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 7,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 58,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 47,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 32,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 2,
+     "en_contra": 24,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 30
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 349,
+    "contra": 118,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 33,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=310",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 311,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "13-Octubre-2026",
+   "titulo": "DECRETO POR EL QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DEL IMPUESTO SOBRE LA RENTA, Y EXPIDE DISPOSICIONES DE VIGENCIA TRANSITORIA (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS, EN TÉRMNOS DEL DICTAMEN)",
+   "tema_clave": "Presupuesto y Hacienda",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 225,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 29,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 59,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 54,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 7,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 40,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 31,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 2,
+     "en_contra": 25,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 30
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 322,
+    "contra": 115,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 63,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=311",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 312,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "13-Octubre-2026",
+   "titulo": "DECRETO QUE EXPIDE LA LEY DE INGRESOS DE LA FEDERACIÓN PARA EL EJERCICIO FISCAL DE 2027 (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": "Presupuesto y Hacienda",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 229,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 25,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 61,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 8,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 56,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 43,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 34,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 2,
+     "en_contra": 23,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 30
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 331,
+    "contra": 118,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 51,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=312",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 313,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "13-Octubre-2026",
+   "titulo": "DECRETO QUE EXPIDE LA LEY DE INGRESOS DE LA FEDERACIÓN PARA EL EJERCICIO FISCAL DE 2027 (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS, EN TÉRMINOS DEL DICTAMEN Y CON LAS MODIFICACIONES ACEPTADAS POR LA ASAMBLEA)",
+   "tema_clave": "Presupuesto y Hacienda",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 235,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 19,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 52,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 17,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 56,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 46,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 32,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 2,
+     "en_contra": 25,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 30
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 340,
+    "contra": 109,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 51,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=313",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 297,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "14-Septiembre-2026",
+   "titulo": "DECRETO PARA INSCRIBIR CON LETRAS DE ORO EN EL MURO DE HONOR DEL SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA UNIÓN LA LEYENDA \"475 AÑOS DE LA UNIVERSIDAD DE MÉXICO (1551-2026)\" (EN LO GENERAL Y EN LO PARTICULAR)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 202,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 50,
+     "total": 252
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 54,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 15,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 47,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 14,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 40,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 31,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 22,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 7,
+     "total": 29
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 396,
+    "contra": 0,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 102,
+    "total": 498
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=297",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 325,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "18-Noviembre-2026",
+   "titulo": "DECRETO POR EL QUE SE EXPIDE LA LEY GENERAL EN MATERIA DE BIENESTAR, CUIDADO Y PROTECCIÓN DE LOS ANIMALES Y SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY FEDERAL DE SANIDAD ANIMAL; DE LA LEY GENERAL DE VIDA SILVESTRE; DE LA LEY GENERAL DEL EQUILIBRIO ECOLÓGICO Y LA PROTECCIÓN AL AMBIENTE; DE LA LEY GENERAL DE PROTECCIÓN CIVIL; Y DE LA LEY FEDERAL DE CINE Y EL AUDIOVISUAL (EN LO GENERAL Y EN LO PARTICULAR)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 241,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 12,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 62,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 7,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 62,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 43,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 32,
+     "en_contra": 0,
+     "abstencion": 2,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 29,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 29
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 470,
+    "contra": 0,
+    "abstencion": 2,
+    "asistencia_sin_voto": 0,
+    "ausente": 27,
+    "total": 499
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=325",
+   "fecha_extraccion": "2026-11-30 13:55:52"
+  },
+  {
+   "id_votacion_origen": 314,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "20-Octubre-2026",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES TRANSITORIAS DEL DECRETO POR EL QUE SE EXPIDE EL CÓDIGO NACIONAL DE PROCEDIMIENTOS CIVILES Y FAMILIARES, PUBLICADO EN EL DIARIO OFICIAL DE LA FEDERACIÓN EL 7 DE JUNIO DE 2023 (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 219,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 33,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 59,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 50,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 11,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 35,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 14,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 29,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 7,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 27,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 30
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 363,
+    "contra": 57,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 79,
+    "total": 499
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=314",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 315,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "20-Octubre-2026",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES TRANSITORIAS DEL DECRETO POR EL QUE SE EXPIDE EL CÓDIGO NACIONAL DE PROCEDIMIENTOS CIVILES Y FAMILIARES, PUBLICADO EN EL DIARIO OFICIAL DE LA FEDERACIÓN EL 7 DE JUNIO DE 2023 (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS, CON LAS MODIFICACIONES ACEPTADAS POR LA ASAMBLEA Y EN TÉRMINOS DEL DICTAMEN)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 218,
+     "en_contra": 0,
+     "abstencion": 2,
+     "solo_asistencia": 0,
+     "ausente": 33,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 59,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 52,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 38,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 11,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 32,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 28,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 30
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 367,
+    "contra": 60,
+    "abstencion": 2,
+    "asistencia_sin_voto": 0,
+    "ausente": 70,
+    "total": 499
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=315",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 316,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "20-Octubre-2026",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MATERIA DE TRATA DE PERSONAS Y PARA LA PROTECCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE ESTOS DELITOS, EN MATERIA DE RECLUTAMIENTO CRIMINAL (EN LO GENERAL Y EN LO PARTICULAR)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 225,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 29,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 55,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 14,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 51,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 36,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 13,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 31,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 21,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 30
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 419,
+    "contra": 0,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 81,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=316",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 317,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "21-Octubre-2026",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL FEDERAL Y DE LA LEY FEDERAL DE PROTECCIÓN A LA PROPIEDAD INDUSTRIAL (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": "Justicia y Prisión Preventiva",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 219,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 35,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 58,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 11,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 54,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 39,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 31,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 28,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 30
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 312,
+    "contra": 119,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 69,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=317",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 318,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "21-Octubre-2026",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL FEDERAL Y DE LA LEY FEDERAL DE PROTECCIÓN A LA PROPIEDAD INDUSTRIAL (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS, EN TÉRMINOS DEL DICTAMEN)",
+   "tema_clave": "Justicia y Prisión Preventiva",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 208,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 46,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 39,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 30,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 43,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 17,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 30,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 19,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 26,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 21,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 30
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 281,
+    "contra": 87,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 132,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=318",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 298,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "22-Septiembre-2026",
+   "titulo": "DECRETO POR EL QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 82, 116 Y 122 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN MATERIA DE NACIONALIDAD ÚNICA PARA EL EJERCICIO DE LA TITULARIDAD DE LOS PODERES EJECUTIVOS FEDERAL Y LOCALES (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 242,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 11,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 59,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 54,
+     "en_contra": 0,
+     "abstencion": 1,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 47,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 31,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 26,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 29
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 344,
+    "contra": 116,
+    "abstencion": 1,
+    "asistencia_sin_voto": 0,
+    "ausente": 38,
+    "total": 499
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=298",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 299,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "22-Septiembre-2026",
+   "titulo": "DECRETO POR EL QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 82, 116 Y 122 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN MATERIA DE NACIONALIDAD ÚNICA PARA EL EJERCICIO DE LA TITULARIDAD DE LOS PODERES EJECUTIVOS FEDERAL Y LOCALES (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS EN TÉRMINOS DEL DICTAMEN)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 239,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 14,
+     "total": 253
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 57,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 12,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 53,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 8,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 42,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 7,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 28,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 24,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 29
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 1,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 334,
+    "contra": 109,
+    "abstencion": 1,
+    "asistencia_sin_voto": 0,
+    "ausente": 55,
+    "total": 499
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=299",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 24,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "27-Octubre-2026",
+   "titulo": "De la Comisión de Presupuesto y Cuenta Pública, relativo a la Cuenta de la Hacienda Pública Federal, correspondiente al Ejercicio Fiscal 2024 (en lo general y en lo particular). 27 de octubre de 2026\">",
+   "tema_clave": "Presupuesto y Hacienda",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 230,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 25,
+     "total": 255
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 60,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 53,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 7,
+     "total": 60
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 38,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 11,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 32,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 24,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 30
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 321,
+    "contra": 117,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 62,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://gaceta.diputados.gob.mx/Gaceta/Votaciones/66/tabla3or1-24.php3",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 25,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "27-Octubre-2026",
+   "titulo": "De la Comisión de Economía, Comercio y Competitividad, con proyecto de decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Inversión Extranjera (en lo general y en lo particular los artículos no reservados). 27 de octubre de 2026\">",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 231,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 24,
+     "total": 255
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 60,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 50,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 60
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 32,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 17,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 32,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 25,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 30
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 314,
+    "contra": 117,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 69,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://gaceta.diputados.gob.mx/Gaceta/Votaciones/66/tabla3or1-25.php3",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 26,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "27-Octubre-2026",
+   "titulo": "De la Comisión de Economía, Comercio y Competitividad, con proyecto de decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Inversión Extranjera (en lo particular los artículos reservados, en términos del dictamen). 27 de octubre de 2026\">",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 232,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 23,
+     "total": 255
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 58,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 11,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 52,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 8,
+     "total": 60
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 36,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 13,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 27,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 21,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 30
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 321,
+    "contra": 106,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 73,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://gaceta.diputados.gob.mx/Gaceta/Votaciones/66/tabla3or1-26.php3",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 27,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "3-Noviembre-2026",
+   "titulo": "De la Comisión de Hacienda y Crédito Público, con proyecto de decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta y se expiden disposiciones de vigencia transitoria (en lo general y en lo particular). 03 de noviembre de 2026\">",
+   "tema_clave": "Presupuesto y Hacienda",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 225,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 30,
+     "total": 255
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 61,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 8,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 52,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 47,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 31,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 24,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 29
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 349,
+    "contra": 92,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 59,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://gaceta.diputados.gob.mx/Gaceta/Votaciones/66/tabla3or1-27.php3",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 300,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "6-Octubre-2026",
+   "titulo": "PROYECTO DE DECRETO POR EL QUE SE EXPIDE LA LEY DE ECONOMÍA DIGITAL PARA PAGOS DIGITALES Y ELECTRÓNICOS (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 236,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 18,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 61,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 8,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 52,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 41,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 7,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 33,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 27,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 29
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 330,
+    "contra": 122,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 48,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=300",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 301,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "6-Octubre-2026",
+   "titulo": "PROYECTO DE DECRETO POR EL QUE SE EXPIDE LA LEY DE ECONOMÍA DIGITAL PARA PAGOS DIGITALES Y ELECTRÓNICOS (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS, EN TÉRMINOS DEL DICTAMEN)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 230,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 24,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 63,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 54,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 7,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 43,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 32,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 26,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 29
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 327,
+    "contra": 122,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 51,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=301",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 302,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "6-Octubre-2026",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ADUANERA (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 236,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 18,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 59,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 55,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 43,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 33,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 26,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 29
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 334,
+    "contra": 119,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 47,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=302",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 303,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "6-Octubre-2026",
+   "titulo": "DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ADUANERA (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS, EN TÉRMINOS DEL DICTAMEN)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 239,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 15,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 58,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 11,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 57,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 41,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 8,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 33,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 23,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 29
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 338,
+    "contra": 114,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 48,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=303",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 304,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "6-Octubre-2026",
+   "titulo": "DECRETO POR EL QUE SE EXPIDE LA LEY GENERAL PARA EL FORTALECIMIENTO Y ARMONIZACIÓN CATASTRAL Y REGISTRAL (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 230,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 24,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 52,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 17,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 55,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 39,
+     "en_contra": 0,
+     "abstencion": 1,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 32,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 23,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 29
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 324,
+    "contra": 107,
+    "abstencion": 1,
+    "asistencia_sin_voto": 0,
+    "ausente": 68,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=304",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 305,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "6-Octubre-2026",
+   "titulo": "DECRETO POR EL QUE SE EXPIDE LA LEY GENERAL PARA EL FORTALECIMIENTO Y ARMONIZACIÓN CATASTRAL Y REGISTRAL (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS, EN TÉRMINOS DEL DICTAMEN Y CON LA MODIFICACIÓN ACEPTADA POR LA ASAMBLEA)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 215,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 39,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 38,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 31,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 50,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 11,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 34,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 15,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 31,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 23,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 6,
+     "total": 29
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 299,
+    "contra": 92,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 109,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=305",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 306,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "7-Octubre-2026",
+   "titulo": "DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 114 OCTIES Y SE ADICIONAN LOS ARTÍCULOS 114 NONIES Y 232 SEPTIES A LA LEY FEDERAL DEL DERECHO DE AUTOR, EN MATERIA DE RESPONSABILIDAD SECUNDARIA PARA PROVEEDORES DE SERVICIOS DE INTERNET (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 232,
+     "en_contra": 0,
+     "abstencion": 1,
+     "solo_asistencia": 0,
+     "ausente": 21,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 59,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 52,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 8,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 41,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 7,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 26,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 11,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 26,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 29
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 325,
+    "contra": 114,
+    "abstencion": 1,
+    "asistencia_sin_voto": 0,
+    "ausente": 60,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=306",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 307,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "7-Octubre-2026",
+   "titulo": "DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 114 OCTIES Y SE ADICIONAN LOS ARTÍCULOS 114 NONIES Y 232 SEPTIES A LA LEY FEDERAL DEL DERECHO DE AUTOR, EN MATERIA DE RESPONSABILIDAD SECUNDARIA PARA PROVEEDORES DE SERVICIOS DE INTERNET (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS, EN TÉRMINOS DEL DICTAMEN)",
+   "tema_clave": null,
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 224,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 30,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 50,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 19,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 48,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 12,
+     "total": 61
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 38,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 24,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 13,
+     "total": 37
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 20,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 9,
+     "total": 29
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 0,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 310,
+    "contra": 97,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 93,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=307",
+   "fecha_extraccion": "2026-11-08 15:32:55"
+  },
+  {
+   "id_votacion_origen": 323,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "9-Noviembre-2026",
+   "titulo": "PROYECTO DE PRESUPUESTO DE EGRESOS DE LA FEDERACIÓN PARA EL EJERCICIO FISCAL 2027 (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)",
+   "tema_clave": "Presupuesto y Hacienda",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 244,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 10,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 66,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 55,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 7,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 45,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 36,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 27,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 2,
+     "total": 29
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 372,
+    "contra": 102,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 26,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=323",
+   "fecha_extraccion": "2026-11-30 13:55:52"
+  },
+  {
+   "id_votacion_origen": 324,
+   "camara": "Diputados",
+   "legislatura": 66,
+   "fecha": "9-Noviembre-2026",
+   "titulo": "PROYECTO DE PRESUPUESTO DE EGRESOS DE LA FEDERACIÓN PARA EL EJERCICIO FISCAL 2027 (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS EN TÉRMINOS DEL DICTAMEN)",
+   "tema_clave": "Presupuesto y Hacienda",
+   "bancadas": {
+    "MORENA": {
+     "partido_id_sitl": 14,
+     "partido": "MORENA",
+     "a_favor": 249,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 254
+    },
+    "PAN": {
+     "partido_id_sitl": 3,
+     "partido": "PAN",
+     "a_favor": 0,
+     "en_contra": 65,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 4,
+     "total": 69
+    },
+    "PVEM": {
+     "partido_id_sitl": 5,
+     "partido": "PVEM",
+     "a_favor": 57,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 5,
+     "total": 62
+    },
+    "PT": {
+     "partido_id_sitl": 4,
+     "partido": "PT",
+     "a_favor": 45,
+     "en_contra": 1,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 3,
+     "total": 49
+    },
+    "PRI": {
+     "partido_id_sitl": 1,
+     "partido": "PRI",
+     "a_favor": 0,
+     "en_contra": 36,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 36
+    },
+    "MC": {
+     "partido_id_sitl": 6,
+     "partido": "MC",
+     "a_favor": 0,
+     "en_contra": 28,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 1,
+     "total": 29
+    },
+    "IND": {
+     "partido_id_sitl": 9,
+     "partido": "IND",
+     "a_favor": 1,
+     "en_contra": 0,
+     "abstencion": 0,
+     "solo_asistencia": 0,
+     "ausente": 0,
+     "total": 1
+    }
+   },
+   "totales": {
+    "favor": 352,
+    "contra": 130,
+    "abstencion": 0,
+    "asistencia_sin_voto": 0,
+    "ausente": 18,
+    "total": 500
+   },
+   "resultado": "Aprobado",
+   "fuente_url": "https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=324",
+   "fecha_extraccion": "2026-11-30 13:55:52"
+  }
+ ]
+}
