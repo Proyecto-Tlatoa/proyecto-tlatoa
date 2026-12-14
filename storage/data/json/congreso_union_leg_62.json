@@ -4,10 +4,10 @@
         "alcance": "Nacional (32 Entidades Federativas)",
         "generado_en": "2026-10-13T17:30:25+02:00",
         "total_diputados": 501,
-        "total_senadores": 96,
-        "total_general": 597,
+        "total_senadores": 97,
+        "total_general": 598,
         "fuente_url": "https://sitllxii.diputados.gob.mx/listado_diputados_gpnp.php?tipot=TOTAL",
-        "fecha_extraccion": "2026-11-06"
+        "fecha_extraccion": "2026-11-08"
     },
     "diputados": [
         {
@@ -62546,6 +62546,61 @@
                 "titular_nombre": null,
                 "suplente_referencia_sil": null,
                 "fecha_extraccion": "2026-10-13T17:30:24+02:00"
+            }
+        },
+        {
+            "slug": "barrales-magdaleno-maria-alejandra-senadora-lxii",
+            "referencia_sil": "9218030",
+            "nombre_completo": "Barrales Magdaleno María Alejandra",
+            "camara": "Senadores",
+            "legislatura": 62,
+            "partido": "PRD",
+            "principio_eleccion": "Mayoría Relativa",
+            "entidad": "Distrito Federal",
+            "distrito": "Senaduría de la República",
+            "tipo_cargo": "Propietaria",
+            "suplente_nombre": "Martha Angélica Tagle Martínez",
+            "fecha_toma_protesta": "29/08/2012",
+            "fecha_nacimiento": null,
+            "correo_institucional": null,
+            "telefono": null,
+            "ubicacion_oficina": "Senado de la República",
+            "ultimo_grado_estudios": null,
+            "preparacion_academica": null,
+            "experiencia_legislativa_resumen": null,
+            "foto_oficial_url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9218030.jpg",
+            "foto_local_path": null,
+            "total_comisiones": 0,
+            "comisiones": [],
+            "trayectoria_politica": [],
+            "trayectoria_legislativa": [],
+            "trayectoria_administrativa": [],
+            "escolaridad_detalle": [],
+            "licencias": [
+                {
+                    "tipo": "Licencia por tiempo indefinido",
+                    "fecha_inicio": "22/07/2015",
+                    "fecha_fin": null,
+                    "estatus": "Baja"
+                },
+                {
+                    "tipo": "Reincorporación",
+                    "fecha_inicio": "28/03/2017",
+                    "fecha_fin": null,
+                    "estatus": "Activo"
+                }
+            ],
+            "iniciativas": [],
+            "puntos_acuerdo": [],
+            "redes_sociales": [],
+            "metadata": {
+                "fuente": "SIL SEGOB",
+                "fuente_url": "http://sil.gobernacion.gob.mx/Numeralia/Legisladores/resultadosNumeraliaLegisladores.php?Legislatura=62&Camara=2",
+                "titular_referencia_sil": null,
+                "titular_nombre": null,
+                "suplente_referencia_sil": "9218079",
+                "fecha_extraccion": "2026-11-08",
+                "nota_licencias": "Licencia por tiempo indefinido concedida por la Comisión Permanente el 22/07/2015 (Senado, comunicacion.senado.gob.mx, boletín 22-jul-2015); suplente Martha Angélica Tagle Martínez rindió protesta el 04/08/2015. Reincorporación 28/03/2017 (El Informador 28-mar-2017; Excélsior 24-mar-2017 notificó el retorno al pleno). Segunda licencia indefinida solicitada dic-2017 para contender por la Jefatura de Gobierno (El Universal 14-dic-2017); fecha efectiva no verificada en fuente oficial en esta sesión."
             }
         },
         {
