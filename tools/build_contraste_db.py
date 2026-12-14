@@ -51,9 +51,17 @@ CREATE INDEX IF NOT EXISTS idx_contraste_entidad
 
 
 def load_records():
-    """Lee todos los JSON de contraste y devuelve (lote, archivo, registro)."""
+    """Lee todos los JSON de contraste y devuelve (lote, archivo, registro).
+
+    Se leen dos patrones: contraste_*.json (convención del dataset) y
+    sanciones_pdn_*.json, que es el nombre que escribe el servicio de
+    extracción PDN (src/Services/AnticorrupcionScraperService.php). Sin el
+    segundo patrón, la salida del servicio no entraba en contraste.db.
+    """
     records = []
-    for path in sorted(CONTRASTE_DIR.glob("contraste_*.json")):
+    paths = sorted(set(CONTRASTE_DIR.glob("contraste_*.json"))
+                   | set(CONTRASTE_DIR.glob("sanciones_pdn_*.json")))
+    for path in paths:
         data = json.loads(path.read_text(encoding="utf-8"))
         errors = validate_dataset(data, str(path))
         if errors:

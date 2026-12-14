@@ -222,6 +222,52 @@ class UpsertDbTests(unittest.TestCase):
         self.assertFalse(so.DB_BACKUP_DIR.exists())
 
 
+class EsActivoBuilderTests(unittest.TestCase):
+    """Decisión 1 (2026-11-10): es_activo LXVI solo para curules según el
+    listado SIL, y alcaldes solo si es_vigente. Funciones puras."""
+
+    def test_diputado_lxvi_solo_si_ref_en_lista(self):
+        from build_mobile_db import diputado_lxvi_es_activo
+        activas = {"9228115", "9228135"}
+        self.assertEqual(diputado_lxvi_es_activo({"referencia_sil": "9228115"}, activas), 1)
+        self.assertEqual(diputado_lxvi_es_activo({"referencia_sil": "9228999"}, activas), 0)
+        self.assertEqual(diputado_lxvi_es_activo({"referencia_sil": "9228115"}, None), 1)
+
+    def test_alcalde_solo_vigente(self):
+        from build_mobile_db import alcalde_es_activo
+        self.assertEqual(alcalde_es_activo({"es_vigente": True}), 1)
+        self.assertEqual(alcalde_es_activo({"es_vigente": False}), 0)
+        self.assertEqual(alcalde_es_activo({}), 0)
+
+    def test_leg66_referencias_activas_lee_metadata(self):
+        from build_mobile_db import leg66_referencias_activas
+        data = {"metadata": {"referencias_sil_activas": ["1", "2"]}}
+        self.assertEqual(leg66_referencias_activas(data), {"1", "2"})
+        self.assertIsNone(leg66_referencias_activas({"metadata": {}}))
+        self.assertIsNone(leg66_referencias_activas({}))
+
+    def test_archivo_leg66_lista_activa_sil_500(self):
+        """Decisión 1 (2026-11-10): el archivo LXVI trae la lista activa del
+        SIL (500 refs, listado fresco 2026-11-10). Tras la decisión 2, las
+        500 están en el archivo (484 originales + 15 RP + 1 suplente nuevo).
+        Actualización 2026-11-23 (scrapeo semanal): la lista se refrescó
+        contra el roster SITL (2 cambios de curul: Santiago Rodríguez sale,
+        entra su suplente Bonifaz Moedano; López Hernández sale, se
+        reincorpora la titular Olguín Serna). Siguen 500 refs, todas en
+        el archivo (ahora 551 diputados)."""
+        path = Path(__file__).resolve().parent.parent / "storage" / "data" / "json" / "congreso_union_leg_66.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        meta = data["metadata"]
+        refs = meta["referencias_sil_activas"]
+        self.assertEqual(len(refs), 500)
+        self.assertEqual(len(set(refs)), 500)
+        self.assertEqual(meta["fecha_lista_activa"], "2026-11-23")
+        self.assertIn("sitl.diputados.gob.mx", meta["fuente_lista_activa"])
+        en_archivo = {p["referencia_sil"] for p in data["diputados"]}
+        self.assertEqual(len(en_archivo), 551)
+        self.assertEqual(len(set(refs) & en_archivo), 500)
+
+
 class GuardTests(unittest.TestCase):
     def test_caida_por_encima_del_umbral_aborta(self):
         with self.assertRaises(SystemExit):
@@ -266,13 +312,13 @@ class EsActivoLocalTests(unittest.TestCase):
         self.assertIn("json/congreso_cdmx_aldf_leg_7.json", hist)
         self.assertNotIn("json/congreso_cdmx_leg_3.json", hist)
 
-    def test_archivos_locales_vigentes_son_36(self):
+    def test_archivos_locales_vigentes_son_33(self):
         hist = historical_local_files()
         base = Path(__file__).resolve().parent.parent / "storage" / "data" / "json"
         vigentes = [p for p in base.glob("congreso_*_leg_*.json")
                     if not p.name.startswith("congreso_union_")
                     and f"json/{p.name}" not in hist]
-        self.assertEqual(len(vigentes), 36)
+        self.assertEqual(len(vigentes), 33)  # 36 - 3 duplicados vigentes borrados 2026-12-14 (decision 15)
 
     def test_diputados_vigentes_unicos_son_1122(self):
         hist = historical_local_files()
@@ -290,6 +336,69 @@ class EsActivoLocalTests(unittest.TestCase):
             for d in lst:
                 seen.add(d.get("slug") or slugify(d.get("nombre_completo") or ""))
         self.assertEqual(len(seen), 1122)
+
+
+class ContrasteSancionesTests(unittest.TestCase):
+    """El builder de contraste debe leer sanciones_pdn_*.json, el nombre que
+    escribe el servicio de extracción PDN (antes solo leía contraste_*.json
+    y su salida no entraba en contraste.db). Todo en directorios temporales."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        self.dir_contraste = self.root / "contraste"
+        self.dir_contraste.mkdir()
+        import build_contraste_db as bcd
+        self.bcd = bcd
+        self._orig_dir = bcd.CONTRASTE_DIR
+        self._orig_db = bcd.DB_PATH
+        bcd.CONTRASTE_DIR = self.dir_contraste
+        bcd.DB_PATH = self.root / "contraste.db"
+
+    def tearDown(self):
+        self.bcd.CONTRASTE_DIR = self._orig_dir
+        self.bcd.DB_PATH = self._orig_db
+        self.tmp.cleanup()
+
+    def _dataset_sancion(self):
+        return {"lote": "contraste_sanciones_pdn_prueba",
+                "fecha_contraste": "2026-11-09",
+                "registros": [{"referencia_sil": "PDN-S3-PRUEBA-1",
+                               "nombre_completo": "Perez Lopez Ana",
+                               "cargo": "Servidor público sancionado",
+                               "entidad": "Jalisco",
+                               "dato_contrastado": "Sanción firme (PDN Sistema 3): prueba.",
+                               "valor_oficial": "No existe en canónico.",
+                               "estado_frescura": "[Fuente Actualizada No Oficial]",
+                               "fecha_contraste": "2026-11-09",
+                               "notas": "Prueba de alineación extracción-carga."}]}
+
+    def test_glob_sanciones_pdn_carga_en_load_records(self):
+        write_json(self.dir_contraste / "sanciones_pdn_2026-11-09.json",
+                   self._dataset_sancion())
+        write_json(self.dir_contraste / "contraste_prueba_2026-11-09.json",
+                   self._dataset_sancion())
+        records = self.bcd.load_records()
+        archivos = {archivo for _lote, archivo, _rec in records}
+        self.assertIn("sanciones_pdn_2026-11-09.json", archivos)
+        self.assertIn("contraste_prueba_2026-11-09.json", archivos)
+
+    def test_rebuild_incluye_sanciones_pdn_en_contraste_db(self):
+        write_json(self.dir_contraste / "sanciones_pdn_2026-11-09.json",
+                   self._dataset_sancion())
+        self.bcd.main()
+        conn = sqlite3.connect(self.bcd.DB_PATH)
+        try:
+            total = conn.execute("SELECT COUNT(*) FROM contraste").fetchone()[0]
+            por_archivo = conn.execute(
+                "SELECT COUNT(*) FROM contraste "
+                "WHERE archivo = 'sanciones_pdn_2026-11-09.json'").fetchone()[0]
+            integrity = conn.execute("PRAGMA integrity_check").fetchone()[0]
+        finally:
+            conn.close()
+        self.assertEqual(total, 1)
+        self.assertEqual(por_archivo, 1)
+        self.assertEqual(integrity, "ok")
 
 
 if __name__ == "__main__":
