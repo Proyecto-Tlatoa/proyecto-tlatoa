@@ -1,0 +1,784 @@
+{
+ "metadata": {
+  "congreso": "Congreso del Estado de Chiapas",
+  "entidad": "Chiapas",
+  "camara": "Congreso del Estado de Chiapas",
+  "legislatura": 61,
+  "periodo": "2001-2004",
+  "total_legisladores": 40,
+  "clave_entidad": "CHIS",
+  "fuente_oficial": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+  "fecha_actualizacion": "2026-11-08 20:30:00",
+  "total_diputados": 40,
+  "partidos": {
+   "PRI": 24,
+   "PAN": 5,
+   "PRD": 7,
+   "PT": 2,
+   "PVEM": 1,
+   "PAS": 1
+  }
+ },
+ "diputados": [
+  {
+   "referencia_sil": "chis_leg61_01",
+   "nombre_completo": "Juan José Sabines Guerrero",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 1",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "60b6979b2f6dddc9ce3345bc6bdf43efa1cb636ee48cf222aaa1c172d47f9626"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_02",
+   "nombre_completo": "Carlos Alberto Palomeque",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 2",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e43cfe641df20426856869007381ae65277e60788096435ba45bd826a1d79d9e"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_03",
+   "nombre_completo": "Agustín Santiago Albores",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 3",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "ea4bad4ce8b39725f3439806f905564c0e8e8a49b8d47238bfa1e067cb8a690d"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_04",
+   "nombre_completo": "Jesús Alejo Orantes Ruíz",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 4",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f3eaaeef0fd5a449549e57b7ee71e2cdee35e8d10b212e0256765cb6d37b3ae9"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_05",
+   "nombre_completo": "José Marcos Abadia Rincón",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 5",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "b19766499dcc613da5e7529266e1d0ca1c89a235b525f97b4d4e29aa81ff0188"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_06",
+   "nombre_completo": "Víctor Hugo Ruiz Guillén",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 6",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "dd0256436792961ce326f4833fc24fd6a114f73c6dcaa0b2c93735de5d7aec57"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_07",
+   "nombre_completo": "Pedro Chulín Jiménez",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 7",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "d53a1edd640c72cae9d284e473b4fc85926b41131c6c5062997376ffafae8772"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_08",
+   "nombre_completo": "Edgar Martín Ramírez Ruíz",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 8",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "b6a9eee058b7fca4b1d150fdb13acb1e105f1e3788acc133ed9edf6a60c4d874"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_09",
+   "nombre_completo": "José Alfredo Molina López",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 9",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "427d6180b30efb0c8365b3ce3e4532a8ff06b1db1e2fc9601508a93b212d722c"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_10",
+   "nombre_completo": "Julio César González Hernández",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 10",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f3b2903586bef88523b2e4153df2edd6ba15e3bb6705a1e2b6a2439c34f646f3"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_11",
+   "nombre_completo": "Felipe de Jesús Velasco Aguilar",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 11",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "936d044aa50d5fd00a1f7569e020c3017db9c1dfa9f46b66045b460cf5731f6a"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_12",
+   "nombre_completo": "Pedro Aldecoa Burelo",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 13",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f61247fb1b50d4598a6ebaa1e3bd0646d2a0ba96b52ceed852598df050cf93ec"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_13",
+   "nombre_completo": "Rodolfo Martínez Morales",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 13",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "147882c9274ae1b1fcf1793a87d65c9ab8c194006c7dcc3e53e7e57c954720fc"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_14",
+   "nombre_completo": "Carlos César Santiago",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRD",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 14",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "55d9b3cf8a3e9c20df46ae53f9ef0f13dfbc870573c9d56298733ca8e9970b5d"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_15",
+   "nombre_completo": "Alberto Cruz Chirino",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 15",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "337ad095e2fbf3d0d07867c06428e2d056328e1e0f975088236b0f544a570ac5"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_16",
+   "nombre_completo": "Miguel Angel Citalán Córdova",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 16",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "97e073dc24067ea6584f8af84adc8b89e0bfcac81e5c469c9d7b56969df91262"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_17",
+   "nombre_completo": "Pedro San Cristobal López",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 17",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "084f3f879e648ed513fd724a7dd2e917d76096b2d60805681ad4c0518e20f5a4"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_18",
+   "nombre_completo": "Blas Zamora Martínez",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 18",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "6dac1b7216cf0d9156e1bedc5c06e29a2d99edc68ebdd7d3b004fc56b740f1a8"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_19",
+   "nombre_completo": "Romeo Cruz Becerra",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 19",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "9fa833d598240053ae1666bbcceb622713691c8d19d253b291da816ef640588f"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_20",
+   "nombre_completo": "Luis Hernández Cruz",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRD",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 20",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "6cd44c84237e4babd6c298ed76a050f9f7c980d8654635fb3ffcaef5040c496c"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_21",
+   "nombre_completo": "Lorenzo Hernández Pérez",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 21",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "80461e654f46527986785d1964efc393328f628135cfde35accb3dd34870da60"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_22",
+   "nombre_completo": "Carlos Pérez Sánchez",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 22",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "12ad6e14f0f85c9261a636c628983e09d6488f18047a14112d55639dc9d94dfc"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_23",
+   "nombre_completo": "Roger Artemio Gómez Cruz",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 23",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f7dba6814030654b74682c7395a434a93d50caafbbfeafc31e9d829efa453c28"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_24",
+   "nombre_completo": "Victaliano Gerardo López",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 24",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "c0fd782eba6fc21aee177c66cd351ae756bfcab9cfe1bb7bbddbbde3b943c51e"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_25",
+   "nombre_completo": "Javier de Jesús Zepeda Constantino",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "90cd424abb84950ceb3eedf979fbd66819e7fd564fd9a4a41224857eb99daa03"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_26",
+   "nombre_completo": "Valdemar Antonio Rojas López",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "a270f7624250d615afbd673ee91d4df2d7e8ed62e8ee044609b4c8f54c1bee5e"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_27",
+   "nombre_completo": "Gloria Trinidad Luna Ruíz",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "28b0677df45f04e2e4df84eacd60badb86e1f9b4534ce9089b5fdde5bd08d27c"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_28",
+   "nombre_completo": "Juan Carlos Moreno Guillén",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "a727485dacdd57f96b4deda6c59a3e111431c718d2106fb4866b1a805404c003"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_29",
+   "nombre_completo": "Julián Nazar Morales",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "33dd1a390c0d7986af9d00b92216dea02e83cc24cfecaf439e08f959736b6a09"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_30",
+   "nombre_completo": "Blanca Ruth Esponda Espinosa",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "0924b4fae7309de6e1179242bd8e3c613fcad588c2237d57b0a6ed0ec8af94f6"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_31",
+   "nombre_completo": "Germán Jiménez Gómez",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "83750a0ed8137b076d7b19876a45bbd877a4b8989a71ed8be8637b4c8b05926a"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_32",
+   "nombre_completo": "Jorge Antonio Morales Messner",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "54e3abc762749cdb6f08e7ea362e0a8080cda279e981c7608130f57e48c963f9"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_33",
+   "nombre_completo": "Marcelino Nuñez Pérez",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "2ae6615a25d99aa175e60b88f254d83345cb906fb06df4a38872b194f6acca0a"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_34",
+   "nombre_completo": "Patricia Guzmán Moreno",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "1b9663efa247425cdfb76e2b54fe62608a179cbdb323b3335fe3364ccf31e0d3"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_35",
+   "nombre_completo": "William Balcázar Moreno",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "5da10691a5a5542c640e917ef1683e4c263a4f0e30a332bc653e8be9742341cd"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_36",
+   "nombre_completo": "Deisy Castillo Cruz",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "86423da0259a0f2dc969fce79ebde8618563fe8443a7416395ca5d07bfad4c58"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_37",
+   "nombre_completo": "Francisco Amadeo Espinosa Ramos",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PT",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "356d930c6719a87232cb0bb14056a02a38d90c45de22fb133071308705b1df7e"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_38",
+   "nombre_completo": "Domingo Hernández Méndez",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PT",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f5bed436fe525c0e32791de860c8eebdafa0a2dc3626682a665ca1b5ea9509fd"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_39",
+   "nombre_completo": "Manuel Velasco Coello",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PVEM",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "c0025f3cf49376ff5403df03adf1965b1abd656720c1de5c4ca463a9892eff26"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg61_40",
+   "nombre_completo": "Guilmar Sarmiento Gutiérrez",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 61,
+   "partido": "PAS",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIS_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "faa34974d74b3d24e5a1cceac26b1e511a7b5ecd349b8d510ed63dac54e416e5"
+   }
+  }
+ ]
+}

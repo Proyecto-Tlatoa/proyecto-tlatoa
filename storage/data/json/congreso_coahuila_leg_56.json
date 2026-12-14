@@ -1,0 +1,679 @@
+{
+ "metadata": {
+  "titulo": "H. Congreso del Estado de Coahuila - LVI Legislatura (2003-2006)",
+  "entidad": "Coahuila",
+  "camara": "Congreso Local",
+  "legislatura": 56,
+  "periodo": "2003-2006",
+  "total_legisladores": 35,
+  "generado_en": "2026-11-08T20:30:00+00:00",
+  "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm"
+ },
+ "legisladores": [
+  {
+   "referencia_sil": "COAH_leg56_01",
+   "nombre_completo": "Martha Loera Arámbula",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito I",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "2236db2d2177a67c9b5edd72671b4be6788776ff02222c6faed3d3b703a5aae7"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_02",
+   "nombre_completo": "Hilda Esthela Flores Escalera",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito II",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "810b889028b73b72ce35b1f9b6e993df514cf36a32292e3197902e92241fbc81"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_03",
+   "nombre_completo": "Jesús Alfonso Arreola Pérez",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito III",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "be83fd0001a93e86cbf064d438453d3495008dacb1ccb384ece85cdf58f0777a"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_04",
+   "nombre_completo": "José Abraham Cepeda Izaguirre",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito IV",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "35763edab1158c895ef78e6142f65039929d74115e0e6146b8f90e041c07e079"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_05",
+   "nombre_completo": "Tereso Medina Ramírez",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito V",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "a4dc7741c711d0b160470d058a76c9ade0f1841ee7efd9f86c101cf72bd35b5b"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_06",
+   "nombre_completo": "J. Fernando Castañeda Limones",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito VI",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "3037b02012a3967be61fb8e5228a7501f95608082c5125acaa9d22ff19f12dc0"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_07",
+   "nombre_completo": "Samuel González Pérez",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito VII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "004ab163f28fa6e184e8fd2b86a11d527d14dcef626c156c14667ce9879149a8"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_08",
+   "nombre_completo": "José Andrés García Villa",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito VIII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "fdd8e550fa8ba3890191ab349f602a6fcc91e447e72a01ca44074be22a8b15b5"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_09",
+   "nombre_completo": "Luis Fernando Salazar Fernández",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito IX",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "0e179538860d2e2e34136c7c72607012bf0922e9bbba0ff1d2946589bbf0431e"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_10",
+   "nombre_completo": "Jesús de León Tello",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito X",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "fbdf521064ab4d235f70eba76b9e3f773b0eaa342d21ab07426f453aa502749b"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_11",
+   "nombre_completo": "Salomón Juan Marcos Issa",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito XI",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "1a3aff409624240ff5088a568f3eb17ffc6abc07c275d15957d7796bb7c62f35"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_12",
+   "nombre_completo": "Ramón Verduzco González",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito XII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "be590733cef14264d981b1bc7a38046f98a164f7824a3c04d3ff77db8d7f97f3"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_13",
+   "nombre_completo": "Rubén Francisco Rentería Rodríguez",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito XIII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "138d765b65f9cfe4cc3cba4b1da3ddc5784442253c2975cb4926959f0811cc79"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_14",
+   "nombre_completo": "Manuel Cutberto Solís Oyervidez",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito XIV",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f7b79095c05911300b404d0daa047714a68582243b96d059f4f08b1f97c69b53"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_15",
+   "nombre_completo": "Carlos Taméz Cuellar",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito XV",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "8f07531bb3a787bcbae34f26ff6832a597d3dd0384d6bc2feac4aeb3c249fa4d"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_16",
+   "nombre_completo": "Fernando de la Fuente Villarreal",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito XVI",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "fadb2a785bd62d0ae932f60b12ef664b639d2b1a55a3d207a3fd96d55c909e41"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_17",
+   "nombre_completo": "Ramiro Flores Morales",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito XVII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "1d12bb115d92429953c6aad76237ad82c1a485de6066ca970383bcdbc7751019"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_18",
+   "nombre_completo": "Hugo Héctor Martínez González",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito XVIII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "77037770f731c806b89a6018b60d661a89da49c13871e6091580672769c2056e"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_19",
+   "nombre_completo": "Gabriel Ramos Rivera",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito XIX",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "842e60a322575aab54ebc87cefd4e67a1697795bb65f060990839137b681f5c9"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_20",
+   "nombre_completo": "Jesús Mario Flores Garza",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Coahuila",
+   "distrito": "Distrito XX",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "488d50535820b2151ee88ea3559a65cfa8e9520968947a957736a6c63b701ee7"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_21",
+   "nombre_completo": "Latiffe Eloisa Burciaga Neme",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Coahuila",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "a2b4d263c1e81f09089ab4070fd75a54b0c7ca868ef657cf25c74c94f6d63f6c"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_22",
+   "nombre_completo": "Miguel Felipe Mery Ayup",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Coahuila",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "708bb4011f47ad697531c01196d687d36880c30dc4e14a0c57ecbf9efd1da437"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_23",
+   "nombre_completo": "Gabriel Calvillo Ceniceros",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Coahuila",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "481a73cad0998045098b40c205a9d1543f61c565bd6d8437ec5f915f8413890d"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_24",
+   "nombre_completo": "Esteban Martínez Díaz",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Coahuila",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "5f68a188f00194d4872c62d9ee983b3e53d8fc6806b7be6f819769517f464910"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_25",
+   "nombre_completo": "Karla Samperio Flores",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Coahuila",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "ecd682cd5571ef9818ce616e964ff9db1c2628bd5273bf58ccc38cfa4e843cff"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_26",
+   "nombre_completo": "María Eugenia Cázares Martínez",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Coahuila",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f49f63d1335007db2df5f76e7ceddf14dfb918fe510141a278b4bf41f235dee5"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_27",
+   "nombre_completo": "José Angel Pérez Hernández",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Coahuila",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "6dcdbc7bf3ce7cadc24bbe7f9d2d081229a1e5dc6e2a236dfd0edebd6eed6bb8"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_28",
+   "nombre_completo": "José Luis Triana Sosa",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Coahuila",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "d9be4d1c01f4c2f2a8b4fa260df1298f8e0cb323744644e68402ec7366ab1d94"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_29",
+   "nombre_completo": "María Beatríz Granillo Vázquez",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Coahuila",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "5150b2edaaaec3330404c6ce71ddce6b01a7e227f719930ce7cdde77b07fe1b5"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_30",
+   "nombre_completo": "Mary Telma Guajardo Villarreal",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Coahuila",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "a52a7f1fee9bacd16bafcfd0ac9d07d859b4f258cc1c5699115aec6333b079ac"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_31",
+   "nombre_completo": "Francisco Ortíz del Campo",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Coahuila",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "2d5750398cd24c58d9acb984a684ddaa6704e92950ac4298c12f58cc3e958716"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_32",
+   "nombre_completo": "Evaristo Lenin Pérez Rivera",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "UDC",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Coahuila",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "1bbba72dea762a11a88566c29244eb5789d5e3645ecd489f2e3753b2f60a75db"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_33",
+   "nombre_completo": "Gregorio Contreras Pacheco",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "UDC",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Coahuila",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "09bac28c57610d5e462d1c8fc0db033cdda8a971df0291762d360707321352cb"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_34",
+   "nombre_completo": "Ramón Díaz Avila",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PT",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Coahuila",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "7ca37a2f2539c755e8490308a84e3a9f414f75ddad9262a0c3b9269a23fd1c6c"
+   }
+  },
+  {
+   "referencia_sil": "COAH_leg56_35",
+   "nombre_completo": "José Guadalupe Saldaña Padilla",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PT",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Coahuila",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/COAH_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "d0fa742b7ef6dedfd916c97aea2e0fb2b4f9c3aad0e7c815bcd23d5bcb4cc24c"
+   }
+  }
+ ]
+}

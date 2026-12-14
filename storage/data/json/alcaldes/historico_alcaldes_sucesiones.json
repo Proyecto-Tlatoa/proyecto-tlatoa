@@ -1,0 +1,161 @@
+{
+ "metadata": {
+  "titulo": "Alcaldes salientes por sucesion anticipada 2024-2027",
+  "descripcion": "Titulares electos 2024-2027 sustituidos antes del fin del periodo por acto oficial (congreso local o cabildo). El titular vigente esta en directorio_nacional_alcaldes_vigentes.json.",
+  "etiqueta_frescura": "[Información Historica]",
+  "fecha_actualizacion": "2026-12-14",
+  "total_registros": 5
+ },
+ "alcaldes": [
+  {
+   "cvegeo": "07046",
+   "entidad": "Chiapas",
+   "cve_ent": 7,
+   "municipio": "Jiquipilas",
+   "cve_mun": 46,
+   "nombre_completo": "Blanca Yaneth Chiu Lopez",
+   "periodo": "2024-2027",
+   "ano_inicio": 2024,
+   "ano_fin": 2027,
+   "partido": "MORENA",
+   "es_vigente": false,
+   "genero": "F",
+   "reeleccion": false,
+   "margen_victoria": 0.0374,
+   "segundo_lugar": "Cesar Hugo Lazaro Rodriguez",
+   "partido_segundo_lugar": "PVEM",
+   "tipo_cargo": "Presidente Municipal Constitucional",
+   "notas": "Titular electa 2024-2027. El Congreso de Chiapas declaro su separacion y designo sustituta el 2026-05-21 (Gaceta LXIX num. 166; boletin 2871).",
+   "metadata": {
+    "fuente_url": "https://www.congresochiapas.gob.mx",
+    "fecha_extraccion": "2026-12-14",
+    "fuente_original": {
+     "fuente_url": "https://github.com/emagar/elecRetrns (CIDAC / OPLEs / INAFED)",
+     "fecha_extraccion": "2026-10-15"
+    }
+   },
+   "fecha_inicio_mandato": null,
+   "fecha_fin_mandato": "2026-05-21"
+  },
+  {
+   "cvegeo": "21170",
+   "entidad": "Puebla",
+   "cve_ent": 21,
+   "municipio": "Tepeyahualco",
+   "cve_mun": 170,
+   "nombre_completo": "Said De Jesus Godos Luna",
+   "periodo": "2024-2027",
+   "ano_inicio": 2024,
+   "ano_fin": 2027,
+   "partido": "MC",
+   "es_vigente": false,
+   "genero": "M",
+   "reeleccion": false,
+   "margen_victoria": 0.1498,
+   "segundo_lugar": "Marco Antonio Huesca Lopez",
+   "partido_segundo_lugar": "PNA",
+   "tipo_cargo": "Presidente Municipal Constitucional",
+   "notas": "Titular electo 2024-2027. Mandato revocado por el Congreso de Puebla el 2026-09-12 (boletin 2138); se declaro la desaparicion del Ayuntamiento y se designo Concejo Municipal.",
+   "metadata": {
+    "fuente_url": "https://www.congresopuebla.gob.mx",
+    "fecha_extraccion": "2026-12-14",
+    "fuente_original": {
+     "fuente_url": "https://github.com/emagar/elecRetrns (CIDAC / OPLEs / INAFED)",
+     "fecha_extraccion": "2026-10-15"
+    }
+   },
+   "fecha_inicio_mandato": null,
+   "fecha_fin_mandato": "2026-09-12"
+  },
+  {
+   "cvegeo": "21003",
+   "entidad": "Puebla",
+   "cve_ent": 21,
+   "municipio": "Acatlan",
+   "cve_mun": 3,
+   "nombre_completo": "Guadalupe Lucero Barcenas",
+   "periodo": "2024-2027",
+   "ano_inicio": 2024,
+   "ano_fin": 2027,
+   "partido": "MORENA",
+   "es_vigente": false,
+   "genero": "F",
+   "reeleccion": false,
+   "margen_victoria": 0.0029,
+   "segundo_lugar": "Alejandro Cordova Guerrero",
+   "partido_segundo_lugar": "PT-FXM",
+   "tipo_cargo": "Presidente Municipal Constitucional",
+   "notas": "Titular electa 2024-2027. Mandato revocado por el Congreso de Puebla el 2026-09-12 (boletin 2138) por conflicto interno con el Cabildo (no es caso Operacion Enjambre); se declaro la desaparicion del Ayuntamiento y se designo Concejo Municipal.",
+   "metadata": {
+    "fuente_url": "https://www.congresopuebla.gob.mx",
+    "fecha_extraccion": "2026-12-14",
+    "fuente_original": {
+     "fuente_url": "https://github.com/emagar/elecRetrns (CIDAC / OPLEs / INAFED)",
+     "fecha_extraccion": "2026-10-15"
+    }
+   },
+   "fecha_inicio_mandato": null,
+   "fecha_fin_mandato": "2026-09-12"
+  },
+  {
+   "cvegeo": "15110",
+   "entidad": "Estado de México",
+   "cve_ent": 15,
+   "municipio": "Valle De Bravo",
+   "cve_mun": 110,
+   "nombre_completo": "Michelle Nuñez Ponce",
+   "periodo": "2024-2027",
+   "ano_inicio": 2024,
+   "ano_fin": 2027,
+   "partido": "PVEM-PT-MORENA",
+   "es_vigente": false,
+   "genero": "F",
+   "reeleccion": false,
+   "margen_victoria": 0.1709,
+   "segundo_lugar": "Zudikey Rodriguez Nuñez",
+   "partido_segundo_lugar": "PAN-PRI-PRD-PNA",
+   "tipo_cargo": "Presidente Municipal Constitucional",
+   "notas": "Titular electa 2024-2027. El Cabildo acepto su ausencia definitiva el 2026-12-10 y tomo protesta a la suplente electa. Encargada interina previa: Velia Rebeca Reyes Estrada, 2026-12-03 a 2026-12-10.",
+   "metadata": {
+    "fuente_url": null,
+    "fecha_extraccion": "2026-12-14",
+    "fuente_original": {
+     "fuente_url": "https://github.com/emagar/elecRetrns (CIDAC / OPLEs / INAFED)",
+     "fecha_extraccion": "2026-10-15"
+    }
+   },
+   "fecha_inicio_mandato": null,
+   "fecha_fin_mandato": "2026-12-10"
+  },
+  {
+   "cvegeo": "15078",
+   "entidad": "Estado de México",
+   "cve_ent": 15,
+   "municipio": "Santo Tomas",
+   "cve_mun": 78,
+   "nombre_completo": "Pedro Luis Hernandez De Paz",
+   "periodo": "2024-2027",
+   "ano_inicio": 2024,
+   "ano_fin": 2027,
+   "partido": "PAN-PRI-PRD-PNA",
+   "es_vigente": false,
+   "genero": "M",
+   "reeleccion": false,
+   "margen_victoria": 0.1224,
+   "segundo_lugar": null,
+   "partido_segundo_lugar": "PVEM-PT-MORENA",
+   "tipo_cargo": "Presidente Municipal Constitucional",
+   "notas": "Titular electo 2024-2027; no ejercio el cargo. Huyó en su toma de protesta el 2024-12-17 y fue detenido en feb-2025. El suplente electo rindio protesta el 2024-12-31.",
+   "metadata": {
+    "fuente_url": "https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/bdo/bdo2026/bdo080.pdf",
+    "fecha_extraccion": "2026-12-14",
+    "fuente_original": {
+     "fuente_url": "https://github.com/emagar/elecRetrns (CIDAC / OPLEs / INAFED)",
+     "fecha_extraccion": "2026-10-15"
+    }
+   },
+   "fecha_inicio_mandato": null,
+   "fecha_fin_mandato": "2024-12-31"
+  }
+ ]
+}

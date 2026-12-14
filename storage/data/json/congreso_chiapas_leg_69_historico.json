@@ -1,0 +1,471 @@
+{
+ "metadata": {
+  "congreso": "Congreso del Estado de Chiapas",
+  "entidad": "Chiapas",
+  "clave_entidad": "CHIS",
+  "legislatura": 69,
+  "periodo": "2024-2027",
+  "fuente_oficial": "https://web.congresochiapas.gob.mx/organizacion/diputados",
+  "fuente_electoral": "https://www.iepc-chiapas.org.mx/archivos/PELO2024/INTEGRACION_DE_DIPUTACIONES_2oct.pdf",
+  "fecha_extraccion": "2026-11-30",
+  "total_diputados": 13,
+  "nota": "Titulares originales de la LXIX sustituidos o no confirmados por los listados oficiales vigentes; conservados como históricos, no borrados. 4 MR sustituidos por su suplente registrado en el IEPC (Avendaño, Alejandra Gómez, Brito, Guirao). 9 RP no están ni en el PDF del IEPC ni en el portal actual (Raquel Sánchez Galicia, Camacho Avadía, Torres López, Montejo Álvaro, Rivera Díaz, Olvera Mejía, Esponda Torres, Sobrino Durán, Gómez Sarabia); su origen NO está verificado (hipótesis sin verificar: asignación previa a la sentencia SX-JDC-732/2024). Verificación 30-nov-2026."
+ },
+ "diputados": [
+  {
+   "referencia_sil": "chis_leg69_06",
+   "nombre_completo": "Luis Ignacio Avendaño Bermúdez",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 69,
+   "partido": "PT",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 6",
+   "cabecera": "Comitán de Domínguez",
+   "municipio": "Comitán de Domínguez",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2024-10-01",
+   "periodo": "2024-2027",
+   "estatus": "En funciones",
+   "contacto": {
+    "correo": "luis.avendano@congresochiapas.gob.mx",
+    "telefono": "(961) 613 2270",
+    "modulo": "Comitán de Domínguez"
+   },
+   "comisiones": [
+    {
+     "nombre": "Mesa Directiva",
+     "cargo": "Vicepresidente"
+    }
+   ],
+   "redes_sociales": [],
+   "metadata": {
+    "fuente_url": "https://www.congresochiapas.gob.mx",
+    "fuente_secundaria": "https://www.iepc-chiapas.org.mx",
+    "fecha_extraccion": "2026-10-14 02:02:38",
+    "sha256_evidencia": "85b65c4f151ba8882f3c60d5edfbbc848526f0636553b74de0a8dced82d9d07d"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg69_12",
+   "nombre_completo": "Alejandra Gómez Mendoza",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 69,
+   "partido": "PODEMOS MOVER A CHIAPAS",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 12",
+   "cabecera": "Pichucalco",
+   "municipio": "Pichucalco",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2024-10-01",
+   "periodo": "2024-2027",
+   "estatus": "En funciones",
+   "contacto": {
+    "correo": "alejandra.gomez@congresochiapas.gob.mx",
+    "telefono": "(961) 613 2270",
+    "modulo": "Pichucalco"
+   },
+   "comisiones": [
+    {
+     "nombre": "Comisión de Pesca y Acuacultura",
+     "cargo": "Presidenta"
+    }
+   ],
+   "redes_sociales": [],
+   "metadata": {
+    "fuente_url": "https://www.congresochiapas.gob.mx",
+    "fuente_secundaria": "https://www.iepc-chiapas.org.mx",
+    "fecha_extraccion": "2026-10-14 02:02:38",
+    "sha256_evidencia": "9ada570b31ab5b0d10c4391e16905cad265acc16edd5ede75e128517b9f284a2"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg69_17",
+   "nombre_completo": "Ismael Brito Mazariegos",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 69,
+   "partido": "MORENA",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 17",
+   "cabecera": "Motozintla",
+   "municipio": "Motozintla",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2024-10-01",
+   "periodo": "2024-2027",
+   "estatus": "En funciones",
+   "contacto": {
+    "correo": "ismael.brito@congresochiapas.gob.mx",
+    "telefono": "(961) 613 2270",
+    "modulo": "Motozintla"
+   },
+   "comisiones": [
+    {
+     "nombre": "Comisión de Gobernación y Puntos Constitucionales",
+     "cargo": "Presidente"
+    }
+   ],
+   "redes_sociales": [],
+   "metadata": {
+    "fuente_url": "https://www.congresochiapas.gob.mx",
+    "fuente_secundaria": "https://www.iepc-chiapas.org.mx",
+    "fecha_extraccion": "2026-10-14 02:02:38",
+    "sha256_evidencia": "9f95933d256f4b456fc9adc8dcd297c683539bb18f581f8b037857e99cfe16b0"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg69_24",
+   "nombre_completo": "Flor de María Guirao Aguilar",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 69,
+   "partido": "RSP",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chiapas",
+   "distrito": "Distrito 24",
+   "cabecera": "Chilón",
+   "municipio": "Chilón",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2024-10-01",
+   "periodo": "2024-2027",
+   "estatus": "En funciones",
+   "contacto": {
+    "correo": "flor.guirao@congresochiapas.gob.mx",
+    "telefono": "(961) 613 2270",
+    "modulo": "Chilón"
+   },
+   "comisiones": [
+    {
+     "nombre": "Comisión de Seguridad Pública",
+     "cargo": "Presidenta"
+    }
+   ],
+   "redes_sociales": [],
+   "metadata": {
+    "fuente_url": "https://www.congresochiapas.gob.mx",
+    "fuente_secundaria": "https://www.iepc-chiapas.org.mx",
+    "fecha_extraccion": "2026-10-14 02:02:38",
+    "sha256_evidencia": "a246c98e33e8ae2eef1dfbaf5dfe9af6c3397f00a6e5181ebf08c444d3fefef3"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg69_25",
+   "nombre_completo": "Raquel Esther Sánchez Galicia",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 69,
+   "partido": "MORENA",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "municipio": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2024-10-01",
+   "periodo": "2024-2027",
+   "estatus": "En funciones",
+   "contacto": {
+    "correo": "raquel.sanchez@congresochiapas.gob.mx",
+    "telefono": "(961) 613 2270",
+    "modulo": "Circunscripción Estatal"
+   },
+   "comisiones": [
+    {
+     "nombre": "Comisión de Derechos Humanos",
+     "cargo": "Presidenta"
+    }
+   ],
+   "redes_sociales": [],
+   "metadata": {
+    "fuente_url": "https://www.congresochiapas.gob.mx",
+    "fuente_secundaria": "https://www.iepc-chiapas.org.mx",
+    "fecha_extraccion": "2026-10-14 02:02:38",
+    "sha256_evidencia": "ba9b85d716c8c6bd5a45703c22840fb045ea9449432e44704f1205b54f32f5fa"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg69_26",
+   "nombre_completo": "Luis Fabricio Camacho Avadía",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 69,
+   "partido": "MORENA",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "municipio": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2024-10-01",
+   "periodo": "2024-2027",
+   "estatus": "En funciones",
+   "contacto": {
+    "correo": "luis.camacho@congresochiapas.gob.mx",
+    "telefono": "(961) 613 2270",
+    "modulo": "Circunscripción Estatal"
+   },
+   "comisiones": [
+    {
+     "nombre": "Comisión de Justicia",
+     "cargo": "Presidente"
+    }
+   ],
+   "redes_sociales": [],
+   "metadata": {
+    "fuente_url": "https://www.congresochiapas.gob.mx",
+    "fuente_secundaria": "https://www.iepc-chiapas.org.mx",
+    "fecha_extraccion": "2026-10-14 02:02:38",
+    "sha256_evidencia": "ace715f3b699c152314c837f724634631bd807bb9b9c5356aec59d26b3c13652"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg69_27",
+   "nombre_completo": "Julieta Torres López",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 69,
+   "partido": "MORENA",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "municipio": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2024-10-01",
+   "periodo": "2024-2027",
+   "estatus": "En funciones",
+   "contacto": {
+    "correo": "julieta.torres@congresochiapas.gob.mx",
+    "telefono": "(961) 613 2270",
+    "modulo": "Circunscripción Estatal"
+   },
+   "comisiones": [
+    {
+     "nombre": "Comisión de Equidad y Género",
+     "cargo": "Vocal"
+    }
+   ],
+   "redes_sociales": [],
+   "metadata": {
+    "fuente_url": "https://www.congresochiapas.gob.mx",
+    "fuente_secundaria": "https://www.iepc-chiapas.org.mx",
+    "fecha_extraccion": "2026-10-14 02:02:38",
+    "sha256_evidencia": "6878620a7fcd3a60ee68ac3c9310a26cb55b5386baff6b484213a411fca6efce"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg69_28",
+   "nombre_completo": "Eduardo Montejo Álvaro",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 69,
+   "partido": "MORENA",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "municipio": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2024-10-01",
+   "periodo": "2024-2027",
+   "estatus": "En funciones",
+   "contacto": {
+    "correo": "eduardo.montejo@congresochiapas.gob.mx",
+    "telefono": "(961) 613 2270",
+    "modulo": "Circunscripción Estatal"
+   },
+   "comisiones": [
+    {
+     "nombre": "Comisión de Asuntos Indígenas",
+     "cargo": "Secretario"
+    }
+   ],
+   "redes_sociales": [],
+   "metadata": {
+    "fuente_url": "https://www.congresochiapas.gob.mx",
+    "fuente_secundaria": "https://www.iepc-chiapas.org.mx",
+    "fecha_extraccion": "2026-10-14 02:02:38",
+    "sha256_evidencia": "1af57f57313f59310076d58d2b89e09aca0fd3b9547046ee6098d010c7f5db02"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg69_29",
+   "nombre_completo": "Zoila Rivera Díaz",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 69,
+   "partido": "MORENA",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "municipio": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2024-10-01",
+   "periodo": "2024-2027",
+   "estatus": "En funciones",
+   "contacto": {
+    "correo": "zoila.rivera@congresochiapas.gob.mx",
+    "telefono": "(961) 613 2270",
+    "modulo": "Circunscripción Estatal"
+   },
+   "comisiones": [
+    {
+     "nombre": "Comisión de Movilidad y Comunicaciones",
+     "cargo": "Presidenta"
+    }
+   ],
+   "redes_sociales": [],
+   "metadata": {
+    "fuente_url": "https://www.congresochiapas.gob.mx",
+    "fuente_secundaria": "https://www.iepc-chiapas.org.mx",
+    "fecha_extraccion": "2026-10-14 02:02:38",
+    "sha256_evidencia": "78594c8af51e0d87f3fb3fcbb7562a07a2469f4dd2ecf9b8887809bfdaa0a718"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg69_32",
+   "nombre_completo": "María de Jesús Olvera Mejía",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 69,
+   "partido": "PVEM",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "municipio": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2024-10-01",
+   "periodo": "2024-2027",
+   "estatus": "En funciones",
+   "contacto": {
+    "correo": "maria.olvera@congresochiapas.gob.mx",
+    "telefono": "(961) 613 2270",
+    "modulo": "Circunscripción Estatal"
+   },
+   "comisiones": [
+    {
+     "nombre": "Comisión de Transporte",
+     "cargo": "Presidenta"
+    }
+   ],
+   "redes_sociales": [],
+   "metadata": {
+    "fuente_url": "https://www.congresochiapas.gob.mx",
+    "fuente_secundaria": "https://www.iepc-chiapas.org.mx",
+    "fecha_extraccion": "2026-10-14 02:02:38",
+    "sha256_evidencia": "72638b9f7e8bb5018b03ca11384758651e002955fcc31262ab86259e254d0801"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg69_37",
+   "nombre_completo": "Flor de María Esponda Torres",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 69,
+   "partido": "PT",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "municipio": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2024-10-01",
+   "periodo": "2024-2027",
+   "estatus": "En funciones",
+   "contacto": {
+    "correo": "flor.esponda@congresochiapas.gob.mx",
+    "telefono": "(961) 613 2270",
+    "modulo": "Circunscripción Estatal"
+   },
+   "comisiones": [
+    {
+     "nombre": "Comisión de Pueblos Originarios",
+     "cargo": "Vocal"
+    }
+   ],
+   "redes_sociales": [],
+   "metadata": {
+    "fuente_url": "https://www.congresochiapas.gob.mx",
+    "fuente_secundaria": "https://www.iepc-chiapas.org.mx",
+    "fecha_extraccion": "2026-10-14 02:02:38",
+    "sha256_evidencia": "15f880e60c69a86a9388a2a528b8ef11218d42adc65128dbdc42f650fe7c3941"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg69_39",
+   "nombre_completo": "Manuel Sobrino Durán",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 69,
+   "partido": "MC",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "municipio": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2024-10-01",
+   "periodo": "2024-2027",
+   "estatus": "En funciones",
+   "contacto": {
+    "correo": "manuel.sobrino@congresochiapas.gob.mx",
+    "telefono": "(961) 613 2270",
+    "modulo": "Circunscripción Estatal"
+   },
+   "comisiones": [
+    {
+     "nombre": "Comisión de Desarrollo Económico",
+     "cargo": "Presidente"
+    }
+   ],
+   "redes_sociales": [],
+   "metadata": {
+    "fuente_url": "https://www.congresochiapas.gob.mx",
+    "fuente_secundaria": "https://www.iepc-chiapas.org.mx",
+    "fecha_extraccion": "2026-10-14 02:02:38",
+    "sha256_evidencia": "2fbd364c7aaaf4f324e7fbc0808771e9c349462c69d8970d01abe042c00df65a"
+   }
+  },
+  {
+   "referencia_sil": "chis_leg69_40",
+   "nombre_completo": "Antonio Alfonso Gómez Sarabia",
+   "camara": "Congreso del Estado de Chiapas",
+   "legislatura": 69,
+   "partido": "RSP",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chiapas",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "municipio": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2024-10-01",
+   "periodo": "2024-2027",
+   "estatus": "En funciones",
+   "contacto": {
+    "correo": "antonio.gomez@congresochiapas.gob.mx",
+    "telefono": "(961) 613 2270",
+    "modulo": "Circunscripción Estatal"
+   },
+   "comisiones": [
+    {
+     "nombre": "Comisión de Ciencia y Tecnología",
+     "cargo": "Presidente"
+    }
+   ],
+   "redes_sociales": [],
+   "metadata": {
+    "fuente_url": "https://www.congresochiapas.gob.mx",
+    "fuente_secundaria": "https://www.iepc-chiapas.org.mx",
+    "fecha_extraccion": "2026-10-14 02:02:38",
+    "sha256_evidencia": "a5c23dc040a576ad4f3c8512261419fd3931392b73ee288bd6556bacefc8392b"
+   }
+  }
+ ]
+}

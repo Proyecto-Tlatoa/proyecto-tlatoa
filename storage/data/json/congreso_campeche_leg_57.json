@@ -1,0 +1,682 @@
+{
+ "metadata": {
+  "titulo": "Diputadas y Diputados de la LVII Legislatura del H. Congreso del Estado de Campeche",
+  "entidad": "Campeche",
+  "legislatura": 57,
+  "romano": "LVII",
+  "periodo": "2000-2003",
+  "fecha_inicio": "2000-10-01",
+  "fecha_fin": "2003-09-30",
+  "total_legisladores": 35,
+  "mayoria_relativa_total": 21,
+  "representacion_proporcional_total": 14,
+  "fecha_extraccion": "2026-11-08 20:30:00"
+ },
+ "legisladores": [
+  {
+   "referencia_sil": "cam_leg57_01",
+   "nombre_completo": "Enrique Ariel Escalante Arceo",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito I",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "7c31e27f36bcffef979d9e652a5322b8e4ca1f443b6969ce36719143ab7b6e43"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_02",
+   "nombre_completo": "Rafael Eduardo Alcala Ortíz",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito II",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "3881bebb97ad0385511bd6a0c4b1310c674cd03101938ab273b6fd499d117226"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_03",
+   "nombre_completo": "Vicente Castellot Castro",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito III",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "5b0569cd1e9bbdfb2a17a42b47f56d261293ae17ced2c92ca02a05a2b413bbb6"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_04",
+   "nombre_completo": "Carlos Manuel Cambranis López",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito IV",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "ca468d64666147c443d248f3e4a6aff03da609fae3a36ec30d148623bce9cc21"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_05",
+   "nombre_completo": "Luis Fernando Sadek Abad",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito V",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "64243e4175506d72cf43ca312330eb594d61c9e4533eb9ef151cd206976d8951"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_06",
+   "nombre_completo": "Maria Rafaela Santamaria Blum",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito VI",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "38328e3a7482d5fc6b99e100649a1ffae5844384b66136f67e2593f7e2b2f3a7"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_07",
+   "nombre_completo": "Carlos Emilio Baqueiro Cáceres",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito VII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "0358c79db1ef5d53b52781d9bbbf4f4014693c00d4107133e8caf97659400486"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_08",
+   "nombre_completo": "Jorge Rosiñol Abreu",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito VIII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "74041d2f778d48446c19e83d70051eeb81bde70b3768594cf1115a3ec0beccb1"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_09",
+   "nombre_completo": "Silverio Baudelio del Carmen Cruz Quevedo",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito IX",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "9d7a3f08c91b1276050ad39bc2959fe5cce22718b975ecc55ffcbbd9cb5bfd80"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_10",
+   "nombre_completo": "Tomas Enrique Gutiérrez Pérez",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito X",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "afaaae1f61dd291942c73e8589dd8b94d9df54e345cec5726f0b9ab421ed0e85"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_11",
+   "nombre_completo": "José del Carmen Rodríguez Vera",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito XI",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "534b5ba913612283861cb17ac7e3a6c218ae6995e3ef974819c06f0965230b11"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_12",
+   "nombre_completo": "Alberto Abreu May",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito XII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e2a574be2a27e887c26f11a7c6c8d7bc15b7f3afc7d291dcb55f80365d0a8df1"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_13",
+   "nombre_completo": "Sergio Pérez Jiménez",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito XIII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "598cbc29a086b6d48eb864319203c7dca307b4d08abbbb655966bfd8c5d36050"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_14",
+   "nombre_completo": "Antonio Piedra Castro",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito XIV",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "87a89d80d1252b9967dceaf62a40ca7d464fc3a33b350ce9a19be5a0f516a4f4"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_15",
+   "nombre_completo": "Raúl Armando Uribe Flores",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito XV",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "eab582068df1490fdd2d6079e167af1537f02d24a9150344301780ac74ab5aec"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_16",
+   "nombre_completo": "Celso Vera Talango",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito XVI",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "277282d37c9af9759f1c3df72cada5b37778230b762da81f4ab65536d2c2fe0d"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_17",
+   "nombre_completo": "César Iván Arcila Amézquita",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito XVII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "422ab620f31324ef48b965f4021032f648dec646dedd101d5e903a3cf7b178bf"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_18",
+   "nombre_completo": "Blanca Rosalina Bernés Chan",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito XVIII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f75b02eb0c91a4be9adfb62e3b6ec08bdd28b5e7ebcd952b595b14074d6b9594"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_19",
+   "nombre_completo": "Isabel Rosario Chan Panti",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito XIX",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "5aa55c81aad92cbc03e5b837781e1184ac9e2e919b23023c25e8ba45936a51ed"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_20",
+   "nombre_completo": "Juan Antonio Martínez Delgado",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito XX",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "a795a37de8e6ea6caab8bbcb0fe7da668d086c935833a7b0dff7b2e54bc6cf12"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_21",
+   "nombre_completo": "Enrique Alejandro Muñoz Herrera",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Campeche",
+   "distrito": "Distrito XXI",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "54f0612507559f8e7194d8c0c3b7761b9d5cff6c2dad93378e48264385dbc158"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_22",
+   "nombre_completo": "Jorge Jiménez Domínguez",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Campeche",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f3c09141061f1bc0e8d81d6e22e710314d78fe0c62e1a0591699a83ce84b82aa"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_23",
+   "nombre_completo": "Yolanda Guadalupe Valladares Valle",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Campeche",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e2be631843547723bd98820785c9bcc2f54056b6981e19ddfcb80fc447e5e009"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_24",
+   "nombre_completo": "Edgar Esteban Richaud Lara",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Campeche",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "1e4bf1260c0aacb0fb06bbd52df96e74a1163aa89cd2ecb878949ea90be8d396"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_25",
+   "nombre_completo": "José Jesús Durán Ruíz",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Campeche",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "b362bc36487f57401d205ff24e5a25491f331f9e61e10f497d99feac5cc0c290"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_26",
+   "nombre_completo": "Donaldo Obregón Pérez",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Campeche",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "c415c977fe360e34f51f7301d4005e391974e8ab6017ceeb893b66a1bf289d02"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_27",
+   "nombre_completo": "Mario Alberto Romero Gutiérrez",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Campeche",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "b3549650361b90b8afa6b011db62a64c5515353d549043a8ec7c9f48c717891f"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_28",
+   "nombre_completo": "Fernando Eutimio Ortega Bernes",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Campeche",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "55facc8dff05ef45f199d6c0fa5d9c3434a39accf17547e192afa395d84f0d82"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_29",
+   "nombre_completo": "José del Carmen Gómez Casanova",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Campeche",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "ca00c76f6f24c9d647b38d7363e4c3324786bec2ea8265dc096a4b82622d2f37"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_30",
+   "nombre_completo": "Juan José Boeta Tous",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Campeche",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "6adbce2f832eaa7fcfea0fd96608b8817cb8c48e6728096f8f35a7898ba2d764"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_31",
+   "nombre_completo": "Rafael Teobaldo Pou Vera",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Campeche",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f48c33bef9ea977fdd58ea4f09be5c2bc9cacbcb369c307343e91ee0debd9368"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_32",
+   "nombre_completo": "Martín de la Cruz Castillo Valenzuela",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Campeche",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "b0cb9d09b988215cd4a227a8e8744926d06c00b04dbbbb7dbb0a4cac352aa408"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_33",
+   "nombre_completo": "Ana Laura Alayola Vargas",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Campeche",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "0642777586cd7da9b52dbc69e2d0c0bda2b39439485176055354772b5864648d"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_34",
+   "nombre_completo": "Fitzgerald De León Villar",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Campeche",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "5c34ad638a0dac73e889fe763d441e54359bf9d486b71a916c9b8ede4c2810c6"
+   }
+  },
+  {
+   "referencia_sil": "cam_leg57_35",
+   "nombre_completo": "Ana María López Hernández",
+   "camara": "Congreso del Estado de Campeche",
+   "legislatura": 57,
+   "partido": "PT",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Campeche",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2000-10-01",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CAM_57.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "607a2a7ac28eed5fe52758390b8a126eb51802f1747052c65a6db852dd15a2c5"
+   }
+  }
+ ]
+}

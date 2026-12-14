@@ -1,0 +1,641 @@
+{
+ "metadata": {
+  "titulo": "H. Congreso del Estado de Chihuahua - LXI Legislatura (2004-2007)",
+  "entidad": "Chihuahua",
+  "camara": "Congreso Local",
+  "legislatura": 61,
+  "periodo": "2004-2007",
+  "total_legisladores": 33,
+  "generado_en": "2026-11-08T20:30:00+00:00",
+  "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm"
+ },
+ "legisladores": [
+  {
+   "referencia_sil": "CHIH_leg61_01",
+   "nombre_completo": "Obdulia Mendoza León",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito I",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e129ecc045d68aa0a13dfa40f9c706aafa04d77bc95a08f73ebeb9948173a795"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_02",
+   "nombre_completo": "Alma Yolanda Morales Corral",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito II",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f6de93ed14788fcf9e89f12c3d5015b73d85278a8125c8bfeb45e569d67491ea"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_03",
+   "nombre_completo": "Fidel Alejandro Urrutia Terrazas",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito III",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "3a0ac31038c0b986533a723290c7dd68aed53ef7f12c54837c5724bfcbf7a2c8"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_04",
+   "nombre_completo": "Salvador Gómez Rámirez",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito IV",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "8e3caf12ce1c95d342dd6f63e03c38ea278d183c506be70012511ef98071dc32"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_05",
+   "nombre_completo": "Juan José González Espinoza",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito V",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "8a60edae3d33200acbd46234dfe986961194601be5095fa212959cda1f53b620"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_06",
+   "nombre_completo": "Sergio Vázquez Olivas",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito VI",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "b2f157ab662ece0c9438c8d085df67cb5b42dda61d25f1fa789804cab854c9fe"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_07",
+   "nombre_completo": "José Luis Canales De la Vega",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito VII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "c4225473067951c36a74d939842830a3fac976fc8e2126c55525e7827da87bd3"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_08",
+   "nombre_completo": "Alvaro Navarro Gárate",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito VIII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "29d6eced156dc42c33cfca381f241db59a605ae4f56b454451c9c0cf5458ec79"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_09",
+   "nombre_completo": "Humberto Pérez Rodríguez",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito IX",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "362a67a56c34070b0598d4407b49f4d6095f75f9a63087894bccd42d3e89a9f9"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_10",
+   "nombre_completo": "Joel Aranda Olivas",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito X",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "9638cb58dc70de9878aa47a9e17a0fa210d46c5746a245e23cdf5747d998d3ae"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_11",
+   "nombre_completo": "Alberto Carrillo González",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito XI",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f2bbaae1526bb3d9f301c2934312e7f50783f8f559e66994d5dd5098c93bfa73"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_12",
+   "nombre_completo": "Leticia Ledezma Arroyo",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito XII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "7df385b159836b55fe62ec97f94ae8bf98779faac05dc9c9518954f7326fceb6"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_13",
+   "nombre_completo": "Rafael Julián Quintana Ruíz",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito XIII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "bf88827ac66930edaaaad19af15bcf335446f488d3dcddd72bd03f4a764918d4"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_14",
+   "nombre_completo": "José Antonio Comadurán Amaya",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito XIV",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "9d274ff041b6c61949cec8fe5decca637f26e1e39b60cd7d9ea850f7c93c58a4"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_15",
+   "nombre_completo": "César Cabello Ramírez",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito XV",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "bf2074561f6d8e047a0c7309b055a3ba6957fcb94dff576de61b037fb9f45e60"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_16",
+   "nombre_completo": "Marco Adán Quezada Martínez",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito XVI",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "d864407a5d6c7852798048b9d159cffbd2b44a87ef9437f5e8c9c93e986872c4"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_17",
+   "nombre_completo": "Carlos Marcelino Borruel Baquera",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito XVII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "0d68cb07049dbd3bc775243155e284282572993f1b995bf56d1a9b2cca3cfcca"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_18",
+   "nombre_completo": "Minerva Castillo Rodríguez",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito XVIII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e7c3999e0689ef0b8f832d7bad18a55d19fa3bf21f55b57f0251ef5890fda32a"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_19",
+   "nombre_completo": "Manuel Arturo Narváez Narváez",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito XIX",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "87069b4e165ae33b574517dc525d79309f2b457a7590538b1b2a02af838c6166"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_20",
+   "nombre_completo": "Jesús Heberto Villalobos Maynez",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito XX",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e9549bde245b0418005f5a079b666631119719955c2396682366b6639dbfe2f0"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_21",
+   "nombre_completo": "Alberto Amalio Espino González",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito XXI",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "1909998045eede2da64f1f734bd7cb5fa656b4e8acb91284751484609b39fba1"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_22",
+   "nombre_completo": "César Horacio Duarte Jaquez",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Chihuahua",
+   "distrito": "Distrito XXII",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "aa076dd476a7e963360f6f9f32bf35788d92aa943f553fd6c2e91c476c34ad16"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_23",
+   "nombre_completo": "Lilia Aguilar Gil",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PT",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chihuahua",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f41095d290e27f67d2bf77422f5fe9d778ed5275566a3007edbb787e7c512453"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_24",
+   "nombre_completo": "Rubén Aguilar Gil",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PT",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chihuahua",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "17c552f75a55bd03a515bac6ee2a3ffc9f16fb6812d865f39488cab5cbd5b0da"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_25",
+   "nombre_completo": "Roberto Aurelio Cázarez Quintana",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chihuahua",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "1aba7ec04da028ff54887288182e05904f8e87f28845644929e726228cc533b8"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_26",
+   "nombre_completo": "Victoria Esperanza Chavira Rodríguez",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chihuahua",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "a95c7501d020d58195d6742aac14336d8c2098d4672e0f2c98fbd768715d2fb5"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_27",
+   "nombre_completo": "Jaime García Chávez",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chihuahua",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "14dabec8b7a1d583391c34290bc7d65a9f28f96f80e324394f0f5cf85483fd33"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_28",
+   "nombre_completo": "Alejandro Guerrero Muñoz",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chihuahua",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "414f20473b327824ffc8d454cab8e688156dc380e4094a7577a65de0a31f2828"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_29",
+   "nombre_completo": "Beatriz Huitrón Ramírez",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chihuahua",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "fb594c80e639270e9e8bb716b3961d2a9ad555b105fa994c97012c1ee1106755"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_30",
+   "nombre_completo": "César Gustavo Jauregui Moreno",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chihuahua",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "c75d904563bedf882658343b4039e8f6bad3b72915db6e4e92c1ce32982af88d"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_31",
+   "nombre_completo": "Fernando Mariano Reyes Ramírez",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chihuahua",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "179e33cd3f7260494a50b8771c7dabf77dea1eca5e14247ad447ecc80665d3ea"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_32",
+   "nombre_completo": "Rocio Esmeralda Reza Gallegos",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chihuahua",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "4af8534781c6e1644d894e3a783f37377fa09cdba2a0cb6c9ef863662837118b"
+   }
+  },
+  {
+   "referencia_sil": "CHIH_leg61_33",
+   "nombre_completo": "Héctor Mario Tarango Ramírez",
+   "camara": "Congreso Local",
+   "legislatura": 61,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Chihuahua",
+   "distrito": "Plurinominal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/CHIH_61.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "692b2cbec768c3ff4b246c1db54450ffe2bee8d7133adf57a6cd8a9ddcc5def7"
+   }
+  }
+ ]
+}

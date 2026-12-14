@@ -1,0 +1,523 @@
+{
+ "metadata": {
+  "entidad_id": 23,
+  "entidad_nombre": "Quintana Roo",
+  "camara": "Congreso del Estado de Quintana Roo",
+  "legislatura": 14,
+  "periodo": "2013-2016",
+  "total_legisladores": 25,
+  "fuente_oficial": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+  "fecha_extraccion": "2026-11-08 20:00:00",
+  "conteo_por_partido": {
+   "PRI": 15,
+   "PAN": 3,
+   "PVEM": 3,
+   "PANAL": 1,
+   "PT": 1,
+   "MC": 1,
+   "PRD": 1
+  }
+ },
+ "legisladores": [
+  {
+   "referencia_sil": "qroo_leg14_01",
+   "nombre_completo": "Irazu Marisol Sarabia May",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Quintana Roo",
+   "distrito": "Distrito 1",
+   "cabecera": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "892348d8052a985d8c6db62072ff07b8c93167d2167cdb6c31fae163f45e911d"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_02",
+   "nombre_completo": "Maritza Aracely Medina Díaz",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Quintana Roo",
+   "distrito": "Distrito 2",
+   "cabecera": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "6cdfc5ed584b5377fc8d429ecb55757025474e6dbd7521373fe50b34e5950fbd"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_03",
+   "nombre_completo": "Octavio Rangel Arechiga",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Quintana Roo",
+   "distrito": "Distrito 3",
+   "cabecera": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "a950cd649f03a0e83538d477c9e73b686bfaaa6c222f4ecc8d3c4af3398dda3b"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_04",
+   "nombre_completo": "José Angel Chacón Arcos",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Quintana Roo",
+   "distrito": "Distrito 4",
+   "cabecera": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "a850ad34a241bac246985a5fff5de41eae10f01b2553904132d2bb18bd471901"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_05",
+   "nombre_completo": "Victor Mas Tah",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Quintana Roo",
+   "distrito": "Distrito 5",
+   "cabecera": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "48c2d91d51b42576ff58d1062f60f5769275db7e467b39215e8dfb00ca183375"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_06",
+   "nombre_completo": "Maria Eugenia Azcorra Lugo",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Quintana Roo",
+   "distrito": "Distrito 6",
+   "cabecera": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "66a90b78a971bad9457a4829785b7e8ed4d18b468a9811f6f004427175b0ed8b"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_07",
+   "nombre_completo": "Suemy Graciela Fuentes Manrique",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Quintana Roo",
+   "distrito": "Distrito 7",
+   "cabecera": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "0ceb442640c29eb07bbd143fc672bfcd0d6d06b0a115a41457c3c91484dd56bc"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_08",
+   "nombre_completo": "Javier Briceño Ramos",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Quintana Roo",
+   "distrito": "Distrito 8",
+   "cabecera": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "9c4aab3b05e825b1eae964fbb99897d9750956ca97c36e5c9b4fcde66be2467d"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_09",
+   "nombre_completo": "José Luis Ross Chalé",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PVEM",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Quintana Roo",
+   "distrito": "Distrito 9",
+   "cabecera": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "20430456d7b10f5c4404765a0391c813f8c6602c80c4950cce133593d4f2e2c0"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_10",
+   "nombre_completo": "Marcia Alicia Fernández Piña",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PVEM",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Quintana Roo",
+   "distrito": "Distrito 10",
+   "cabecera": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "3779da5d8b2bddb6509d262e34d3d666874cc6cfeee45789934bf94d163d9f41"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_11",
+   "nombre_completo": "Jesús de los Ángeles Pool Moo",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Quintana Roo",
+   "distrito": "Distrito 11",
+   "cabecera": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": "Oscar Rolando Sánchez Reyeros",
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "3da3905714065b47b34b975bfa5c29abeb02c617448f2e1c8d33003813a75d06"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_12",
+   "nombre_completo": "Natalia Natividad Cruz Lara",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Quintana Roo",
+   "distrito": "Distrito 12",
+   "cabecera": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "d0543f055b739719698e570deeca79f787c5825610b18b9a2cca73ef85e603eb"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_13",
+   "nombre_completo": "Delia Alvarado",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Quintana Roo",
+   "distrito": "Distrito 13",
+   "cabecera": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "c00c4d4ea5c8a6806a4869b9d241779c47b2fc2026c2a3d798d8eb333287032d"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_14",
+   "nombre_completo": "Edgar Humberto Gasca Arceo",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Quintana Roo",
+   "distrito": "Distrito 14",
+   "cabecera": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "ae9d28ebe26d11c546d6ca750299aa16b1f84f0bf8e6d2e1db6d8bab1700b4a9"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_15",
+   "nombre_completo": "Maria Elena Ruiz Molina",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Quintana Roo",
+   "distrito": "Distrito 15",
+   "cabecera": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "c0d6e22925a2d41e5171c0ea7316cf7999abc8822731626064b0c2828bf338db"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_16",
+   "nombre_completo": "Judith Rodríguez Villanueva",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Quintana Roo",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "8b893ffc7c2f5f78903aff84c839d5818c0c5664f403589c3b8de449f7861396"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_17",
+   "nombre_completo": "Pedro Jose Flota Alcocer",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Quintana Roo",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "458984b10ba79828a56d0feea89a5cce49d857b40ee4b694db6dcc36e2de6365"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_18",
+   "nombre_completo": "Miguel Angel Caamal Sosa",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Quintana Roo",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "304a480c31d340d60dbb988d75db77996d459e6191078f545fa27271a428e32c"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_19",
+   "nombre_completo": "Sergio Bolio Rosado",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Quintana Roo",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "198d72b64c2169afdf0e60548bf56e25e40db6d1ea5b288ac14aca297f5bcb83"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_20",
+   "nombre_completo": "Patricia Guadalupe Zuñiga Díaz",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Quintana Roo",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "d5b24a71cddbdffcf293b4ce5399b10a0c8a3c10ea37bf9e53e603146289d07f"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_21",
+   "nombre_completo": "Pablo Fernandez Lemmen Meyer",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PVEM",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Quintana Roo",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "cff7e13fc2adfa7e497858db03f741479f1b086129c1df8cf6ed1724795fcc59"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_22",
+   "nombre_completo": "Ariel German Cab Robertos",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PANAL",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Quintana Roo",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "f267234ef787bed43e8e5d12a898abff258fa6f25ba58d2d0c1ad305627ac501"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_23",
+   "nombre_completo": "Amador Domingo Vazquez",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PT",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Quintana Roo",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "eae5ce14d04737167a54981a5cf1f72d0cd0e3e4394275f89ecae5f35d2f8616"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_24",
+   "nombre_completo": "Victor Hugo Esquivel Sánchez",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "MC",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Quintana Roo",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "343218be412db2ded8e5d1f634f0f32de436b472a2e3186334d434cc3aa4698a"
+   }
+  },
+  {
+   "referencia_sil": "qroo_leg14_25",
+   "nombre_completo": "Luis Miguel Ramírez Razo",
+   "camara": "Congreso del Estado de Quintana Roo",
+   "legislatura": 14,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Quintana Roo",
+   "distrito": "Plurinominal",
+   "cabecera": "Circunscripción Estatal",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": "2013-09-14",
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA) / H. Congreso del Estado de Quintana Roo",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/QROO_14.htm",
+    "fecha_extraccion": "2026-11-08 20:00:00",
+    "hash_sha256": "43448972a63bf953672c161a1fd87ddb0f1e64d83ec0ecb92c8470b0c26a872c"
+   }
+  }
+ ]
+}

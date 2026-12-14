@@ -1,0 +1,774 @@
+{
+ "metadata": {
+  "titulo": "H. Congreso del Estado de Sinaloa - LVI Legislatura (1998-2001)",
+  "entidad": "Sinaloa",
+  "camara": "Congreso Local",
+  "legislatura": 56,
+  "periodo": "1998-2001",
+  "total_legisladores": 40,
+  "generado_en": "2026-11-08T20:30:00+00:00",
+  "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm"
+ },
+ "legisladores": [
+  {
+   "referencia_sil": "SIN_leg56_01",
+   "nombre_completo": "José Juan Gil López",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "1",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "3d7f7aeadad471efe70fb2a7061baddd08694713a56927efd0cd4cf381f50a2f"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_02",
+   "nombre_completo": "Armando Ochoa Valdez",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "2",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "afd6860cb85e5f441c530628dbccaa5c0f8d3664c400caa96bc086ba39c2fe34"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_03",
+   "nombre_completo": "Policarpo Infante Fierro",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "3",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "463d9e3b0dfc65e4ff6017791c2fe69b35a63a97552c933f28047a6fdd6e5b84"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_04",
+   "nombre_completo": "Andrés Estrada Orozco",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "4",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "d1362169f15db58495eea3e0e1fce2f3ec236ec9284dad2aad4936bbc7f360e4"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_05",
+   "nombre_completo": "Porfirio Lugo Cruz",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "5",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "85bf6a0ae3079473f7a4dffff4e9971746f2746181ff1242d0c0b4d5a6e95af7"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_06",
+   "nombre_completo": "Diva Hadamira Gastélum Bajo",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "6",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "1aac85039b4320e6475614123e4b4fd24e8683e35ddcee5466c0b82c317fbf09"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_07",
+   "nombre_completo": "Alejandro Cervantes Sotelo",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "7",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "aad754cf7ecad401209f6a9df1ed2e994b4a634fac107e81c1a6fb90a5f6961c"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_08",
+   "nombre_completo": "José Cuauhtémoc Castro Rodríguez",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "8",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "9e9b2277e9ce6dd2988cb9ece4f08bb12e324cd8180c6ce3973288ad4015cd27"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_09",
+   "nombre_completo": "Ricardo Javier Casas López",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "9",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "193ce9d9eb8855bcf7e7da944d19e0d12bc963eca2215edd11f10389ccaa2b98"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_10",
+   "nombre_completo": "Ricardo Rafael Castro Rodríguez",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "10",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "825c8eb50c37046b8444393646a4531a0855b888b94977e5169e4ed0784f90a8"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_11",
+   "nombre_completo": "María Lorena Pérez Olivas",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "11",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "3e81d6d16655de23316243a71d20e4a2f32b065411efb16f9101da5f3ffb7e6e"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_12",
+   "nombre_completo": "José Carlos De Saracho Calderón",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "12",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "3495f37312bd83cb784f8b85722e37dcfe43c85b7a620e06fc39b08d271eef2c"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_13",
+   "nombre_completo": "Dora Luz Salomón Osuna",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "13",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "c70b4fada0808b56c5978cab821f364a8aa36dae0ac5971be15b8928fda2d69d"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_14",
+   "nombre_completo": "Oscar Félix Ochoa",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "14",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "a95b9eb5a900ee968e4f11de1ffce3e982ac27b7015a7b977754cefef13acb05"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_15",
+   "nombre_completo": "Alejandrino Valdez Sosa",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "15",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "4df883e03fb2856714d2524e4ffd0b8791b3538390ec814f8fc1c11970be6197"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_16",
+   "nombre_completo": "Rafael Sánchez Molina",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "16",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "35178d7cce776eca16c5aba75af4105ae02b7811f2060501093934dcbe799fa8"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_17",
+   "nombre_completo": "Daniel Amador Gaxiola",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "17",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e625e8fece74a20d4e4950e6369ebeb34148d6bc44ba8c08d22f58da49dd9eb3"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_18",
+   "nombre_completo": "Amado Loaiza Perales",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "18",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "c122b1cdfe70e7b31bed4eb1a81f2fa8061e332516ae72e1e36dc5216e089a65"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_19",
+   "nombre_completo": "Martín Salvador González Ramírez",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "19",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "b5db0626e1450cbbfd0661f60521e340486185dc1a6831a28ae9d4d5a9683779"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_20",
+   "nombre_completo": "Raúl Darío Cárdenas Duarte",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "20",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "9c86f66f6076742d937af03f05de5171b441e9d641e57c7fce3cb320afb14fff"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_21",
+   "nombre_completo": "María del Carmen Arias Rodríguez",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "21",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "d66b0810f16a381d8f55afcc3a0874911e7dc175fe9843113f5959ba081fe7dd"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_22",
+   "nombre_completo": "María Teresa Osuna Crespo",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "22",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "6ea251246ee2d2869f214ababf57af41c85233d623059a06e1a9809f1d7094ec"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_23",
+   "nombre_completo": "Jorge Quevedo Segura",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "23",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "0e3f90c1edcef8b25997cb98e6c9c529b1362cd77c470ac991dd5798c9499eee"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_24",
+   "nombre_completo": "Rosendo Torres Rodríguez",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Sinaloa",
+   "distrito": "24",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "18bda21c91d47277ea28e1fd9996b6f5fab3939fbe3723f87014ead7c2095130"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_25",
+   "nombre_completo": "Jesús Enrique Hernández Chávez",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Sinaloa",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "ec41e4415299d601b49ea98d9e952205ce09f742b66191889affeef10fb7338e"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_26",
+   "nombre_completo": "Francisco Frías Castro",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Sinaloa",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e9357f38d1bbe000ffa3c8bc87f5921a8cd3f8b096223da84e635ffa61fc24e5"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_27",
+   "nombre_completo": "Conrado Lafarga Guerrero",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Sinaloa",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "8d56620a4bdbdb04a631d605a9e0f64e645f97cd7a27f333762b804256d15854"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_28",
+   "nombre_completo": "Alma Edwviges Alcaraz Hernández",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Sinaloa",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "d5a6b4c8d7d2d0e0f2f4a182f931b24164923e912585f1d662d1e4ac73ff7652"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_29",
+   "nombre_completo": "Patricia Esthela Bueno Yáñez",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Sinaloa",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e5bda5b976b4a9b1119ec31e75a3a76ef0afa792d40e9e9b0ff1dd319c1b8e8f"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_30",
+   "nombre_completo": "Héctor Estrada Meza",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Sinaloa",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "a29b0490d76aa7d7629c6b8609dda679ab2f483e272dd11567b198a4384627fb"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_31",
+   "nombre_completo": "Everardo Gaxiola Gaxiola",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Sinaloa",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "69480702fbd45005d7c3f45b4f8f207ff10e14b7367205db0c4d89fd3ec31a40"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_32",
+   "nombre_completo": "Gladys McDonald Maldonado",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Sinaloa",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f8d44ed344408e9b63aba77467de5c0efca34344b720d2f106a60f3fd38bb45f"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_33",
+   "nombre_completo": "José Javier Osorio Salcido",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Sinaloa",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f8cd42ae3a48387fdef3689e8143f84b0fb5423bf0f64c749bf93c286d0d3db8"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_34",
+   "nombre_completo": "Ignacio Virgen",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Sinaloa",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "4f015a0843de51d5f864e9b4223ecf72a1836d0f4d1e30bfef14ee3eb64978b2"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_35",
+   "nombre_completo": "Zenén Aarón Xochihua Enciso",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Sinaloa",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "dcd07860e06014aa33db48e247a1c1f6079c4c6320d611951b6295b9fe6906a2"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_36",
+   "nombre_completo": "Oscar Aguilar Loya",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Sinaloa",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "d68e162a593ac890d5d61b2f76640457e5a7c8f1ff399888df20ff5e87f6e25e"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_37",
+   "nombre_completo": "Audomar Ahumada Quintero",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Sinaloa",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "378c88cd8965b456b0f083012296bdd6d4c00164c8946c0b0bd64e40209a5fb2"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_38",
+   "nombre_completo": "María Teresa Guerra Ochoa",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Sinaloa",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "44c7c16e2479c773fdc580b498fca7152b5f95253a833047f55d041ac04ee05f"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_39",
+   "nombre_completo": "César Julio Saucedo Barrón",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Sinaloa",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "9767ef6516a57378cac2a56cf1c99f666201ef25a227deea2f71b0804a86a7e1"
+   }
+  },
+  {
+   "referencia_sil": "SIN_leg56_40",
+   "nombre_completo": "Oscar Urías Germán",
+   "camara": "Congreso Local",
+   "legislatura": 56,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Sinaloa",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/SIN_56.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "1f58d201288e7fab7b648d842dbf79ebdff55fd91230a5c065087e46d17bda52"
+   }
+  }
+ ]
+}

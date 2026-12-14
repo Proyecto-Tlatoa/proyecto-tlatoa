@@ -1,0 +1,812 @@
+{
+ "metadata": {
+  "titulo": "H. Congreso del Estado de Nuevo León - LXX Legislatura (2003-2006)",
+  "entidad": "Nuevo León",
+  "camara": "Congreso Local",
+  "legislatura": 70,
+  "periodo": "2003-2006",
+  "total_legisladores": 42,
+  "generado_en": "2026-11-08T20:30:00+00:00",
+  "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm"
+ },
+ "legisladores": [
+  {
+   "referencia_sil": "NL_leg70_01",
+   "nombre_completo": "José Isabel Meza Elizondo",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "1",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "26f4ba17d6e55fb21b23be069462356c4109dee5a92754eae5fb76857b7636f4"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_02",
+   "nombre_completo": "Alfonso Ayala Villarreal",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "2",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "06cfde26b199755e24bfb754658df469c7387b06b0beb9e62b214ac8e074579f"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_03",
+   "nombre_completo": "Jorge Humberto Padilla Olvera",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PVEM",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "3",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e764b7653e453f3ce5f84d595b76c43d031278861293f8d4009c0b3878d9e304"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_04",
+   "nombre_completo": "Juan Enrique Barrios Rodríguez",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "4",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "f71ad8cedf74e5ff57468ed3d88ea4bfed7bccd7c4e1e3367f2cdef0d0967bb5"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_05",
+   "nombre_completo": "Carla Paola Llarena Menaro",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "5",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "1f2b468e8591fc5e64844a845756912df477717ea932b09e12a204c57e3e18a5"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_06",
+   "nombre_completo": "César Agustín Serna Escalera",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "6",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e4350a807d61f73c7d0135a3dd9469bcc5377c6c50b66044be16a58839a2e8bc"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_07",
+   "nombre_completo": "Arturo Becerra Valadez",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "7",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "d5e95ea4392b83ead2f19fdc98dfc8f12f9c8d8f273153be0ba091d6aa9e1053"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_08",
+   "nombre_completo": "Ana María Ramírez Cerda",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PVEM",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "8",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "6e9c3850535a175e95faa03b178dc20e412f86f37bca9f3a06bb4e1225ea7c41"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_09",
+   "nombre_completo": "Hugo René Martínez Cantú",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "9",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "1bd7bd53b13fe3cbe515e490b044ef95e10afe53c25ce9305ee222c3af777434"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_10",
+   "nombre_completo": "Zeferino Salgado Almaguer",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "10",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e6c5a52aca4a051e76078a141c0fa28fa0cc1e979a5fe7fb8463d5271be0ddaf"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_11",
+   "nombre_completo": "José Luis Murillo Torres",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "11",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "3e39e4ee4740236d84e6a5d7d98ccb3a57fddaf6efefb9d4fb49e1fad4a5a02d"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_12",
+   "nombre_completo": "Martha Silvia López Limas",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "12",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "c070102c96bbdb1c1da70e9946ca7636ca6c6c86b8e94d30c9f51b3d1c305db1"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_13",
+   "nombre_completo": "Placido González Salinas",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "13",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "459e9e5d1c9bca7c4dbc648034dc9cc3da25c0d5c44d250a7d195a0c3ce131b3"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_14",
+   "nombre_completo": "Rogelio Alejandro Pérez Arrambide",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "14",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "c5436ae9e06fed7066bac15eb2d6f7aafe7ae24dc395da9808bee8699ce3017b"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_15",
+   "nombre_completo": "Daniel Torres Cantú",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "15",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "3fd5df38edb633db33da7e3cdf11b4edc5abb5eca1e2c235afc36722abd0b74f"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_16",
+   "nombre_completo": "María de la Luz Estrada García",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "16",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "ee07725175a4578bf6d1b095f97641c0dd46839cbf864a7e42c0bb1eb7df104c"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_17",
+   "nombre_completo": "Ivonne Liliana Alvarez García",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "17",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "0c70be6c0dc56edc724ca2b8b0f446bebc7db98108bb36901ddac4195862bf68"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_18",
+   "nombre_completo": "Juan Manuel Paras González",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "18",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "423cbf4a0b41c10bd3c6f9f93d3d504f13450c2335a4fcbd3015f5653178e229"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_19",
+   "nombre_completo": "César Santos Cantú",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "19",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "4b4479bb31ce10b5c793fec381646389e16b07f53856c11849889d9be057648d"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_20",
+   "nombre_completo": "Margarita Dávalos Elizondo",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "20",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "b400075bffa575d778e721cf0c070df207469b2fa3797cec67343fb42024fa70"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_21",
+   "nombre_completo": "Raúl Mario Mireles Garza",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "21",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "b8986d3d22b794f8eb5f2d7d6e8e5858b98e33f5179bfc5eee53d04b01db68b7"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_22",
+   "nombre_completo": "Yolanda Martínez Mendoza",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "22",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "227613a1940ee4de7b8f73ad0d4e7982f1c90649c410491ccbaed89bb32891f5"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_23",
+   "nombre_completo": "Lucas Gilberto Dela Peña Salazar",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "23",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "83ad671499c7ddc9fffe2e7b0d85aa390b50ed4de5c24b302723afb894e25510"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_24",
+   "nombre_completo": "Jesús Ancer Manhuad",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "24",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "0d2ff5a2a496f07a1a468e1243f1d28a26dc13aa6b3f1a7d05c15ab3d5c720e6"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_25",
+   "nombre_completo": "Serafin Parra Casanova",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PAN",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "25",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "731303d9e56587271b16347cac3c6cd94450d853bafc7bab2a6b2acb8045cb67"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_26",
+   "nombre_completo": "Rosaura Gutíerrez Duarte",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Mayoría Relativa",
+   "entidad": "Nuevo León",
+   "distrito": "26",
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "1b60cf40dce2a13c813d875716757a54a20d2ff9b8c2b5046d52367e77da91b1"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_27",
+   "nombre_completo": "Liliana Flores Benavides",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "Ind.",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Nuevo León",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "65f737fd767bd2462e10cea0a692f2f4a0698c1b3df6b3d39e42896ac5468bb6"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_28",
+   "nombre_completo": "Ernesto Alfonso Robledo Leal",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Nuevo León",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "8e6a1e0d169d89ab84ef2bb93aba636667e74a3bafa4d4f63da6dfc8ff919db6"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_29",
+   "nombre_completo": "Eliezer Garza Cantú",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Nuevo León",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "232a6962d8612cd59967ce588b430003aff9e8b3f9a887fc178a1aeb1b43b558"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_30",
+   "nombre_completo": "Raúl Alejandro Moncada Leal",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Nuevo León",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "ca145a612e55d0d288d0a18300f2707e145fabae82809d4bc6556737c72704b5"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_31",
+   "nombre_completo": "José Juan Elizondo Esparza",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Nuevo León",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "a436ae5432511d74b37211313884431eb2ada7c5102ea61e51624f77d54ae3a9"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_32",
+   "nombre_completo": "Ricardo Cortes Camarillo",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "Ind.",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Nuevo León",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "1bda250221b752ff6023e51e0f3ecf91101a7b86febb3aa511db925b5d840df1"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_33",
+   "nombre_completo": "Rodolfo Moreno Rodríguez",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Nuevo León",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e32d19eb373fa44be5a837397e52fe607aeee7592be248ef93405b7a876559e7"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_34",
+   "nombre_completo": "Alicia Margarita Ayala Medina",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Nuevo León",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "7b66cc6539de5ab231a2d6522ce42f4e6192c41309ddebcb85a9b3ef19fadc80"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_35",
+   "nombre_completo": "Julio Reyes Ramírez",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRD",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Nuevo León",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "e9f81d7d9291d772ebcae71c9b871e97d1f57c5dfe007640ef5cfcc5bb75b23d"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_36",
+   "nombre_completo": "Marcos Mendoza Vázquez",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Nuevo León",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "aa352e21b8af4ac2733341277e0992ac2a3465062b3134c128fc30da69c40a6b"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_37",
+   "nombre_completo": "Angel Alberto Alameda Pedraza",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PRI",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Nuevo León",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "2e78faac46331dead316681fddff7f687422f73f4fcae6e02752e478b411d6b2"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_38",
+   "nombre_completo": "María Guadalupe Rodríguez Martínez",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PT",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Nuevo León",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "bd2d57c646320df1940ea35a27a75a19635c8ec18aa4414760dcb066ce25c3ac"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_39",
+   "nombre_completo": "Hiram Luis De León Rodríguez",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Nuevo León",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "1f65835cf6c1a360c8c59050d0ac84abbecb6a6bf24104d973a7536b4564b822"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_40",
+   "nombre_completo": "José Angel Niño Pérez",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PT",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Nuevo León",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "7a8d86074183170b45a56315dd9b3e2888c182f84413a5b4de6dbdfa11214b67"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_41",
+   "nombre_completo": "Francisco A González González",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PAN",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Nuevo León",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "b9cc9727ef91d4ca4976188b42663b68cf7f4ebc21c2fd86095a57f29214d46c"
+   }
+  },
+  {
+   "referencia_sil": "NL_leg70_42",
+   "nombre_completo": "Pedro Bernal Rodríguez",
+   "camara": "Congreso Local",
+   "legislatura": 70,
+   "partido": "PT",
+   "principio_eleccion": "Representación Proporcional",
+   "entidad": "Nuevo León",
+   "distrito": null,
+   "tipo_cargo": "Propietario",
+   "suplente_nombre": null,
+   "fecha_toma_protesta": null,
+   "metadata": {
+    "fuente": "Cámara de Diputados (SEDIA)",
+    "fuente_url": "http://www.diputados.gob.mx/sedia/biblio/archivo/edos/leg/dipedos/NL_70.htm",
+    "fecha_extraccion": "2026-11-08 20:30:00",
+    "hash_sha256": "8ca115a1318da0da91d8046b1fc44535d1af35d83b55f9a8147445ffd5a308fd"
+   }
+  }
+ ]
+}
